@@ -16,6 +16,7 @@
 | **`unslop-ui`** | [`.agents/skills/unslop-ui`](.agents/skills/unslop-ui/SKILL.md) | ลดความซ้ำซากและตกแต่งเกินจำเป็นใน UI/Chart (ติดตั้งจาก `felipebasurto/unslop-ui`) |
 | **`deslop`** | [`.agents/skills/deslop`](.agents/skills/deslop/SKILL.md) | ลบ AI code slop ใน diff/โค้ด เช่น คอมเมนต์รก, `try/catch` ฟุ่มเฟือย, `any` cast (ติดตั้งจาก `cursor/plugins`) |
 | **`unslop`** | [`.agents/skills/unslop`](.agents/skills/unslop/SKILL.md) | ตัดสำนวนและแพตเทิร์นการเขียนแบบ AI ออกจากข้อความและเอกสาร (ติดตั้งจาก `cursor/plugins`) |
+| **`design-library`** | [`.agents/skills/design-library`](.agents/skills/design-library/SKILL.md) | ค้นหา เลือกใช้ และจัดเก็บไฟล์ `DESIGN.md` ในคลัง `designs/` พร้อม sync สารบัญอัตโนมัติ |
 
 *(กำลังทยอยเพิ่ม Skills อื่น ๆ เพิ่มเติมอย่างต่อเนื่อง)*
 
@@ -31,6 +32,8 @@ most-agents-skill/
 │   │   └── rules.md
 │   └── skills/                               # 🌟 Central skills directory
 │       ├── deslop/                           # [Skill 5] Remove AI Code Slop (from cursor/plugins)
+│       │   └── SKILL.md
+│       ├── design-library/                   # [Skill 7] Manage & Apply DESIGN.md Library
 │       │   └── SKILL.md
 │       ├── find-or-create-skill/            # [Skill 2] Find, Vet, Install or Create Skills
 │       │   ├── SKILL.md                      # Entrypoint: 9-step discovery, install & create workflow
@@ -57,6 +60,8 @@ most-agents-skill/
 │               ├── 09-bundling-publishing-and-ci.md
 │               ├── 10-api-cheatsheet-and-contributions.md
 │               └── 11-starter-recipes-and-boilerplates.md
+├── designs/                                  # Curated DESIGN.md library
+│   └── README.md                             # Central design catalog
 ├── AGENTS.md                                 # Workspace guidance for AI Agents
 └── README.md                                 # This document
 ```

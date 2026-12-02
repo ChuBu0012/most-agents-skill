@@ -17,7 +17,10 @@ All skills within this repository follow the **Pure Markdown (Zero-Dependency)**
   - [`unslop-ui/`](.agents/skills/unslop-ui/SKILL.md): Strip AI-generated UI copy, decorative chrome, and chart clutter (sourced from `felipebasurto/unslop-ui`).
   - [`deslop/`](.agents/skills/deslop/SKILL.md): Remove AI-generated code slop and clean up code style (sourced from `cursor/plugins`).
   - [`unslop/`](.agents/skills/unslop/SKILL.md): Cut AI tells from any writing (sourced from `cursor/plugins`).
+  - [`design-library/`](.agents/skills/design-library/SKILL.md): Browse, select, apply, and add curated `DESIGN.md` files in `designs/`.
   - Future skills are added as peer directories under `.agents/skills/<skill-name>/`.
+- **Designs Directory**: `designs/`
+  - `designs/README.md`: Central index of curated `DESIGN.md` files (`designs/<design-name>/DESIGN.md`).
 - **Global Documentation**:
   - `README.md`: Public catalog, installation instructions, and contributor guidelines.
 

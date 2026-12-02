@@ -19,6 +19,10 @@
 - [Fact 2026-12-03] เพิ่ม Skill `find-or-create-skill` (เปลี่ยนชื่อจาก `find-install-skill` + เพิ่ม handoff ไป `skill-creator`) และอัปเดต Skill Catalog พร้อมกฎบังคับอัปเดต Catalog แล้ว
 - [Fact 2026-12-03] ติดตั้ง `anthropics/skills@skill-creator` ระดับ Project ที่ `.agents/skills/skill-creator/` และ sync catalog แล้ว
 - [Fact 2026-12-03] ติดตั้ง `felipebasurto/unslop-ui`, `cursor/plugins@deslop`, `cursor/plugins@unslop` ระดับ Project และ sync catalog แล้ว
+- [Fact 2026-12-03] สร้างคลัง `designs/README.md` และ Skill `design-library` พร้อม sync catalog แล้ว
+- [Fact 2026-12-03] เพิ่ม `designs/apple/DESIGN.md` (Apple design system) เข้าคลัง `designs/` แล้ว
+- [Fact 2026-12-03] เพิ่ม `designs/notion/DESIGN.md` (Notion design system) เข้าคลัง `designs/` แล้ว
+- [Fact 2026-12-03] เพิ่ม `designs/vercel/DESIGN.md` (Vercel design system) เข้าคลัง `designs/` แล้ว
 
 ## Decisions
 - [Decision 2026-11-25] รีแบรนด์โปรเจกต์เป็น `most-agents-skill` เพื่อเป็น Hub รวบรวม Skill ทั้งหมดของผู้ใช้

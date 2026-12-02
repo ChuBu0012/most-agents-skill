@@ -9,6 +9,7 @@
 | **Apple** | `minimalism`, `whitespace`, `sf-pro`, `light-first` | Product landing pages, marketing sites, hardware/software showcases | [designs/apple/DESIGN.md](apple/DESIGN.md) |
 | **Notion** | `warm-minimal`, `reading-first`, `inter`, `light-first` | Knowledge bases, docs, workspaces, note-taking apps | [designs/notion/DESIGN.md](notion/DESIGN.md) |
 | **Vercel** | `monochrome`, `dark-first`, `geist`, `developer` | Developer tools, SaaS dashboards, CLI/cloud platforms | [designs/vercel/DESIGN.md](vercel/DESIGN.md) |
+| **ElysiaJS** | `pastel-vivid`, `mauve-oklch`, `aurora-ray`, `developer` | Framework landing pages, docs, expressive dev tools | [designs/elysiajs/DESIGN.md](elysiajs/DESIGN.md) |
 
 ## Structure Convention
 

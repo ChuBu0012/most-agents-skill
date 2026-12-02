@@ -17,6 +17,16 @@
 | **`deslop`** | [`.agents/skills/deslop`](.agents/skills/deslop/SKILL.md) | ลบ AI code slop ใน diff/โค้ด เช่น คอมเมนต์รก, `try/catch` ฟุ่มเฟือย, `any` cast (ติดตั้งจาก `cursor/plugins`) |
 | **`unslop`** | [`.agents/skills/unslop`](.agents/skills/unslop/SKILL.md) | ตัดสำนวนและแพตเทิร์นการเขียนแบบ AI ออกจากข้อความและเอกสาร (ติดตั้งจาก `cursor/plugins`) |
 | **`design-library`** | [`.agents/skills/design-library`](.agents/skills/design-library/SKILL.md) | ค้นหา เลือกใช้ และจัดเก็บไฟล์ `DESIGN.md` ในคลัง `designs/` พร้อม sync สารบัญอัตโนมัติ |
+| **`stitch-extract-design-md`** | [`.agents/skills/stitch-extract-design-md`](.agents/skills/stitch-extract-design-md/SKILL.md) | สกัด `DESIGN.md` จาก URL เว็บตัวอย่างหรือโค้ด frontend โดยตรง (ติดตั้งจาก `google-labs-code/stitch-skills`) |
+| **`ui-ux-pro-max`** | [`.agents/skills/ui-ux-pro-max`](.agents/skills/ui-ux-pro-max/SKILL.md) | คลังแนวทางออกแบบ UI/UX, styles, palettes, font pairings และ UX guidelines ครบวงจร (ติดตั้งจาก `nextlevelbuilder/ui-ux-pro-max-skill`) |
+| **`diagram-design`** | [`.agents/skills/diagram-design`](.agents/skills/diagram-design/SKILL.md) | วาด editorial diagrams 54 ประเภทเป็น HTML+SVG ไฟล์เดียว พร้อม brand onboarding (ติดตั้งจาก `cathrynlavery/diagram-design`) |
+| **`gsap-core`** | [`.agents/skills/gsap-core`](.agents/skills/gsap-core/SKILL.md) | พื้นฐาน GSAP tweens, timelines, easing และ control methods (ติดตั้งจาก `greensock/gsap-skills`) |
+| **`gsap-scrolltrigger`** | [`.agents/skills/gsap-scrolltrigger`](.agents/skills/gsap-scrolltrigger/SKILL.md) | ScrollTrigger สำหรับ pin, scrub, parallax และ scroll storytelling (ติดตั้งจาก `greensock/gsap-skills`) |
+| **`animation-vocabulary`** | [`.agents/skills/animation-vocabulary`](.agents/skills/animation-vocabulary/SKILL.md) | แนวคิด spring physics, easing, stagger และ UI motion craft (ติดตั้งจาก `emilkowalski/skills`) |
+| **`threejs-fundamentals`** | [`.agents/skills/threejs-fundamentals`](.agents/skills/threejs-fundamentals/SKILL.md) | พื้นฐาน Three.js scene, camera, renderer และ object3D (ติดตั้งจาก `cloudai-x/threejs-skills`) |
+| **`threejs-animation`** | [`.agents/skills/threejs-animation`](.agents/skills/threejs-animation/SKILL.md) | Three.js keyframe animation, mixer, morph targets และ skeletal rigging (ติดตั้งจาก `cloudai-x/threejs-skills`) |
+| **`threejs-shaders`** | [`.agents/skills/threejs-shaders`](.agents/skills/threejs-shaders/SKILL.md) | Custom GLSL/TSL shaders, ShaderMaterial และ procedural effects (ติดตั้งจาก `cloudai-x/threejs-skills`) |
+| **`build-threejs-scroll-worlds`** | [`.agents/skills/build-threejs-scroll-worlds`](.agents/skills/build-threejs-scroll-worlds/SKILL.md) | สร้างประสบการณ์ 3D scrollytelling ด้วย Three.js ผูกกับ scroll chapters (ติดตั้งจาก `mengto/skills`) |
 
 *(กำลังทยอยเพิ่ม Skills อื่น ๆ เพิ่มเติมอย่างต่อเนื่อง)*
 
@@ -31,17 +41,37 @@ most-agents-skill/
 │   │   ├── project.md
 │   │   └── rules.md
 │   └── skills/                               # 🌟 Central skills directory
+│       ├── animation-vocabulary/             # [Skill 13] UI Motion Craft (from emilkowalski/skills)
+│       │   └── SKILL.md
+│       ├── build-threejs-scroll-worlds/      # [Skill 17] 3D Scrollytelling (from mengto/skills)
+│       │   └── SKILL.md
 │       ├── deslop/                           # [Skill 5] Remove AI Code Slop (from cursor/plugins)
 │       │   └── SKILL.md
 │       ├── design-library/                   # [Skill 7] Manage & Apply DESIGN.md Library
+│       │   └── SKILL.md
+│       ├── diagram-design/                   # [Skill 10] Editorial HTML+SVG Diagrams (from cathrynlavery/diagram-design)
 │       │   └── SKILL.md
 │       ├── find-or-create-skill/            # [Skill 2] Find, Vet, Install or Create Skills
 │       │   ├── SKILL.md                      # Entrypoint: 9-step discovery, install & create workflow
 │       │   └── references/
 │       │       ├── install-methods.md        # All 6 installation methods & fallbacks
 │       │       └── vetting-checklist.md      # Pre-install security & quality checklist
+│       ├── gsap-core/                        # [Skill 11] GSAP Core Tweens & Timelines (from greensock/gsap-skills)
+│       │   └── SKILL.md
+│       ├── gsap-scrolltrigger/               # [Skill 12] GSAP ScrollTrigger (from greensock/gsap-skills)
+│       │   └── SKILL.md
 │       ├── skill-creator/                    # [Skill 3] Skill Creator (from anthropics/skills)
 │       │   └── SKILL.md                      # Skill authoring, evals & description tuning
+│       ├── stitch-extract-design-md/         # [Skill 8] Extract DESIGN.md from URL/Code (from google-labs-code/stitch-skills)
+│       │   └── SKILL.md
+│       ├── threejs-animation/                # [Skill 15] Three.js Animation (from cloudai-x/threejs-skills)
+│       │   └── SKILL.md
+│       ├── threejs-fundamentals/             # [Skill 14] Three.js Fundamentals (from cloudai-x/threejs-skills)
+│       │   └── SKILL.md
+│       ├── threejs-shaders/                  # [Skill 16] Three.js Shaders (from cloudai-x/threejs-skills)
+│       │   └── SKILL.md
+│       ├── ui-ux-pro-max/                    # [Skill 9] UI/UX Design Intelligence (from nextlevelbuilder/ui-ux-pro-max-skill)
+│       │   └── SKILL.md
 │       ├── unslop/                           # [Skill 6] Cut AI Writing Tells (from cursor/plugins)
 │       │   └── SKILL.md
 │       ├── unslop-ui/                        # [Skill 4] Strip AI UI/Chart Slop (from felipebasurto/unslop-ui)

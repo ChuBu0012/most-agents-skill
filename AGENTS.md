@@ -18,6 +18,16 @@ All skills within this repository follow the **Pure Markdown (Zero-Dependency)**
   - [`deslop/`](.agents/skills/deslop/SKILL.md): Remove AI-generated code slop and clean up code style (sourced from `cursor/plugins`).
   - [`unslop/`](.agents/skills/unslop/SKILL.md): Cut AI tells from any writing (sourced from `cursor/plugins`).
   - [`design-library/`](.agents/skills/design-library/SKILL.md): Browse, select, apply, and add curated `DESIGN.md` files in `designs/`.
+  - [`stitch-extract-design-md/`](.agents/skills/stitch-extract-design-md/SKILL.md): Extract `DESIGN.md` from a live reference website URL or frontend codebase (sourced from `google-labs-code/stitch-skills`).
+  - [`ui-ux-pro-max/`](.agents/skills/ui-ux-pro-max/SKILL.md): Searchable UI/UX design intelligence — styles, palettes, font pairings, and UX guidelines (sourced from `nextlevelbuilder/ui-ux-pro-max-skill`).
+  - [`diagram-design/`](.agents/skills/diagram-design/SKILL.md): Editorial HTML + SVG diagrams across 54 types with brand onboarding (sourced from `cathrynlavery/diagram-design`).
+  - [`gsap-core/`](.agents/skills/gsap-core/SKILL.md): GSAP core tweens, timelines, easing, and playback control (sourced from `greensock/gsap-skills`).
+  - [`gsap-scrolltrigger/`](.agents/skills/gsap-scrolltrigger/SKILL.md): GSAP ScrollTrigger pinning, scrubbing, parallax, and scroll storytelling (sourced from `greensock/gsap-skills`).
+  - [`animation-vocabulary/`](.agents/skills/animation-vocabulary/SKILL.md): UI motion craft — springs, easing, stagger, and micro-interactions (sourced from `emilkowalski/skills`).
+  - [`threejs-fundamentals/`](.agents/skills/threejs-fundamentals/SKILL.md): Three.js scene, camera, renderer, and Object3D fundamentals (sourced from `cloudai-x/threejs-skills`).
+  - [`threejs-animation/`](.agents/skills/threejs-animation/SKILL.md): Three.js keyframe animation, mixer, morph targets, and rigging (sourced from `cloudai-x/threejs-skills`).
+  - [`threejs-shaders/`](.agents/skills/threejs-shaders/SKILL.md): Custom GLSL/TSL shaders and procedural material effects in Three.js (sourced from `cloudai-x/threejs-skills`).
+  - [`build-threejs-scroll-worlds/`](.agents/skills/build-threejs-scroll-worlds/SKILL.md): Scroll-driven 3D storytelling worlds in Three.js (sourced from `mengto/skills`).
   - Future skills are added as peer directories under `.agents/skills/<skill-name>/`.
 - **Designs Directory**: `designs/`
   - `designs/README.md`: Central index of curated `DESIGN.md` files (`designs/<design-name>/DESIGN.md`).

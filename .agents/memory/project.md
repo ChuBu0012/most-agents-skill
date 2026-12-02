@@ -8,7 +8,7 @@
   - Central Skills Directory: `.agents/skills/`
   - Skill 1: `vscode-extension-creator` (SKILL.md + 11 Modular Reference Guides)
   - Pure Markdown, Zero-Dependency Architecture
-  - Global Documentation: `README.md`, `INTRODUCTION.md`, `AGENTS.md`
+  - Global Documentation: `README.md`, `AGENTS.md`
 - **Out of Scope**:
   - การใส่ `node_modules` หรือ runtime package.json ไว้ในตัวโฟลเดอร์ของ Skill
 
@@ -16,11 +16,15 @@
 - [Fact 2026-11-25] ปรับเปลี่ยนชื่อและบทบาทโปรเจกต์เป็น `most-agents-skill` เรียบร้อยแล้ว
 - [Fact 2026-11-25] โครงสร้างพร้อมรองรับการเพิ่ม Skill ใหม่ ๆ ภายใต้ `.agents/skills/<skill-name>/`
 - [Fact 2026-11-25] Skill `vscode-extension-creator` มีความสมบูรณ์ 100% ครอบคลุมเอกสาร VS Code API ทั้งหมด
+- [Fact 2026-12-03] เพิ่ม Skill `find-or-create-skill` (เปลี่ยนชื่อจาก `find-install-skill` + เพิ่ม handoff ไป `skill-creator`) และอัปเดต Skill Catalog พร้อมกฎบังคับอัปเดต Catalog แล้ว
+- [Fact 2026-12-03] ติดตั้ง `anthropics/skills@skill-creator` ระดับ Project ที่ `.agents/skills/skill-creator/` และ sync catalog แล้ว
+- [Fact 2026-12-03] ติดตั้ง `felipebasurto/unslop-ui`, `cursor/plugins@deslop`, `cursor/plugins@unslop` ระดับ Project และ sync catalog แล้ว
 
 ## Decisions
 - [Decision 2026-11-25] รีแบรนด์โปรเจกต์เป็น `most-agents-skill` เพื่อเป็น Hub รวบรวม Skill ทั้งหมดของผู้ใช้
 - [Decision 2026-11-25] บังคับใช้ Pure Markdown Architecture กับทุก Skill ในคลัง เพื่อความสะอาดและเบา 100%
-- [Decision 2026-11-25] จัดเตรียมคู่มือการติดตั้งแบบ Global (`~/.agents/skills/`) ใน README.md และ INTRODUCTION.md
+- [Decision 2026-11-25] จัดเตรียมคู่มือการติดตั้งแบบ Global (`~/.agents/skills/`) ใน README.md
+- [Decision 2026-12-03] ยกเลิกการใช้ `INTRODUCTION.md` โดยใช้เพียง `README.md` และ `AGENTS.md` เป็นหลัก (แทนที่แนวทางเดิม)
 
 ## Next Steps
 - ผู้ใช้สามารถเพิ่ม Skill อื่น ๆ ในอนาคตลงใน `.agents/skills/<skill-name>/`

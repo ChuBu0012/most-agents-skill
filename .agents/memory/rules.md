@@ -6,6 +6,7 @@
 - [Must 2026-11-25] Bundler ต้องกำหนด `external: ['vscode']` ใน esbuild เสมอ
 - [Must 2026-11-25] ตอบผู้ใช้เป็นภาษาไทย (ตอบเป็นภาษาไทย) โดยคง technical terms และ code syntax เป็นภาษาอังกฤษ
 - [Must 2026-11-25] สรุปรายงานการแก้ไขโค้ดตาม Standard Code Edit Report Format
+- [Must 2026-12-03] อัปเดต Skill Catalog ใน `README.md` และ `AGENTS.md` เสมอเมื่อมีการเพิ่มหรือแก้ไข Skill ใดๆ (แหล่งที่มา: คำสั่งผู้ใช้)
 
 ## Must Not
 - [Must Not 2026-11-25] ห้ามใช้ `activationEvents: ["*"]` โดยไม่มีเหตุผลอันควร

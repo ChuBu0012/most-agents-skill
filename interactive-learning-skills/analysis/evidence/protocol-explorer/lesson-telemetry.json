@@ -1,0 +1,40 @@
+{
+  "finalUrl": "https://protocol-explorer-alpha.vercel.app/",
+  "activeTitle": "TLS/SSL",
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "PROTOCOL EXPLORER"
+    },
+    {
+      "tag": "h2",
+      "text": "INTERNET PROTOCOLS"
+    },
+    {
+      "tag": "h2",
+      "text": "STEP DETAILS"
+    },
+    {
+      "tag": "h3",
+      "text": "TLS/SSL"
+    },
+    {
+      "tag": "h3",
+      "text": "CLIENT HELLO"
+    },
+    {
+      "tag": "h2",
+      "text": "PACKET FLOW"
+    },
+    {
+      "tag": "h2",
+      "text": "KEYBOARD SHORTCUTS"
+    }
+  ],
+  "htmlClasses": "can-fullscreen",
+  "htmlLayout": "wide",
+  "theme": "light",
+  "svgCount": 332,
+  "packetRows": 29,
+  "bodyTextPreview": "PROTOCOL EXPLORER LEARN HOW THE INTERNET WORKS OSI LAYER PRESENTATION 1 2 3 4 5 6 7 Search protocols ⌘ K DESIGNED BY DilumSanjaya EN INTERNET PROTOCOLS ALL 39 CORE 11 APPLICATION 19 SECURITY 9 HTTP Hypertext Transfer Protocol HTTPS HTTP Secure WebSocket Two-way web messaging WebRTC Browser video calls SIP Internet phone calls RTSP IP camera streams RTMP Live streaming upload QUIC HTTP/3 over UDP TCP Transmission Control Protocol UDP User Datagram Protocol IP Internet Protocol BGP Routing between networks IPv6 Address setup, neighbour discovery DNS Domain Name System DNS over HTTPS Private DNS lookups DNSSEC Signed DNS answers DHCP Dynamic Host Configuration ICMP Internet Control Message IGMP Multicast and TV channels NTP Network Time Protocol Ethernet Frames and switches PPPoE Broadband logins Wi-Fi Joining a network (WPA2) WPA3 Wi-Fi Protected Access 3 RADIUS 802.1X Enterprise Wi-Fi Captive Portal Hotel and café Wi-Fi logins SMTP Simple Mail Transfer Protocol POP3 Post Office Protocol v3 IMAP Internet Message Access FTP File Transfer Protocol SMB Windows file sharing SSH Secure Shell TLS/SSL Transport Layer Security 1 CLIENT HELLO Everything the browser supports 2 SERVER HELLO Choices made, keys computed 3 CERTIFICATE Who the server is, proven 4 FINISHED One round trip, then data 5 ENCRYPTED DATA Records, tags and tickets 6 CLOSING close_notify, then TCP HTTP Proxy Forward proxy and CONNECT SOCKS5 Socket Secure proxy Reverse Proxy TLS offloading WireGuard A modern VPN IPsec "
+}

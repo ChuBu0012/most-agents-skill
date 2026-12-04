@@ -1,0 +1,1089 @@
+{
+  "finalUrl": "https://learn-arduino-red.vercel.app/#project",
+  "title": "Build a project · Learn Arduino",
+  "metaTags": [
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "Learn Arduino on an interactive 3D board: wire LEDs, buttons, sensors, motors and servos, then run the code and watch it work. 16 free beginner lessons."
+    },
+    {
+      "name": "author",
+      "content": "Dilum Sanjaya"
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-image-preview:large"
+    },
+    {
+      "name": "theme-color",
+      "content": "#f6eddd"
+    },
+    {
+      "name": "color-scheme",
+      "content": "light"
+    },
+    {
+      "name": "application-name",
+      "content": "Learn Arduino"
+    },
+    {
+      "name": "apple-mobile-web-app-title",
+      "content": "Learn Arduino"
+    },
+    {
+      "name": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "og:site_name",
+      "content": "Learn Arduino"
+    },
+    {
+      "name": "og:locale",
+      "content": "en_US"
+    },
+    {
+      "name": "og:title",
+      "content": "Learn Arduino — interactive 3D lessons"
+    },
+    {
+      "name": "og:description",
+      "content": "Wire up LEDs, buttons, sensors, motors and servos on a 3D Arduino Uno, then run the code and watch it work. 16 free beginner lessons."
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:creator",
+      "content": "@DilumSanjaya"
+    },
+    {
+      "name": "og:url",
+      "content": "https://learn-arduino-red.vercel.app/"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "es_ES"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "pt_BR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "fr_FR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "it_IT"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "de_DE"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "nl_NL"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "pl_PL"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "tr_TR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "id_ID"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "vi_VN"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "el_GR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "uk_UA"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "ru_RU"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "zh_CN"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "zh_TW"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "ja_JP"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "ko_KR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "hi_IN"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "ar_AR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "he_IL"
+    },
+    {
+      "name": "og:image",
+      "content": "https://learn-arduino-red.vercel.app/og-image.png"
+    },
+    {
+      "name": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "An illustrated 3D Arduino Uno wired on a breadboard to a distance sensor and a traffic light, with a toy car in front of it"
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://learn-arduino-red.vercel.app/og-image.png"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "An illustrated 3D Arduino Uno wired on a breadboard to a distance sensor and a traffic light, with a toy car in front of it"
+    }
+  ],
+  "fingerprints": {
+    "hasNextData": false,
+    "hasNuxt": false,
+    "hasVite": true,
+    "hasReactRootKey": false,
+    "hasVueApp": false,
+    "hasSvelteClass": false,
+    "hasTailwindIndicators": false,
+    "htmlClasses": "is-loading",
+    "bodyClasses": ""
+  },
+  "scripts": [
+    "/assets/index-DWuxqWiy.js"
+  ],
+  "stylesheets": [
+    "/assets/index-CPglI-7n.css"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "LEARN ARDUINO"
+    },
+    {
+      "tag": "h3",
+      "text": "DISTANCE SENSOR"
+    },
+    {
+      "tag": "h3",
+      "text": "TRAFFIC LIGHT"
+    },
+    {
+      "tag": "h3",
+      "text": "YOUR LOGIC"
+    },
+    {
+      "tag": "h3",
+      "text": "OBSTACLE"
+    },
+    {
+      "tag": "h3",
+      "text": "Schematic"
+    },
+    {
+      "tag": "h2",
+      "text": "PARKING SENSOR"
+    },
+    {
+      "tag": "h2",
+      "text": "TRY IT YOURSELF"
+    },
+    {
+      "tag": "h2",
+      "text": "LESSONS"
+    }
+  ],
+  "navLinks": [
+    {
+      "text": "HOME",
+      "href": "#"
+    },
+    {
+      "text": "LESSONS",
+      "href": "#"
+    },
+    {
+      "text": "COMPONENTS",
+      "href": "#"
+    },
+    {
+      "text": "SIMULATOR",
+      "href": "#"
+    },
+    {
+      "text": "SETTINGS",
+      "href": "#"
+    },
+    {
+      "text": "EN ENGLISH",
+      "href": "#"
+    },
+    {
+      "text": "DESIGNED BY x.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    },
+    {
+      "text": "Designed byx.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Expand sidebar",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "DISTANCE SENSOR",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "TRAFFIC LIGHT",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "YOUR LOGIC",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "OBSTACLE",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Close schematic",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Turn left",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Turn right",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom out",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom in",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Reset view",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Show current flow",
+      "ariaPressed": "true",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Show schematic",
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "OVERVIEW",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "PINOUT",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "EXAMPLE",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "SPECIFICATIONS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Expand panel",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Expand code",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Copy code",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Run sketch",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "30",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "15",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "30",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "15",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Stop sketch",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "1. MEET THE BOARD",
+      "ariaLabel": "Lesson 1: Meet the board",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "2. BLINK AN LED",
+      "ariaLabel": "Lesson 2: Blink an LED",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "3. PUSH A BUTTON",
+      "ariaLabel": "Lesson 3: Push a button",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "4. TURN A KNOB",
+      "ariaLabel": "Lesson 4: Turn a knob",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "5. MIX COLOURS",
+      "ariaLabel": "Lesson 5: Mix colours",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "6. SENSE LIGHT",
+      "ariaLabel": "Lesson 6: Sense light",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "7. READ A SENSOR",
+      "ariaLabel": "Lesson 7: Read a sensor",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "8. MAKE A SOUND",
+      "ariaLabel": "Lesson 8: Make a sound",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "9. MINI PIANO",
+      "ariaLabel": "Lesson 9: Mini piano",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "10. CONTROL A MOTOR",
+      "ariaLabel": "Lesson 10: Control a motor",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "11. SENSE HEAT",
+      "ariaLabel": "Lesson 11: Sense heat",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "12. SWEEP A SERVO",
+      "ariaLabel": "Lesson 12: Sweep a servo",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "13. SPIN THE WHEEL",
+      "ariaLabel": "Lesson 13: Spin the wheel",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "14. SMART PLANT",
+      "ariaLabel": "Lesson 14: Smart plant",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "15. FEEL THE FORCE",
+      "ariaLabel": "Lesson 15: Feel the force",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "16. BUILD A PROJECT",
+      "ariaLabel": "Lesson 16: Build a project",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Earlier lessons",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "More lessons",
+      "ariaPressed": null,
+      "ariaSelected": null
+    }
+  ],
+  "controls": {
+    "inputs": [],
+    "selects": 0,
+    "textareas": 0,
+    "details": 0,
+    "slidersRole": 0,
+    "tabsRole": 4,
+    "dialogsRole": 1,
+    "monacoCount": 0,
+    "codemirrorCount": 0,
+    "ariaElementCount": 52
+  },
+  "reducedMotionRules": 1,
+  "canvases": [
+    {
+      "id": "board-canvas",
+      "className": "",
+      "attrWidth": 1650,
+      "attrHeight": 1357,
+      "rectWidth": 947,
+      "rectHeight": 779
+    },
+    {
+      "id": null,
+      "className": "",
+      "attrWidth": 227,
+      "attrHeight": 152,
+      "rectWidth": 152,
+      "rectHeight": 102
+    }
+  ],
+  "canvasContextsCaptured": [
+    {
+      "id": null,
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "2d"
+    },
+    {
+      "id": "board-canvas",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "webgl2"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 2057,
+      "height": 1600,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 1024,
+      "height": 200,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 256,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 1364,
+      "height": 350,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 1364,
+      "height": 350,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 900,
+      "height": 400,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    }
+  ],
+  "workersCaptured": [],
+  "audioConstructed": false,
+  "svgSummary": {
+    "totalCount": 69,
+    "largest": [
+      {
+        "className": "traces",
+        "width": 1440,
+        "height": 900,
+        "nodeCount": 76,
+        "paths": 30,
+        "circles": 12,
+        "rects": 31,
+        "lines": 0,
+        "texts": 0,
+        "groups": 3
+      },
+      {
+        "className": "leaders",
+        "width": 947,
+        "height": 779,
+        "nodeCount": 29,
+        "paths": 4,
+        "circles": 16,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 9
+      },
+      {
+        "className": "callout-icon  wide",
+        "width": 33,
+        "height": 30,
+        "nodeCount": 5,
+        "paths": 0,
+        "circles": 4,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 27,
+        "height": 27,
+        "nodeCount": 5,
+        "paths": 0,
+        "circles": 4,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "callout-icon  ",
+        "width": 30,
+        "height": 30,
+        "nodeCount": 4,
+        "paths": 0,
+        "circles": 3,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "callout-icon  wide",
+        "width": 33,
+        "height": 30,
+        "nodeCount": 4,
+        "paths": 2,
+        "circles": 2,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 19,
+        "height": 19,
+        "nodeCount": 4,
+        "paths": 2,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 16,
+        "height": 16,
+        "nodeCount": 4,
+        "paths": 1,
+        "circles": 3,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 27,
+        "height": 27,
+        "nodeCount": 4,
+        "paths": 0,
+        "circles": 3,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 29,
+        "height": 29,
+        "nodeCount": 3,
+        "paths": 1,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      }
+    ]
+  },
+  "loadedFonts": [
+    {
+      "family": "Asap",
+      "weight": "400 600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Asap",
+      "weight": "400 600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Asap Semi Condensed",
+      "weight": "500 700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Asap Semi Condensed",
+      "weight": "500 700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400 500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400 500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Asap Vietnamese",
+      "weight": "400 600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Asap Semi Condensed Vietnamese",
+      "weight": "500 700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Vietnamese",
+      "weight": "400 500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Noto Sans Devanagari",
+      "weight": "400 700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Noto Sans Hebrew",
+      "weight": "400 700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Noto Sans Arabic",
+      "weight": "400 700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roboto",
+      "weight": "400 600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roboto Condensed",
+      "weight": "500 700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Greek Cyrillic",
+      "weight": "400 500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roboto",
+      "weight": "400 600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roboto Condensed",
+      "weight": "500 700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Greek Cyrillic",
+      "weight": "400 500",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "typography": {
+    "body": {
+      "fontFamily": "Asap, system-ui, sans-serif",
+      "fontSize": "16px",
+      "color": "rgb(79, 83, 91)",
+      "backgroundColor": "rgb(246, 237, 221)"
+    },
+    "h1": {
+      "fontFamily": "\"Asap Semi Condensed\", Asap, system-ui, sans-serif",
+      "fontSize": "36.5px",
+      "fontWeight": "600",
+      "color": "rgb(24, 33, 61)"
+    },
+    "code": {
+      "fontFamily": "\"JetBrains Mono\", ui-monospace, monospace",
+      "fontSize": "16.2px"
+    }
+  },
+  "cssVars": {
+    "--bg": "#f6eddd",
+    "--bg-deep": "#efe3d1",
+    "--sidebar": "#e9dcca",
+    "--card": "#f9f2e5",
+    "--card-soft": "#faf4e9f7",
+    "--code-bg": "#f8f0e3",
+    "--line": "#cec0ad",
+    "--line-soft": "#e2d7c7",
+    "--navy": "#18213d",
+    "--navy-2": "#24304a",
+    "--ink": "#4f535b",
+    "--muted": "#696d74",
+    "--faint": "#ada293",
+    "--teal": "#1aa3a1",
+    "--teal-deep": "#3f7f8e",
+    "--trace": "#d3bea3",
+    "--track": "#e3d8ca",
+    "--kw": "#2a56a3",
+    "--fn": "#c0652d",
+    "--gutter": "#aaa59d",
+    "--sans": "\"Asap\", system-ui, sans-serif",
+    "--cond": "\"Asap Semi Condensed\", \"Asap\", system-ui, sans-serif",
+    "--mono": "\"JetBrains Mono\", ui-monospace, monospace",
+    "--lightningcss-light": "initial",
+    "--lightningcss-dark": ""
+  },
+  "perfResources": [
+    {
+      "name": "https://learn-arduino-red.vercel.app/assets/asap-latin-wdth-normal-DRCNczLZ.woff2",
+      "initiatorType": "link",
+      "transferSize": 90744,
+      "decodedBodySize": 90444,
+      "duration": 75
+    },
+    {
+      "name": "https://learn-arduino-red.vercel.app/assets/index-DWuxqWiy.js",
+      "initiatorType": "script",
+      "transferSize": 3633,
+      "decodedBodySize": 7169,
+      "duration": 54
+    },
+    {
+      "name": "https://learn-arduino-red.vercel.app/assets/index-CPglI-7n.css",
+      "initiatorType": "link",
+      "transferSize": 15084,
+      "decodedBodySize": 61943,
+      "duration": 77
+    },
+    {
+      "name": "https://learn-arduino-red.vercel.app/site.webmanifest",
+      "initiatorType": "link",
+      "transferSize": 1013,
+      "decodedBodySize": 713,
+      "duration": 152
+    },
+    {
+      "name": "https://learn-arduino-red.vercel.app/assets/main-3CRPKzgL.js",
+      "initiatorType": "script",
+      "transferSize": 254529,
+      "decodedBodySize": 874226,
+      "duration": 178
+    },
+    {
+      "name": "https://learn-arduino-red.vercel.app/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+      "initiatorType": "css",
+      "transferSize": 40704,
+      "decodedBodySize": 40404,
+      "duration": 117
+    },
+    {
+      "name": "https://learn-arduino-red.vercel.app/favicon.svg",
+      "initiatorType": "other",
+      "transferSize": 666,
+      "decodedBodySize": 366,
+      "duration": 113
+    },
+    {
+      "name": "https://learn-arduino-red.vercel.app/favicon.svg",
+      "initiatorType": "other",
+      "transferSize": 0,
+      "decodedBodySize": 366,
+      "duration": 45
+    }
+  ],
+  "bodyTextPreview": "LEARN ARDUINO DRAWING THE LESSONS · 2 / 16 HOME LESSONS COMPONENTS SIMULATOR SETTINGS EN ENGLISH DESIGNED BY x.com/DilumSanjaya LEARN ARDUINO EXPLORE · UNDERSTAND · BUILD DISTANCE SENSOR Keeps an eye on the obstacle. TRAFFIC LIGHT Click it to change the thresholds. YOUR LOGIC Comparisons choose which light is on. OBSTACLE Drag it closer and watch the lights. DISTANCE SENSOR TRAFFIC LIGHT YOUR LOGIC OBSTACLE Drag or WASD to pan · Q / E to rotate · Scroll to zoom BASICS 0/16 DEC 04, 2026 17:16:31 OVERVIEW PINOUT EXAMPLE SPECIFICATIONS PARKING SENSOR Put it all together: the distance sensor watches the obstacle and a traffic light tells the driver when to stop. Click the lights to move the thresholds. Decisions with comparisons Three outputs, one for each colour Reuses the distance code from lesson 7 TRY IT YOURSELF 1const int TRIG = 9, ECHO = 10; 2const int RED = 4, YLW = 3, GRN = 2; 3 4void setup() { 5 pinMode(TRIG, OUTPUT); 6 pinMode(ECHO, INPUT); 7 for (int p = 2; p <= 4; p++) 8 pinMode(p, OUTPUT); 9} 10 11void loop() { 12 digitalWrite(TRIG, HIGH); 13 delayMicroseconds(10); 14 digitalWrite(TRIG, LOW); 15 long cm = pulseIn(ECHO, HIGH) / 58; 16 17 digitalWrite(GRN, cm > 30); 18 digitalWrite(YLW, cm > 15 && cm <= 30); 19 digitalWrite(RED, cm <= 15); 20 delay(60); 21} SERIAL MONITOR STOPPED LESSONS 1. MEET THE BOARD 2. BLINK AN LED 3. PUSH A BUTTON 4. TURN A KNOB 5. MIX COLOURS 6. SENSE LIGHT 7. READ A SENSOR 8. MAKE A SOUND 9. MINI PIANO 10. CONTROL A MOTOR 11. SENSE HEAT 12. SWEEP A SERVO 13. SPIN THE WHEEL 14. SMART PLANT 15. FEEL THE FORCE 16. BUILD A PROJECT"
+}

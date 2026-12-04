@@ -1,0 +1,1126 @@
+{
+  "finalUrl": "https://protocol-explorer-alpha.vercel.app/",
+  "title": "Protocol Explorer · Learn how the internet works",
+  "metaTags": [
+    {
+      "name": "Content-Security-Policy",
+      "content": "default-src 'self'; script-src 'self' 'sha256-4J6qRxUH3EE6EttPQcVNF3iYSz+NRqcAwKdQbCjQK5w='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src '"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "Watch the internet work, packet by packet. Interactive lessons on HTTP, HTTPS, WebSocket, WebRTC, SIP, RTSP, RTMP, QUIC, TCP, UDP, IP, BGP, IPv6, DNS, DNS over HTTPS, DNSSEC, DHCP, ICMP, IGMP and mult"
+    },
+    {
+      "name": "author",
+      "content": "Dilum Sanjaya"
+    },
+    {
+      "name": "color-scheme",
+      "content": "light dark"
+    },
+    {
+      "name": "theme-color",
+      "content": "#fdfdfe"
+    },
+    {
+      "name": "theme-color",
+      "content": "#0b1020"
+    },
+    {
+      "name": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "og:site_name",
+      "content": "Protocol Explorer"
+    },
+    {
+      "name": "og:title",
+      "content": "Protocol Explorer · Learn how the internet works"
+    },
+    {
+      "name": "og:description",
+      "content": "Watch the internet work, packet by packet: interactive lessons from DNS and TCP to TLS, with every packet decoded byte by byte."
+    },
+    {
+      "name": "og:url",
+      "content": "https://protocol-explorer-alpha.vercel.app/"
+    },
+    {
+      "name": "og:image",
+      "content": "https://protocol-explorer-alpha.vercel.app/og.png"
+    },
+    {
+      "name": "og:image:type",
+      "content": "image/png"
+    },
+    {
+      "name": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "Protocol Explorer: a network diagram with a TLS Server Hello packet travelling from the internet to a laptop's router."
+    },
+    {
+      "name": "og:locale",
+      "content": "en_US"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "es_ES"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "pt_BR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "fr_FR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "de_DE"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "tr_TR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "uk_UA"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "id_ID"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "ja_JP"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "zh_CN"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "zh_TW"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "ko_KR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "hi_IN"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "ar_AR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "he_IL"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:creator",
+      "content": "@DilumSanjaya"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Protocol Explorer · Learn how the internet works"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Watch the internet work, packet by packet: interactive lessons from DNS and TCP to TLS, with every packet decoded byte by byte."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://protocol-explorer-alpha.vercel.app/og.png"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Protocol Explorer: a network diagram with a TLS Server Hello packet travelling from the internet to a laptop's router."
+    }
+  ],
+  "fingerprints": {
+    "hasNextData": false,
+    "hasNuxt": false,
+    "hasVite": true,
+    "hasReactRootKey": false,
+    "hasVueApp": false,
+    "hasSvelteClass": false,
+    "hasTailwindIndicators": false,
+    "htmlClasses": "can-fullscreen",
+    "bodyClasses": ""
+  },
+  "scripts": [
+    "/assets/index-CsSDR2OZ.js"
+  ],
+  "stylesheets": [
+    "/assets/index-CZLM215n.css"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "PROTOCOL EXPLORER"
+    },
+    {
+      "tag": "h2",
+      "text": "INTERNET PROTOCOLS"
+    },
+    {
+      "tag": "h2",
+      "text": "PROTOCOL OVERVIEW"
+    },
+    {
+      "tag": "h3",
+      "text": "HTTP"
+    },
+    {
+      "tag": "h3",
+      "text": "CLIENT REQUEST"
+    },
+    {
+      "tag": "h2",
+      "text": "PACKET FLOW"
+    },
+    {
+      "tag": "h2",
+      "text": "KEYBOARD SHORTCUTS"
+    }
+  ],
+  "navLinks": [
+    {
+      "text": "DESIGNED BY DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "button",
+      "role": null,
+      "text": "PROTOCOLS",
+      "ariaLabel": "Protocols",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Search protocols ⌘ K",
+      "ariaLabel": "Search protocols",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Protocol list",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Diagram only",
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Fullscreen",
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Keyboard shortcuts",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "EN",
+      "ariaLabel": "Language",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "EN EnglishEnglish",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "ES EspañolSpanish",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "PT PortuguêsPortuguese",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "FR FrançaisFrench",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "IT ItalianoItalian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "DE DeutschGerman",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "NL NederlandsDutch",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "PL PolskiPolish",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "SQ ShqipAlbanian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "TR TürkçeTurkish",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "ID Bahasa IndonesiaIndonesian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "VI Tiếng ViệtVietnamese",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "EL ΕλληνικάGreek",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "UA УкраїнськаUkrainian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "RU РусскийRussian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "简 简体中文Chinese (Simplified)",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "繁 繁體中文Chinese (Traditional)",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "JA 日本語Japanese",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "KO 한국어Korean",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "HI हिन्दीHindi",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "AR العربيةArabic",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "HE עבריתHebrew",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Light mode",
+      "ariaPressed": "true",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Dark mode",
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Close the protocol list",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "ALL 39",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "CORE 11",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "APPLICATION 19",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "SECURITY 9",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "HTTP Hypertext Transfer Protocol",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "1 CLIENT REQUEST Browser prepares the request",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "2 DNS RESOLUTION Finds the server’s IP address",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "3 TCP CONNECTION Establishes a reliable link",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "4 HTTP EXCHANGE Request and response messages",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "5 PAGE RENDERING Browser displays the content",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "HTTPS HTTP Secure",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "1 SECURE REQUEST Browser asks for https://",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "2 DNS LOOKUP Same lookup as HTTP, not encrypted",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "3 TCP HANDSHAKE Opens a connection to port 443",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "4 TLS HANDSHAKE Agrees on keys, checks the certificate",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "5 ENCRYPTED EXCHANGE HTTP inside TLS records",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "6 PAGE RENDERING Browser shows the padlock",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "WebSocket Two-way web messaging",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "1 TCP CONNECTION TCP to the server, as for HTTP",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "2 ASK TO UPGRADE An HTTP request with Upgrade: websocket",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "3 SWITCH PROTOCOLS 101: from now on, WebSocket",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "4 LIVE UPDATES Small frames, from either side",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "5 KEEPING IT ALIVE Ping and pong",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "6 CLOSING A close frame each way",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "WebRTC Browser video calls",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "1 JOIN THE CALL Through a signalling server",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "2 PUBLIC ADDRESS? Ask a STUN server",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "3 THE OFFER An SDP description, via the server",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "4 THE ANSWER Sam’s browser replies",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "5 PUNCH THROUGH Checks straight to each other",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "6 DTLS HANDSHAKE Keys for the media",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "7 MEDIA FLOWS Audio and video, direct",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "8 PEER TO PEER And when it can’t be",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "SIP Internet phone calls",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "1 SIGN IN The phone tells the server where it is",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "2 CALL BOB An INVITE, passed on by the server",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "3 RINGING The answer retraces the route",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "4 ANSWERED 200 OK, then ACK",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "5 TALKING Voice flows as RTP",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "6 HANG UP BYE, and 200 OK",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "RTSP IP camera streams",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "1 WHAT CAN YOU DO? OPTIONS over a TCP connection",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "2 DESCRIBE THE STREAM SDP says what the video is",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "3 SET UP Agree on ports for the video",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "4 PLAY The remote control’s PLAY button",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "5 VIDEO ARRIVES A key frame in RTP packets",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "6 STOP TEARDOWN ends the session",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "RTMP Live streaming upload",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    }
+  ],
+  "controls": {
+    "inputs": [
+      {
+        "type": "text",
+        "min": null,
+        "max": null,
+        "step": null,
+        "ariaLabel": null
+      }
+    ],
+    "selects": 0,
+    "textareas": 0,
+    "details": 0,
+    "slidersRole": 0,
+    "tabsRole": 6,
+    "dialogsRole": 0,
+    "monacoCount": 0,
+    "codemirrorCount": 0,
+    "ariaElementCount": 32
+  },
+  "reducedMotionRules": 3,
+  "canvases": [],
+  "canvasContextsCaptured": [],
+  "workersCaptured": [],
+  "audioConstructed": false,
+  "svgSummary": {
+    "totalCount": 332,
+    "largest": [
+      {
+        "className": "network",
+        "width": 827,
+        "height": 610,
+        "nodeCount": 929,
+        "paths": 63,
+        "circles": 47,
+        "rects": 5,
+        "lines": 1,
+        "texts": 42,
+        "groups": 76
+      },
+      {
+        "className": "seq-svg",
+        "width": 827,
+        "height": 425,
+        "nodeCount": 78,
+        "paths": 7,
+        "circles": 7,
+        "rects": 7,
+        "lines": 13,
+        "texts": 17,
+        "groups": 17
+      },
+      {
+        "className": "logo-cube",
+        "width": 33,
+        "height": 33,
+        "nodeCount": 6,
+        "paths": 5,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 15,
+        "height": 15,
+        "nodeCount": 4,
+        "paths": 1,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 15,
+        "height": 13,
+        "nodeCount": 3,
+        "paths": 1,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 13,
+        "height": 13,
+        "nodeCount": 2,
+        "paths": 1,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 15,
+        "height": 13,
+        "nodeCount": 2,
+        "paths": 1,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 16,
+        "height": 12,
+        "nodeCount": 2,
+        "paths": 1,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 14,
+        "height": 14,
+        "nodeCount": 2,
+        "paths": 1,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 12,
+        "height": 12,
+        "nodeCount": 2,
+        "paths": 2,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      }
+    ]
+  },
+  "loadedFonts": [
+    {
+      "family": "Noto Sans Mono",
+      "weight": "400 800",
+      "style": "normal",
+      "status": "loaded"
+    }
+  ],
+  "typography": {
+    "body": {
+      "fontFamily": "\"Noto Sans Mono\", ui-monospace, monospace",
+      "fontSize": "16px",
+      "color": "rgb(0, 50, 160)",
+      "backgroundColor": "rgb(253, 253, 254)"
+    },
+    "h1": {
+      "fontFamily": "\"Noto Sans Mono\", ui-monospace, monospace",
+      "fontSize": "27px",
+      "fontWeight": "800",
+      "color": "rgb(0, 50, 160)"
+    },
+    "code": null
+  },
+  "cssVars": {
+    "--k-on-amber": "#0b2b86",
+    "--k-accent-00a86b": "#00a86b",
+    "--k-accent-0a78f5": "#0a78f5",
+    "--k-accent-0a7c88": "#0a7c88",
+    "--k-accent-0b3aa8": "#0b3aa8",
+    "--k-accent-0c8a58": "#0c8a58",
+    "--k-accent-0e95a3": "#0e95a3",
+    "--k-accent-12a56b": "#12a56b",
+    "--k-accent-1f5fe0": "#1f5fe0",
+    "--k-accent-1f6fe8": "#1f6fe8",
+    "--k-accent-5d6f95": "#5d6f95",
+    "--k-accent-7656e0": "#7656e0",
+    "--k-accent-8495b2": "#8495b2",
+    "--k-accent-a26f00": "#a26f00",
+    "--k-accent-a7b3cb": "#a7b3cb",
+    "--k-accent-e19b00": "#e19b00",
+    "--k-accent-f2ac0a": "#f2ac0a",
+    "--k-accent-f8b900": "#f8b900",
+    "--k-fill-003ca8": "#003ca8",
+    "--k-fill-06a86c": "#06a86c",
+    "--k-fill-0aa86b": "#0aa86b",
+    "--k-fill-0b3aa8": "#0b3aa8",
+    "--k-fill-0b8b98": "#0b8b98",
+    "--k-fill-0d9b59": "#0d9b59",
+    "--k-fill-0e95a3": "#0e95a3",
+    "--k-fill-1166e3": "#1166e3",
+    "--k-fill-12a56b": "#12a56b",
+    "--k-fill-24479f": "#24479f",
+    "--k-fill-2bbb78": "#2bbb78",
+    "--k-fill-2f55c2": "#2f55c2",
+    "--k-fill-3a8bf5": "#3a8bf5",
+    "--k-fill-3cc3cf": "#3cc3cf",
+    "--k-fill-3d63c9": "#3d63c9",
+    "--k-fill-3f74d6": "#3f74d6",
+    "--k-fill-546588": "#546588",
+    "--k-fill-5ed6ea": "#5ed6ea",
+    "--k-fill-6383b9": "#6383b9",
+    "--k-fill-6d4bdc": "#6d4bdc",
+    "--k-fill-8797b8": "#8797b8",
+    "--k-fill-9a80f0": "#9a80f0",
+    "--k-fill-9db1d9": "#9db1d9",
+    "--k-fill-9fbcf0": "#9fbcf0",
+    "--k-fill-a6eef6": "#a6eef6",
+    "--k-fill-a7bff0": "#a7bff0",
+    "--k-fill-a9c0ec": "#a9c0ec",
+    "--k-fill-a9c0ee": "#a9c0ee",
+    "--k-fill-a9c4fa": "#a9c4fa",
+    "--k-fill-c3d4f5": "#c3d4f5",
+    "--k-fill-c4d5f6": "#c4d5f6",
+    "--k-fill-c7d7f6": "#c7d7f6",
+    "--k-fill-c7d8f7": "#c7d8f7",
+    "--k-fill-c9d8f4": "#c9d8f4",
+    "--k-fill-c9d8f6": "#c9d8f6",
+    "--k-fill-cddcf8": "#cddcf8",
+    "--k-fill-d0def8": "#d0def8",
+    "--k-fill-d7e3fa": "#d7e3fa",
+    "--k-fill-d8f5e8": "#d8f5e8",
+    "--k-fill-dae5fb": "#dae5fb",
+    "--k-fill-dce5f6": "#dce5f6",
+    "--k-fill-dce6fb": "#dce6fb"
+  },
+  "perfResources": [
+    {
+      "name": "https://protocol-explorer-alpha.vercel.app/assets/index-CsSDR2OZ.js",
+      "initiatorType": "script",
+      "transferSize": 172016,
+      "decodedBodySize": 506463,
+      "duration": 121
+    },
+    {
+      "name": "https://protocol-explorer-alpha.vercel.app/assets/index-CZLM215n.css",
+      "initiatorType": "link",
+      "transferSize": 16766,
+      "decodedBodySize": 71902,
+      "duration": 110
+    },
+    {
+      "name": "https://protocol-explorer-alpha.vercel.app/site.webmanifest",
+      "initiatorType": "link",
+      "transferSize": 863,
+      "decodedBodySize": 563,
+      "duration": 136
+    },
+    {
+      "name": "https://protocol-explorer-alpha.vercel.app/assets/noto-sans-mono-BL_PiRmr.woff2",
+      "initiatorType": "css",
+      "transferSize": 119172,
+      "decodedBodySize": 118872,
+      "duration": 140
+    },
+    {
+      "name": "https://protocol-explorer-alpha.vercel.app/icon-192.png",
+      "initiatorType": "other",
+      "transferSize": 4006,
+      "decodedBodySize": 3706,
+      "duration": 43
+    }
+  ],
+  "bodyTextPreview": "PROTOCOL EXPLORER LEARN HOW THE INTERNET WORKS OSI LAYER APPLICATION 1 2 3 4 5 6 7 Search protocols ⌘ K DESIGNED BY DilumSanjaya EN INTERNET PROTOCOLS ALL 39 CORE 11 APPLICATION 19 SECURITY 9 HTTP Hypertext Transfer Protocol 1 CLIENT REQUEST Browser prepares the request 2 DNS RESOLUTION Finds the server’s IP address 3 TCP CONNECTION Establishes a reliable link 4 HTTP EXCHANGE Request and response messages 5 PAGE RENDERING Browser displays the content HTTPS HTTP Secure WebSocket Two-way web messaging WebRTC Browser video calls SIP Internet phone calls RTSP IP camera streams RTMP Live streaming upload QUIC HTTP/3 over UDP TCP Transmission Control Protocol UDP User Datagram Protocol IP Internet Protocol BGP Routing between networks IPv6 Address setup, neighbour discovery DNS Domain Name System DNS over HTTPS Private DNS lookups DNSSEC Signed DNS answers DHCP Dynamic Host Configuration ICMP Internet Control Message IGMP Multicast and TV channels NTP Network Time Protocol Ethernet Frames and switches PPPoE Broadband logins Wi-Fi Joining a network (WPA2) WPA3 Wi-Fi Protected Access 3 RADIUS 802.1X Enterprise Wi-Fi Captive Portal Hotel and café Wi-Fi logins SMTP Simple Mail Transfer Protocol POP3 Post Office Protocol v3 IMAP Internet Message Access FTP File Transfer Protocol SMB Windows file sharing SSH Secure Shell TLS/SSL Transport Layer Security HTTP Proxy Forward proxy and CONNECT SOCKS5 Socket Secure proxy Reverse Proxy TLS offloading WireGuard A modern VPN IPsec IKEv2 and ESP Modbus Industrial control (OT) Internet Client 192.168.1.10 DNS Resolver 8.8.8.8 Web Server 203.0.113.10 Root Server 198.41.0.4 .com TLD Server 192.5.6.30 Authoritative Server 198.51.100.53 Mail Server 198.51.100.25 Proxy 192.0.2.80 App Server 10.0.0.20 File Server 192.168.1.20 ISP Router AS 64500 Transit Router AS 64510 Hosting Router AS 64511 Switch 8 ports Access Server 198.51.100.1 IP Camera 192.168.1.64 TV Box 192.168.1.30 Their Laptop 192.168.0.23 Router 192.168.1.1 Their Router 198.51.100.200 NETWORK SEQUENCE PROTOCOL OVERVIEW HTTP ACTIVE Hypertext Transfer Protocol HTTP is the protocol of the web: a client asks for a resource, such as an HTML page, and the server answers with a status code, headers and usually a body. Every exchange is one request and one response, written as readable text in HTTP/1.1. LAYER Application (Layer 7) DEFAULT PORT 80 (HTTPS: 443) TRANSPORT TCP DATA FORMAT Text (headers + optional body) COMMON METHODS GET, POST, PUT, DELETE, HEAD DEFINED IN RFC 9110, RFC 9112 PACKET FLOW DNS TCP Request Response Data ACKs not shown 1× PLAY STEP RESET NO. TIME SOURCE DESTINATION PROTOCOL INFO SIZE 1 0.000s 192.168.1.10 8.8.8.8 DNS Standard query A www.example.com 75 B 2 0.012s 8.8.8.8 192.168.1.10 DNS Standard query response A 203.0.113.10 91 B 3 0.024s 192.168.1.10 203.0.113.10 TCP 52344 → 80 [SYN] Seq=0 66 B 4 0.041s 203.0.113.10 192.168.1.10 TCP 80 → 52344 [SYN, ACK] Seq=0 Ack=1 66 B 5 0.058s 192.168.1.10 203.0.113.10 TCP 52344 → 80 [ACK] Seq=1 Ack=1 60 B"
+}

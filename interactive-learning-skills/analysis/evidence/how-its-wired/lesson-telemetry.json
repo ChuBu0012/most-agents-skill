@@ -1,0 +1,1126 @@
+{
+  "finalUrl": "https://how-its-wired.vercel.app/trip-switch",
+  "title": "How a trip switch works · How It’s Wired",
+  "metaTags": [
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "A trip switch — properly a miniature circuit breaker, MCB for short — is a switch that switches itself off."
+    },
+    {
+      "name": "author",
+      "content": "Dilum Sanjaya"
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-image-preview:large"
+    },
+    {
+      "name": "theme-color",
+      "content": "#f6eddd"
+    },
+    {
+      "name": "color-scheme",
+      "content": "light"
+    },
+    {
+      "name": "application-name",
+      "content": "How It’s Wired"
+    },
+    {
+      "name": "apple-mobile-web-app-title",
+      "content": "How It’s Wired"
+    },
+    {
+      "name": "og:type",
+      "content": "article"
+    },
+    {
+      "name": "og:site_name",
+      "content": "How It’s Wired"
+    },
+    {
+      "name": "og:title",
+      "content": "How a trip switch works — The distribution board, lesson 4"
+    },
+    {
+      "name": "og:description",
+      "content": "A trip switch — properly a miniature circuit breaker, MCB for short — is a switch that switches itself off."
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:creator",
+      "content": "@DilumSanjaya"
+    },
+    {
+      "name": "og:url",
+      "content": "https://how-its-wired.vercel.app/trip-switch"
+    },
+    {
+      "name": "og:locale",
+      "content": "en_US"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "es_ES"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "pt_BR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "fr_FR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "it_IT"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "de_DE"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "nl_NL"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "pl_PL"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "tr_TR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "id_ID"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "vi_VN"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "el_GR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "uk_UA"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "ru_RU"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "zh_CN"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "zh_TW"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "ja_JP"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "ko_KR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "hi_IN"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "ar_AR"
+    },
+    {
+      "name": "og:locale:alternate",
+      "content": "he_IL"
+    },
+    {
+      "name": "og:image",
+      "content": "https://how-its-wired.vercel.app/og/trip-switch.jpg?v=396258ad"
+    },
+    {
+      "name": "og:image:type",
+      "content": "image/jpeg"
+    },
+    {
+      "name": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "How a trip switch works: the lesson’s scene, illustrated in 3D"
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://how-its-wired.vercel.app/og/trip-switch.jpg?v=396258ad"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "How a trip switch works: the lesson’s scene, illustrated in 3D"
+    }
+  ],
+  "fingerprints": {
+    "hasNextData": false,
+    "hasNuxt": false,
+    "hasVite": true,
+    "hasReactRootKey": false,
+    "hasVueApp": false,
+    "hasSvelteClass": false,
+    "hasTailwindIndicators": false,
+    "htmlClasses": "has-chart",
+    "bodyClasses": ""
+  },
+  "scripts": [
+    "/assets/index-Bh52cFWa.js"
+  ],
+  "stylesheets": [
+    "/assets/index-DFPTKOD0.css"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "HOW IT’S WIRED"
+    },
+    {
+      "tag": "h2",
+      "text": "Circuit"
+    },
+    {
+      "tag": "h2",
+      "text": "CIRCUIT"
+    },
+    {
+      "tag": "h3",
+      "text": "MAKE TOO MUCH CURRENT FLOW"
+    },
+    {
+      "tag": "h3",
+      "text": "MCB-CASE"
+    }
+  ],
+  "navLinks": [
+    {
+      "text": "HOME",
+      "href": "#"
+    },
+    {
+      "text": "LESSONS",
+      "href": "#"
+    },
+    {
+      "text": "COMPONENTS",
+      "href": "#"
+    },
+    {
+      "text": "SETTINGS",
+      "href": "#"
+    },
+    {
+      "text": "EN LANGUAGE",
+      "href": "#"
+    },
+    {
+      "text": "DESIGNED BY x.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    },
+    {
+      "text": "Designed byx.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Expand sidebar",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Close",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Turn left",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Turn right",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom out",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom in",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Reset view",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "View from above",
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "OVERVIEW",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "COMPONENTS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "CIRCUIT",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "MATHS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Open the circuit larger",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Put the values back",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "POWER OFF",
+      "ariaLabel": null,
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "PLUG IN A KETTLE AND A TOASTER TOO",
+      "ariaLabel": null,
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "SHORT CIRCUIT: JOIN LIVE TO NEUTRAL",
+      "ariaLabel": null,
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "g",
+      "role": "button",
+      "text": "230 V",
+      "ariaLabel": "Change: supply",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "g",
+      "role": "button",
+      "text": "B16MCB",
+      "ariaLabel": "Change: mcb-case",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "span",
+      "role": "button",
+      "text": "",
+      "ariaLabel": "Resize the chart",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Fold the chart away",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "6 A",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "10 A",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "16 A",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "20 A",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "32 A",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "Type B",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "Type C",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "Type D",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "LESSON: THE DISTRIBUTION BOARD",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "1. First circuits4 lessons 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "2. Around the house4 lessons 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "3. The distribution board7 lessons 0/7",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "4. Lights & switches5 lessons 0/5",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "5. Motors & transformers7 lessons 0/7",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "6. Heat & thermostats6 lessons 0/6",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "7. Alternative power4 lessons 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "1. INSIDE THE BOARD",
+      "ariaLabel": "Lesson 1: Inside the board",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "2. WHAT CAN GO WRONG",
+      "ariaLabel": "Lesson 2: What can go wrong",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "3. THE FUSE",
+      "ariaLabel": "Lesson 3: The fuse",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "4. HOW A TRIP SWITCH WORKS",
+      "ariaLabel": "Lesson 4: How a trip switch works",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "5. THE RCD",
+      "ariaLabel": "Lesson 5: The RCD",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "6. EARTHING",
+      "ariaLabel": "Lesson 6: Earthing",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "7. WHY DID IT TRIP?",
+      "ariaLabel": "Lesson 7: Why did it trip?",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Scroll back",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Scroll on",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Previous lesson",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Next lesson",
+      "ariaPressed": null,
+      "ariaSelected": null
+    }
+  ],
+  "controls": {
+    "inputs": [],
+    "selects": 0,
+    "textareas": 0,
+    "details": 0,
+    "slidersRole": 0,
+    "tabsRole": 4,
+    "dialogsRole": 2,
+    "monacoCount": 0,
+    "codemirrorCount": 0,
+    "ariaElementCount": 46
+  },
+  "reducedMotionRules": 2,
+  "canvases": [
+    {
+      "id": "board-canvas",
+      "className": "",
+      "attrWidth": 300,
+      "attrHeight": 150,
+      "rectWidth": 0,
+      "rectHeight": 0
+    }
+  ],
+  "canvasContextsCaptured": [
+    {
+      "id": "board-canvas",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "webgl2"
+    },
+    {
+      "id": "board-canvas",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "webgl2"
+    }
+  ],
+  "workersCaptured": [],
+  "audioConstructed": false,
+  "svgSummary": {
+    "totalCount": 54,
+    "largest": [
+      {
+        "className": "traces",
+        "width": 1440,
+        "height": 900,
+        "nodeCount": 76,
+        "paths": 30,
+        "circles": 12,
+        "rects": 31,
+        "lines": 0,
+        "texts": 0,
+        "groups": 3
+      },
+      {
+        "className": "schematic",
+        "width": 351,
+        "height": 184,
+        "nodeCount": 38,
+        "paths": 18,
+        "circles": 4,
+        "rects": 4,
+        "lines": 0,
+        "texts": 5,
+        "groups": 7
+      },
+      {
+        "className": "",
+        "width": 348,
+        "height": 130,
+        "nodeCount": 22,
+        "paths": 10,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 11,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 29,
+        "height": 29,
+        "nodeCount": 7,
+        "paths": 1,
+        "circles": 1,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 4,
+        "paths": 2,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 24,
+        "height": 22,
+        "nodeCount": 4,
+        "paths": 2,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 4,
+        "paths": 2,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 4,
+        "paths": 0,
+        "circles": 3,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 4,
+        "paths": 3,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 29,
+        "height": 29,
+        "nodeCount": 3,
+        "paths": 1,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      }
+    ]
+  },
+  "loadedFonts": [
+    {
+      "family": "Sofia Sans",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sofia Sans Semi Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400 500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400 500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400 500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400 500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400 500",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "typography": {
+    "body": {
+      "fontFamily": "\"Sofia Sans\", system-ui, sans-serif",
+      "fontSize": "16px",
+      "color": "rgb(79, 83, 91)",
+      "backgroundColor": "rgb(246, 237, 221)"
+    },
+    "h1": {
+      "fontFamily": "\"Sofia Sans Semi Condensed\", \"Sofia Sans\", system-ui, sans-serif",
+      "fontSize": "36.5px",
+      "fontWeight": "600",
+      "color": "rgb(24, 33, 61)"
+    },
+    "code": null
+  },
+  "cssVars": {
+    "--bg": "#f6eddd",
+    "--bg-deep": "#efe3d1",
+    "--sidebar": "#e9dcca",
+    "--card": "#f9f2e5",
+    "--card-soft": "#faf4e9f7",
+    "--code-bg": "#f8f0e3",
+    "--line": "#cec0ad",
+    "--line-soft": "#e2d7c7",
+    "--navy": "#18213d",
+    "--navy-2": "#24304a",
+    "--ink": "#4f535b",
+    "--muted": "#696d74",
+    "--faint": "#ada293",
+    "--teal": "#1aa3a1",
+    "--teal-deep": "#3f7f8e",
+    "--trace": "#d3bea3",
+    "--track": "#e3d8ca",
+    "--kw": "#2a56a3",
+    "--fn": "#c0652d",
+    "--gutter": "#aaa59d",
+    "--sans": "\"Sofia Sans\", system-ui, sans-serif",
+    "--cond": "\"Sofia Sans Semi Condensed\", \"Sofia Sans\", system-ui, sans-serif",
+    "--mono": "\"JetBrains Mono\", ui-monospace, monospace",
+    "--lightningcss-light": "initial",
+    "--lightningcss-dark": ""
+  },
+  "perfResources": [
+    {
+      "name": "https://how-its-wired.vercel.app/assets/sofia-sans-semi-condensed-latin-wght-normal-Df06O0-v.woff2",
+      "initiatorType": "link",
+      "transferSize": 41956,
+      "decodedBodySize": 41656,
+      "duration": 67
+    },
+    {
+      "name": "https://how-its-wired.vercel.app/assets/index-Bh52cFWa.js",
+      "initiatorType": "script",
+      "transferSize": 4397,
+      "decodedBodySize": 8985,
+      "duration": 74
+    },
+    {
+      "name": "https://how-its-wired.vercel.app/assets/index-DFPTKOD0.css",
+      "initiatorType": "link",
+      "transferSize": 17696,
+      "decodedBodySize": 80408,
+      "duration": 67
+    },
+    {
+      "name": "https://how-its-wired.vercel.app/site.webmanifest",
+      "initiatorType": "link",
+      "transferSize": 1165,
+      "decodedBodySize": 865,
+      "duration": 161
+    },
+    {
+      "name": "https://how-its-wired.vercel.app/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+      "initiatorType": "css",
+      "transferSize": 40704,
+      "decodedBodySize": 40404,
+      "duration": 72
+    },
+    {
+      "name": "https://how-its-wired.vercel.app/assets/sofia-sans-latin-wght-normal-CBs5hgTa.woff2",
+      "initiatorType": "css",
+      "transferSize": 40804,
+      "decodedBodySize": 40504,
+      "duration": 77
+    },
+    {
+      "name": "https://how-its-wired.vercel.app/assets/app-BFSXYimz.js",
+      "initiatorType": "script",
+      "transferSize": 258267,
+      "decodedBodySize": 741798,
+      "duration": 130
+    },
+    {
+      "name": "https://how-its-wired.vercel.app/assets/three-Lc2jZ8lY.js",
+      "initiatorType": "script",
+      "transferSize": 150391,
+      "decodedBodySize": 586970,
+      "duration": 109
+    },
+    {
+      "name": "https://how-its-wired.vercel.app/favicon.svg",
+      "initiatorType": "other",
+      "transferSize": 656,
+      "decodedBodySize": 356,
+      "duration": 67
+    },
+    {
+      "name": "https://how-its-wired.vercel.app/favicon.svg",
+      "initiatorType": "other",
+      "transferSize": 0,
+      "decodedBodySize": 356,
+      "duration": 61
+    }
+  ],
+  "bodyTextPreview": "HOME LESSONS COMPONENTS SETTINGS EN LANGUAGE DESIGNED BY x.com/DilumSanjaya HOW IT’S WIRED SWITCH ON · TRIP · UNDERSTAND 3D VIEW UNAVAILABLE The 3D scene is drawn with WebGL, which this browser has turned off. Turn on hardware acceleration in its settings, or try another browser — the lessons and their maths still work. THE DISTRIBUTION BOARD 0/7 DEC 04, 2026 17:09:48 OVERVIEW COMPONENTS CIRCUIT MATHS CIRCUIT POWER OFF A trip switch (also called a breaker, or MCB) cut open, so you can see what makes it switch itself off. Make too much current flow, and watch what throws its contacts open. MAKE TOO MUCH CURRENT FLOW PLUG IN A KETTLE AND A TOASTER TOO SHORT CIRCUIT: JOIN LIVE TO NEUTRAL The power is off. Switch it back on with the Power button above. 230 V B16 MCB Heater 2 kW TRIP CURVE · TYPE B no current 0.01 1 100 10k 1 10 100 × rating (×) time to trip (s) bimetal: slow coil: at once MCB-CASE RATING 6 A 10 A 16 A 20 A 32 A TYPE Type B Type C Type D The coil trips it from 3 to 5 times its rating: for homes: lights and sockets. LESSON: THE DISTRIBUTION BOARD 1. INSIDE THE BOARD 2. WHAT CAN GO WRONG 3. THE FUSE 4. HOW A TRIP SWITCH WORKS 5. THE RCD 6. EARTHING 7. WHY DID IT TRIP?"
+}

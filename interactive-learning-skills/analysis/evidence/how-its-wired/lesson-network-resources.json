@@ -1,0 +1,123 @@
+[
+  {
+    "url": "https://how-its-wired.vercel.app/trip-switch",
+    "status": 200,
+    "mimeType": "text/html",
+    "type": "Document",
+    "encodedDataLength": 437,
+    "headers": {
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "url": "https://how-its-wired.vercel.app/assets/index-DFPTKOD0.css",
+    "status": 200,
+    "mimeType": "text/css",
+    "type": "Stylesheet",
+    "encodedDataLength": 155,
+    "headers": {
+      "content-type": "text/css; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://how-its-wired.vercel.app/assets/sofia-sans-semi-condensed-latin-wght-normal-Df06O0-v.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 217,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://how-its-wired.vercel.app/assets/index-Bh52cFWa.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 140,
+    "headers": {
+      "content-type": "application/javascript; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://how-its-wired.vercel.app/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 140,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://how-its-wired.vercel.app/assets/sofia-sans-latin-wght-normal-CBs5hgTa.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 136,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://how-its-wired.vercel.app/site.webmanifest",
+    "status": 200,
+    "mimeType": "application/manifest+json",
+    "type": "Manifest",
+    "encodedDataLength": 428,
+    "headers": {
+      "content-type": "application/manifest+json; charset=utf-8",
+      "cache-control": "public, max-age=2592000, stale-while-revalidate=604800"
+    }
+  },
+  {
+    "url": "https://how-its-wired.vercel.app/assets/three-Lc2jZ8lY.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 112,
+    "headers": {
+      "content-type": "application/javascript; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://how-its-wired.vercel.app/favicon.svg",
+    "status": 200,
+    "mimeType": "image/svg+xml",
+    "type": "Other",
+    "encodedDataLength": 221,
+    "headers": {
+      "content-type": "image/svg+xml",
+      "cache-control": "public, max-age=2592000, stale-while-revalidate=604800"
+    }
+  },
+  {
+    "url": "https://how-its-wired.vercel.app/favicon.svg",
+    "status": 200,
+    "mimeType": "image/svg+xml",
+    "type": "Other",
+    "encodedDataLength": 0,
+    "headers": {
+      "content-type": "image/svg+xml",
+      "cache-control": "public, max-age=2592000, stale-while-revalidate=604800"
+    }
+  },
+  {
+    "url": "https://how-its-wired.vercel.app/assets/app-BFSXYimz.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 112,
+    "headers": {
+      "content-type": "application/javascript; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "url": "https://designed-to-scale.vercel.app/",
+    "status": 200,
+    "mimeType": "text/html",
+    "type": "Document",
+    "encodedDataLength": 445,
+    "headers": {
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "url": "https://designed-to-scale.vercel.app/assets/index-D3X9mk_0.css",
+    "status": 200,
+    "mimeType": "text/css",
+    "type": "Stylesheet",
+    "encodedDataLength": 188,
+    "headers": {
+      "content-type": "text/css; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://designed-to-scale.vercel.app/assets/index-BjdPFbgR.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 141,
+    "headers": {
+      "content-type": "application/javascript; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.25 0 0 0 0 0.18 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E",
+    "status": 200,
+    "mimeType": "image/svg+xml",
+    "type": "Image",
+    "encodedDataLength": 0,
+    "headers": {
+      "content-type": "image/svg+xml"
+    }
+  },
+  {
+    "url": "https://designed-to-scale.vercel.app/site.webmanifest",
+    "status": 200,
+    "mimeType": "application/manifest+json",
+    "type": "Manifest",
+    "encodedDataLength": 452,
+    "headers": {
+      "content-type": "application/manifest+json; charset=utf-8",
+      "cache-control": "public, max-age=86400, stale-while-revalidate=604800"
+    }
+  },
+  {
+    "url": "https://designed-to-scale.vercel.app/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 183,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://designed-to-scale.vercel.app/icon-192.png",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Other",
+    "encodedDataLength": 211,
+    "headers": {
+      "content-type": "image/png",
+      "cache-control": "public, max-age=86400, stale-while-revalidate=604800"
+    }
+  }
+]

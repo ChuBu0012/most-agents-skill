@@ -1,0 +1,121 @@
+[
+  {
+    "url": "https://learn-arduino-red.vercel.app/",
+    "status": 200,
+    "mimeType": "text/html",
+    "type": "Document",
+    "encodedDataLength": 422,
+    "headers": {
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "url": "https://learn-arduino-red.vercel.app/assets/index-DWuxqWiy.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 196,
+    "headers": {
+      "content-type": "application/javascript; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://learn-arduino-red.vercel.app/assets/index-CPglI-7n.css",
+    "status": 200,
+    "mimeType": "text/css",
+    "type": "Stylesheet",
+    "encodedDataLength": 131,
+    "headers": {
+      "content-type": "text/css; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://learn-arduino-red.vercel.app/assets/asap-latin-wdth-normal-DRCNczLZ.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 147,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://learn-arduino-red.vercel.app/site.webmanifest",
+    "status": 200,
+    "mimeType": "application/manifest+json",
+    "type": "Manifest",
+    "encodedDataLength": 404,
+    "headers": {
+      "content-type": "application/manifest+json; charset=utf-8",
+      "cache-control": "public, max-age=604800"
+    }
+  },
+  {
+    "url": "https://learn-arduino-red.vercel.app/favicon.svg",
+    "status": 200,
+    "mimeType": "image/svg+xml",
+    "type": "Other",
+    "encodedDataLength": 169,
+    "headers": {
+      "content-type": "image/svg+xml",
+      "cache-control": "public, max-age=604800"
+    }
+  },
+  {
+    "url": "https://learn-arduino-red.vercel.app/favicon.svg",
+    "status": 200,
+    "mimeType": "image/svg+xml",
+    "type": "Other",
+    "encodedDataLength": 0,
+    "headers": {
+      "content-type": "image/svg+xml",
+      "cache-control": "public, max-age=604800"
+    }
+  },
+  {
+    "url": "https://learn-arduino-red.vercel.app/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 420,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://learn-arduino-red.vercel.app/assets/main-3CRPKzgL.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 166,
+    "headers": {
+      "content-type": "application/javascript; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "blob:https://learn-arduino-red.vercel.app/c21a8491-a4ca-44f4-b1bf-fe7fb36d65a4",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Image",
+    "encodedDataLength": -1,
+    "headers": {
+      "content-type": "image/png"
+    }
+  },
+  {
+    "url": "blob:https://learn-arduino-red.vercel.app/deb40cf9-0dc8-40e5-8d1a-10474ff1c834",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Image",
+    "encodedDataLength": -1,
+    "headers": {
+      "content-type": "image/png"
+    }
+  }
+]

@@ -1,0 +1,1064 @@
+{
+  "finalUrl": "https://well-structured-queries.vercel.app/inner-join/2",
+  "title": "INNER JOIN · Well-Structured Queries",
+  "metaTags": [
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0"
+    },
+    {
+      "name": "description",
+      "content": "Learn SQL by watching it run: every step shows the database, the query result and the app built from it, animated as the data and the query change. 57 lessons in 9 chapters, 278 steps."
+    },
+    {
+      "name": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "og:site_name",
+      "content": "Well-Structured Queries"
+    },
+    {
+      "name": "og:title",
+      "content": "Well-Structured Queries · Learn SQL by watching it run"
+    },
+    {
+      "name": "og:description",
+      "content": "Learn SQL by watching it run: every step shows the database, the query result and the app built from it, animated as the data and the query change. 57 lessons in 9 chapters, 278 steps."
+    },
+    {
+      "name": "og:url",
+      "content": "https://well-structured-queries.vercel.app/"
+    },
+    {
+      "name": "og:image",
+      "content": "https://well-structured-queries.vercel.app/og/well-structured-queries.jpg"
+    },
+    {
+      "name": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "Well-Structured Queries: a database, a query result and an app, side by side"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Well-Structured Queries · Learn SQL by watching it run"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Learn SQL by watching it run: every step shows the database, the query result and the app built from it, animated as the data and the query change. 57 lessons in 9 chapters, 278 steps."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://well-structured-queries.vercel.app/og/well-structured-queries.jpg"
+    },
+    {
+      "name": "twitter:creator",
+      "content": "@DilumSanjaya"
+    },
+    {
+      "name": "theme-color",
+      "content": "#f3f0e9"
+    }
+  ],
+  "fingerprints": {
+    "hasNextData": false,
+    "hasNuxt": false,
+    "hasVite": true,
+    "hasReactRootKey": false,
+    "hasVueApp": false,
+    "hasSvelteClass": false,
+    "hasTailwindIndicators": false,
+    "htmlClasses": "",
+    "bodyClasses": ""
+  },
+  "scripts": [
+    "/assets/index-CfNQlW8N.js"
+  ],
+  "stylesheets": [
+    "/assets/index-BppmqLjf.css"
+  ],
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "Join on the key"
+    }
+  ],
+  "navLinks": [
+    {
+      "text": "Well-Structured Queries",
+      "href": "/"
+    },
+    {
+      "text": "Learn",
+      "href": "/"
+    },
+    {
+      "text": "𝕏 designed by @DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    },
+    {
+      "text": "How apps talk to databases",
+      "href": "/app-db/1"
+    },
+    {
+      "text": "Tables, rows & columns",
+      "href": "/tables/1"
+    },
+    {
+      "text": "SELECT",
+      "href": "/select/1"
+    },
+    {
+      "text": "Filtering with WHERE",
+      "href": "/where/1"
+    },
+    {
+      "text": "ORDER BY & LIMIT",
+      "href": "/order-limit/1"
+    },
+    {
+      "text": "DISTINCT",
+      "href": "/distinct/1"
+    },
+    {
+      "text": "NULL",
+      "href": "/null/1"
+    },
+    {
+      "text": "CASE",
+      "href": "/case/1"
+    },
+    {
+      "text": "Keys & relationships",
+      "href": "/keys/1"
+    },
+    {
+      "text": "INNER JOIN",
+      "href": "/inner-join/1"
+    },
+    {
+      "text": "LEFT JOIN",
+      "href": "/left-join/1"
+    },
+    {
+      "text": "RIGHT & FULL OUTER JOIN",
+      "href": "/right-full-join/1"
+    },
+    {
+      "text": "CROSS JOIN",
+      "href": "/cross-join/1"
+    },
+    {
+      "text": "Self join",
+      "href": "/self-join/1"
+    },
+    {
+      "text": "The WHERE that undoes a LEFT JOIN",
+      "href": "/left-join-where/1"
+    },
+    {
+      "text": "EXISTS & NOT EXISTS",
+      "href": "/exists/1"
+    },
+    {
+      "text": "COUNT, SUM, AVG, MIN, MAX",
+      "href": "/aggregates/1"
+    },
+    {
+      "text": "Working with dates",
+      "href": "/dates/1"
+    },
+    {
+      "text": "GROUP BY",
+      "href": "/group-by/1"
+    },
+    {
+      "text": "Row explosion",
+      "href": "/row-explosion/1"
+    },
+    {
+      "text": "WHERE vs HAVING",
+      "href": "/where-having/1"
+    },
+    {
+      "text": "COUNT(*) vs COUNT(column)",
+      "href": "/count-null/1"
+    },
+    {
+      "text": "Pivoting",
+      "href": "/pivot/1"
+    },
+    {
+      "text": "The order a query runs in",
+      "href": "/query-order/1"
+    },
+    {
+      "text": "Subqueries",
+      "href": "/subquery/1"
+    },
+    {
+      "text": "Correlated subqueries",
+      "href": "/correlated/1"
+    },
+    {
+      "text": "CTEs",
+      "href": "/cte/1"
+    },
+    {
+      "text": "Recursive CTEs",
+      "href": "/recursive/1"
+    },
+    {
+      "text": "Views",
+      "href": "/views/1"
+    },
+    {
+      "text": "UNION & UNION ALL",
+      "href": "/union/1"
+    },
+    {
+      "text": "INTERSECT & EXCEPT",
+      "href": "/intersect-except/1"
+    },
+    {
+      "text": "Windows vs GROUP BY",
+      "href": "/window-vs-group/1"
+    },
+    {
+      "text": "PARTITION BY",
+      "href": "/partition-by/1"
+    },
+    {
+      "text": "ROW_NUMBER, RANK, DENSE_RANK",
+      "href": "/ranking/1"
+    },
+    {
+      "text": "Top N per group",
+      "href": "/top-n/1"
+    },
+    {
+      "text": "Running totals & moving averages",
+      "href": "/running-totals/1"
+    },
+    {
+      "text": "LAG & LEAD",
+      "href": "/lag-lead/1"
+    },
+    {
+      "text": "INSERT, UPDATE, DELETE",
+      "href": "/changing-data/1"
+    },
+    {
+      "text": "Keys & constraints",
+      "href": "/constraints/1"
+    },
+    {
+      "text": "Foreign keys & cascades",
+      "href": "/foreign-keys/1"
+    },
+    {
+      "text": "Upserts",
+      "href": "/upsert/1"
+    },
+    {
+      "text": "Transactions",
+      "href": "/transactions/1"
+    },
+    {
+      "text": "How an index works",
+      "href": "/index-basics/1"
+    },
+    {
+      "text": "B-trees",
+      "href": "/btrees/1"
+    },
+    {
+      "text": "Composite indexes",
+      "href": "/composite-index/1"
+    },
+    {
+      "text": "The cost of indexes",
+      "href": "/index-cost/1"
+    },
+    {
+      "text": "Reading a query plan",
+      "href": "/query-plan/1"
+    },
+    {
+      "text": "SQL injection & parameters",
+      "href": "/sql-injection/1"
+    },
+    {
+      "text": "N+1 queries",
+      "href": "/n-plus-one/1"
+    },
+    {
+      "text": "Pagination that holds up",
+      "href": "/pagination/1"
+    },
+    {
+      "text": "Two users at once",
+      "href": "/two-users/1"
+    },
+    {
+      "text": "Changing a live schema",
+      "href": "/live-schema/1"
+    },
+    {
+      "text": "Normalization",
+      "href": "/normalization/1"
+    },
+    {
+      "text": "One-to-many & many-to-many",
+      "href": "/many-to-many/1"
+    },
+    {
+      "text": "Choosing keys",
+      "href": "/choosing-keys/1"
+    },
+    {
+      "text": "Data types",
+      "href": "/data-types/1"
+    },
+    {
+      "text": "When to denormalize",
+      "href": "/denormalize/1"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Practice",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Cheatsheets",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Challenges",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Progress",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Search lessons, clauses… ⌘ K",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "EN",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Toggle theme",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "02 Joins INNER JOIN",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Hide course",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "01. Tables & Queries0/8",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "02. Joins0/8",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "03. Aggregation0/8",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "04. Subqueries, CTEs & Sets0/7",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "05. Window Functions0/6",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "06. Changing Data0/5",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "07. Indexes & Performance0/5",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "08. Databases in Real Apps0/5",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "09. Designing Tables0/5",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Show earlier steps",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "1 Two tables, one page",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "2 Join on the key",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "3 Each pair becomes a row",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "4 No partner, no row",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "5 New data, new card",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Show later steps",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Back",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Next: Each pair becomes a row",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "EN EnglishEnglish",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "ES EspañolSpanish",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "PT PortuguêsPortuguese",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "FR FrançaisFrench",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "IT ItalianoItalian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "DE DeutschGerman",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "NL NederlandsDutch",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "PL PolskiPolish",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "TR TürkçeTurkish",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "ID Bahasa IndonesiaIndonesian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "VI Tiếng ViệtVietnamese",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "EL ΕλληνικάGreek",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "UA УкраїнськаUkrainian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "RU РусскийRussian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "简 简体中文Simplified Chinese",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "繁 繁體中文Traditional Chinese",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "JA 日本語Japanese",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "KO 한국어Korean",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "HI हिन्दीHindi",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "AR العربيةArabic",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "HE עבריתHebrew",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    }
+  ],
+  "controls": {
+    "inputs": [
+      {
+        "type": "text",
+        "min": null,
+        "max": null,
+        "step": null,
+        "ariaLabel": null
+      }
+    ],
+    "selects": 0,
+    "textareas": 0,
+    "details": 0,
+    "slidersRole": 0,
+    "tabsRole": 0,
+    "dialogsRole": 1,
+    "monacoCount": 0,
+    "codemirrorCount": 0,
+    "ariaElementCount": 9
+  },
+  "reducedMotionRules": 2,
+  "canvases": [],
+  "canvasContextsCaptured": [],
+  "workersCaptured": [],
+  "audioConstructed": false,
+  "svgSummary": {
+    "totalCount": 150,
+    "largest": [
+      {
+        "className": "sc-links",
+        "width": 1060,
+        "height": 775,
+        "nodeCount": 23,
+        "paths": 13,
+        "circles": 4,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 6
+      },
+      {
+        "className": "ico",
+        "width": 16,
+        "height": 16,
+        "nodeCount": 6,
+        "paths": 6,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 34,
+        "height": 34,
+        "nodeCount": 5,
+        "paths": 3,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "ico",
+        "width": 16,
+        "height": 16,
+        "nodeCount": 5,
+        "paths": 5,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "ico",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 5,
+        "paths": 4,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "ico",
+        "width": 13,
+        "height": 13,
+        "nodeCount": 4,
+        "paths": 3,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "ico",
+        "width": 13,
+        "height": 13,
+        "nodeCount": 4,
+        "paths": 3,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "ico",
+        "width": 16,
+        "height": 16,
+        "nodeCount": 4,
+        "paths": 4,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "ico tone-ico",
+        "width": 16,
+        "height": 16,
+        "nodeCount": 4,
+        "paths": 4,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "ico",
+        "width": 16,
+        "height": 16,
+        "nodeCount": 3,
+        "paths": 3,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      }
+    ]
+  },
+  "loadedFonts": [
+    {
+      "family": "Inter Variable",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Inter Variable",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Variable",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "JetBrains Mono Variable",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "typography": {
+    "body": {
+      "fontFamily": "\"Inter Variable\", Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "fontSize": "14px",
+      "color": "rgb(31, 29, 26)",
+      "backgroundColor": "rgb(243, 240, 233)"
+    },
+    "h1": null,
+    "code": {
+      "fontFamily": "\"JetBrains Mono Variable\", \"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "fontSize": "12.32px"
+    }
+  },
+  "cssVars": {
+    "--sans": "\"Inter Variable\", Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "--mono": "\"JetBrains Mono Variable\", \"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+    "--bg": "#f3f0e9",
+    "--surface": "#fbfaf6",
+    "--surface-2": "#f5f2eb",
+    "--surface-3": "#ece8de",
+    "--line": "#e5e0d5",
+    "--line-2": "#d6d0c3",
+    "--ink": "#1f1d1a",
+    "--ink-2": "#47443e",
+    "--muted": "#898478",
+    "--faint": "#b3ada1",
+    "--accent": "#e8714f",
+    "--accent-2": "#d65d3b",
+    "--accent-soft": "#fbe3d9",
+    "--a": "#e8714f",
+    "--a-soft": "#fde6dd",
+    "--a-side": "#f2b4a0",
+    "--a-ink": "#b94a2a",
+    "--b": "#2e9387",
+    "--b-soft": "#d7eeea",
+    "--b-side": "#93cdc5",
+    "--b-ink": "#1e6e64",
+    "--c": "#e0a030",
+    "--c-soft": "#fbeecf",
+    "--c-ink": "#94650f",
+    "--ok": "#3f9a62",
+    "--ok-soft": "#dcf1e3",
+    "--warn": "#d6544a",
+    "--warn-soft": "#fbe1de",
+    "--null": "#9f998d",
+    "--code-bg": "#24221f",
+    "--code-line": "#2f2c28",
+    "--code-hl": "#4a2a24",
+    "--code-ink": "#ebe5d9",
+    "--logo-bg": "#1f1d1a",
+    "--logo-fg": "#f3f0e9",
+    "--radius": "14px",
+    "--shadow": "0 1px 0 #1f1d1a0a, 0 8px 24px -16px #1f1d1a2e",
+    "--lightningcss-light": "initial",
+    "--lightningcss-dark": "",
+    "--face": "#fffdf9",
+    "--edge": "#1f1d1a",
+    "--row-idle": "#f7f4ed",
+    "--ui-face": "#fff",
+    "--grid": "#1f1d1a0e",
+    "--grid-major": "#1f1d1a1a",
+    "--halo": "var(--surface-2)"
+  },
+  "perfResources": [
+    {
+      "name": "https://well-structured-queries.vercel.app/assets/index-CfNQlW8N.js",
+      "initiatorType": "script",
+      "transferSize": 133316,
+      "decodedBodySize": 402097,
+      "duration": 83
+    },
+    {
+      "name": "https://well-structured-queries.vercel.app/assets/index-BppmqLjf.css",
+      "initiatorType": "link",
+      "transferSize": 14723,
+      "decodedBodySize": 60941,
+      "duration": 84
+    },
+    {
+      "name": "https://well-structured-queries.vercel.app/site.webmanifest",
+      "initiatorType": "link",
+      "transferSize": 793,
+      "decodedBodySize": 493,
+      "duration": 138
+    },
+    {
+      "name": "https://well-structured-queries.vercel.app/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "initiatorType": "css",
+      "transferSize": 48556,
+      "decodedBodySize": 48256,
+      "duration": 84
+    },
+    {
+      "name": "https://well-structured-queries.vercel.app/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+      "initiatorType": "css",
+      "transferSize": 40704,
+      "decodedBodySize": 40404,
+      "duration": 88
+    },
+    {
+      "name": "https://well-structured-queries.vercel.app/icon-192.png",
+      "initiatorType": "other",
+      "transferSize": 6419,
+      "decodedBodySize": 6119,
+      "duration": 42
+    },
+    {
+      "name": "https://well-structured-queries.vercel.app/favicon.svg",
+      "initiatorType": "other",
+      "transferSize": 602,
+      "decodedBodySize": 302,
+      "duration": 44
+    }
+  ],
+  "bodyTextPreview": "Well-Structured Queries Learn Practice Cheatsheets Challenges Progress Search lessons, clauses… ⌘ K EN 𝕏 designed by @DilumSanjaya DATABASE customers 4 rows ID NAME CITY 1 Ava Paris 2 Ben Oslo 3 Cleo Lima 4 Dan Rome orders 5 rows ID CUSTOMER_ID ITEM TOTAL 101 1 Lamp 40 102 3 Desk 120 103 1 Chair 75 104 NULL Mug 12 105 2 Rug 60 QUERY RESULT result no query yet NAME CITY ITEM TOTAL The result appears here… APP shop.app/admin/orders Recent orders Needs: item, total, name, city All orders This week waiting for data… waiting for a query customers orders picked by query drag to pan · scroll to zoom · double-click to fit 02 Joins INNER JOIN 1 Two tables, one page 2 Join on the key 3 Each pair becomes a row 4 No partner, no row 5 New data, new card STEP 2 / 5 QUERY Join on the key INNER JOIN pairs each order with the customer whose id matches its customer_id. Every line in the diagram is one of those pairs. Ava has two orders, so she is paired twice. Rows that find a partner rise up; rows that don’t stay flat. The pairs have been found, but they haven’t become result rows yet, so the page is still waiting. Back Next: Each pair becomes a row Result set not run yet NAME CITY ITEM TOTAL Query written, not run yet. SQL postgres 1 SELECT customers.name, customers.city, 2 orders.item, orders.total 3 FROM orders 4 INNER JOIN customers 5 ON orders.customer_id = customers.id; page re-runs Runs as No query yet. FROM JOIN WHERE GROUP BY HAVING SELECT DISTINCT ORDER BY LIMIT"
+}

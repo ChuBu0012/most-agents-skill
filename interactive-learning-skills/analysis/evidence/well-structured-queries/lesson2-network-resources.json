@@ -1,0 +1,90 @@
+[
+  {
+    "url": "https://well-structured-queries.vercel.app/btrees/2",
+    "status": 404,
+    "mimeType": "text/html",
+    "type": "Document",
+    "encodedDataLength": 455,
+    "headers": {
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "url": "https://well-structured-queries.vercel.app/assets/index-BppmqLjf.css",
+    "status": 200,
+    "mimeType": "text/css",
+    "type": "Stylesheet",
+    "encodedDataLength": 133,
+    "headers": {
+      "content-type": "text/css; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://well-structured-queries.vercel.app/assets/index-CfNQlW8N.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 196,
+    "headers": {
+      "content-type": "application/javascript; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://well-structured-queries.vercel.app/site.webmanifest",
+    "status": 200,
+    "mimeType": "application/manifest+json",
+    "type": "Manifest",
+    "encodedDataLength": 437,
+    "headers": {
+      "content-type": "application/manifest+json; charset=utf-8",
+      "cache-control": "public, max-age=0, must-revalidate"
+    }
+  },
+  {
+    "url": "https://well-structured-queries.vercel.app/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 178,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://well-structured-queries.vercel.app/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 133,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://well-structured-queries.vercel.app/icon-192.png",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Other",
+    "encodedDataLength": 148,
+    "headers": {
+      "content-type": "image/png",
+      "cache-control": "public, max-age=0, must-revalidate"
+    }
+  },
+  {
+    "url": "https://well-structured-queries.vercel.app/favicon.svg",
+    "status": 200,
+    "mimeType": "image/svg+xml",
+    "type": "Other",
+    "encodedDataLength": 151,
+    "headers": {
+      "content-type": "image/svg+xml",
+      "cache-control": "public, max-age=0, must-revalidate"
+    }
+  }
+]

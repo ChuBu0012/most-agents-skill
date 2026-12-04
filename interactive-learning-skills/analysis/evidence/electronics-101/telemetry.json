@@ -1,0 +1,1051 @@
+{
+  "finalUrl": "https://electronics-101-six.vercel.app/",
+  "title": "Electronics 101 — hands-on 3D lessons for beginners",
+  "metaTags": [
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "Learn electronics from scratch with free interactive 3D lessons: batteries, resistors, LEDs, capacitors, switches, transistors, sensors, op-amps, 555 timers and logic gates. Switch each circuit on, ch"
+    },
+    {
+      "name": "author",
+      "content": "Dilum Sanjaya"
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-image-preview:large"
+    },
+    {
+      "name": "theme-color",
+      "content": "#f6eddd"
+    },
+    {
+      "name": "color-scheme",
+      "content": "light"
+    },
+    {
+      "name": "application-name",
+      "content": "Electronics 101"
+    },
+    {
+      "name": "apple-mobile-web-app-title",
+      "content": "Electronics 101"
+    },
+    {
+      "name": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "og:site_name",
+      "content": "Electronics 101"
+    },
+    {
+      "name": "og:locale",
+      "content": "en_US"
+    },
+    {
+      "name": "og:title",
+      "content": "Electronics 101 — hands-on 3D lessons for beginners"
+    },
+    {
+      "name": "og:description",
+      "content": "Free interactive 3D lessons: switch each circuit on, change its parts and watch the current flow. Batteries, resistors, LEDs, capacitors, transistors, sensors and more."
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:creator",
+      "content": "@DilumSanjaya"
+    },
+    {
+      "name": "og:url",
+      "content": "https://electronics-101-six.vercel.app/"
+    },
+    {
+      "name": "og:image",
+      "content": "https://electronics-101-six.vercel.app/og-image.jpg?v=e3b8fd3e"
+    },
+    {
+      "name": "og:image:type",
+      "content": "image/jpeg"
+    },
+    {
+      "name": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "Electronics 101: hands-on lessons on an illustrated 3D workbench — a motor and fan, a water-tank capacitor, a transistor and LEDs"
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://electronics-101-six.vercel.app/og-image.jpg?v=e3b8fd3e"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Electronics 101: hands-on lessons on an illustrated 3D workbench — a motor and fan, a water-tank capacitor, a transistor and LEDs"
+    }
+  ],
+  "fingerprints": {
+    "hasNextData": false,
+    "hasNuxt": false,
+    "hasVite": true,
+    "hasReactRootKey": false,
+    "hasVueApp": false,
+    "hasSvelteClass": false,
+    "hasTailwindIndicators": false,
+    "htmlClasses": "has-fonts",
+    "bodyClasses": ""
+  },
+  "scripts": [
+    "/assets/index-D5regKeS.js"
+  ],
+  "stylesheets": [
+    "/assets/fonts-latin-D09RdYjp.css"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "ELECTRONICS 101"
+    },
+    {
+      "tag": "h3",
+      "text": "BATTERY"
+    },
+    {
+      "tag": "h3",
+      "text": "SWITCH"
+    },
+    {
+      "tag": "h3",
+      "text": "BULB"
+    },
+    {
+      "tag": "h2",
+      "text": "Circuit"
+    },
+    {
+      "tag": "h2",
+      "text": "CIRCUIT"
+    },
+    {
+      "tag": "h3",
+      "text": "SWITCH"
+    }
+  ],
+  "navLinks": [
+    {
+      "text": "HOME",
+      "href": "#"
+    },
+    {
+      "text": "LESSONS",
+      "href": "#"
+    },
+    {
+      "text": "COMPONENTS",
+      "href": "#"
+    },
+    {
+      "text": "SETTINGS",
+      "href": "#"
+    },
+    {
+      "text": "LANGUAGE EN",
+      "href": "#"
+    },
+    {
+      "text": "DESIGNED BY x.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    },
+    {
+      "text": "Designed byx.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Expand sidebar",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "BATTERY",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "SWITCH",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "BULB",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "span",
+      "role": "button",
+      "text": "",
+      "ariaLabel": "Resize the chart",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Fold the chart away",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Diagram",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Breadboard",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Close",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "See through the parts",
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom out",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom in",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Show all of it",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Turn left",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Turn right",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom out",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom in",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Reset view",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "View from above",
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "OVERVIEW",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "COMPONENTS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "CIRCUIT",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "MATHS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Open the circuit larger",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Put the values back",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Power off",
+      "ariaLabel": null,
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "g",
+      "role": "button",
+      "text": "closed",
+      "ariaLabel": "Change: Switch",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "LESSON: BASICS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Basics9 lessons 0/9",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Resistors10 lessons 0/10",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "LEDs & diodes8 lessons 0/8",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Capacitors9 lessons 0/9",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Switches & buttons4 lessons 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Transistors6 lessons 0/6",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Sensors7 lessons 0/7",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Op-amps & comparators5 lessons 0/5",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "The 555 timer4 lessons 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Logic & digital6 lessons 0/6",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "1. OPEN & CLOSED",
+      "ariaLabel": "Lesson 1: Open and closed circuits",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "2. CONDUCTORS & INSULATORS",
+      "ariaLabel": "Lesson 2: Conductors & insulators",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "3. VOLTS, AMPS & OHMS",
+      "ariaLabel": "Lesson 3: Volts, amps & ohms",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "4. TYPES OF CIRCUIT",
+      "ariaLabel": "Lesson 4: Types of circuit",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "5. SERIES & PARALLEL CELLS",
+      "ariaLabel": "Lesson 5: Batteries: series & parallel",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "6. AC AND DC",
+      "ariaLabel": "Lesson 6: AC and DC",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "7. USING A BREADBOARD",
+      "ariaLabel": "Lesson 7: Using a breadboard",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "8. USING A MULTIMETER",
+      "ariaLabel": "Lesson 8: Using a multimeter",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "9. KIRCHHOFF’S TWO RULES",
+      "ariaLabel": "Lesson 9: Kirchhoff’s two rules",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Scroll back",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Scroll on",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Previous lesson",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Next lesson",
+      "ariaPressed": null,
+      "ariaSelected": null
+    }
+  ],
+  "controls": {
+    "inputs": [
+      {
+        "type": "checkbox",
+        "min": null,
+        "max": null,
+        "step": null,
+        "ariaLabel": null
+      }
+    ],
+    "selects": 0,
+    "textareas": 0,
+    "details": 0,
+    "slidersRole": 0,
+    "tabsRole": 6,
+    "dialogsRole": 2,
+    "monacoCount": 0,
+    "codemirrorCount": 0,
+    "ariaElementCount": 50
+  },
+  "reducedMotionRules": 2,
+  "canvases": [
+    {
+      "id": "board-canvas",
+      "className": "",
+      "attrWidth": 1650,
+      "attrHeight": 1357,
+      "rectWidth": 947,
+      "rectHeight": 779
+    }
+  ],
+  "canvasContextsCaptured": [
+    {
+      "id": "board-canvas",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "webgl2"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 1024,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 1024,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 1024,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    }
+  ],
+  "workersCaptured": [],
+  "audioConstructed": false,
+  "svgSummary": {
+    "totalCount": 66,
+    "largest": [
+      {
+        "className": "traces",
+        "width": 1440,
+        "height": 900,
+        "nodeCount": 76,
+        "paths": 30,
+        "circles": 12,
+        "rects": 31,
+        "lines": 0,
+        "texts": 0,
+        "groups": 3
+      },
+      {
+        "className": "schematic is-on",
+        "width": 361,
+        "height": 184,
+        "nodeCount": 36,
+        "paths": 16,
+        "circles": 4,
+        "rects": 3,
+        "lines": 0,
+        "texts": 5,
+        "groups": 8
+      },
+      {
+        "className": "leaders is-free",
+        "width": 947,
+        "height": 779,
+        "nodeCount": 10,
+        "paths": 3,
+        "circles": 3,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 4
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 5,
+        "paths": 0,
+        "circles": 4,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "brand-logo",
+        "width": 50,
+        "height": 50,
+        "nodeCount": 4,
+        "paths": 3,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 19,
+        "height": 19,
+        "nodeCount": 4,
+        "paths": 2,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 4,
+        "paths": 4,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 29,
+        "height": 29,
+        "nodeCount": 3,
+        "paths": 1,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "callout-icon  ",
+        "width": 30,
+        "height": 30,
+        "nodeCount": 3,
+        "paths": 2,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "callout-icon  ",
+        "width": 30,
+        "height": 30,
+        "nodeCount": 3,
+        "paths": 1,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      }
+    ]
+  },
+  "loadedFonts": [
+    {
+      "family": "Barlow",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Ext",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Ext",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed Ext",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed Ext",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed Ext",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Ext",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Ext",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Ext",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Ext",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed Ext",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed Ext",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed Ext",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Ext",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Ext",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "typography": {
+    "body": {
+      "fontFamily": "Barlow, \"Barlow Ext\", system-ui, sans-serif",
+      "fontSize": "16px",
+      "color": "rgb(79, 83, 91)",
+      "backgroundColor": "rgb(246, 237, 221)"
+    },
+    "h1": {
+      "fontFamily": "\"Barlow Semi Condensed\", \"Barlow Semi Condensed Ext\", Barlow, \"Barlow Ext\", system-ui, sans-serif",
+      "fontSize": "36.5px",
+      "fontWeight": "600",
+      "color": "rgb(24, 33, 61)"
+    },
+    "code": null
+  },
+  "cssVars": {
+    "--bg": "#f6eddd",
+    "--bg-deep": "#efe3d1",
+    "--sidebar": "#e9dcca",
+    "--card": "#f9f2e5",
+    "--card-soft": "#faf4e9f7",
+    "--code-bg": "#f8f0e3",
+    "--line": "#cec0ad",
+    "--line-soft": "#e2d7c7",
+    "--navy": "#18213d",
+    "--navy-2": "#24304a",
+    "--ink": "#4f535b",
+    "--muted": "#696d74",
+    "--faint": "#ada293",
+    "--teal": "#1aa3a1",
+    "--teal-deep": "#3f7f8e",
+    "--trace": "#d3bea3",
+    "--track": "#e3d8ca",
+    "--kw": "#2a56a3",
+    "--fn": "#c0652d",
+    "--gutter": "#aaa59d",
+    "--sans": "\"Barlow\", \"Barlow Ext\", system-ui, sans-serif",
+    "--cond": "\"Barlow Semi Condensed\", \"Barlow Semi Condensed Ext\", \"Barlow\", \"Barlow Ext\", system-ui, sans-serif",
+    "--mono": "\"JetBrains Mono\", \"JetBrains Mono Ext\", ui-monospace, monospace",
+    "--lightningcss-light": "initial",
+    "--lightningcss-dark": ""
+  },
+  "perfResources": [
+    {
+      "name": "https://electronics-101-six.vercel.app/assets/fonts-latin-D09RdYjp.css",
+      "initiatorType": "link",
+      "transferSize": 157439,
+      "decodedBodySize": 210855,
+      "duration": 166
+    },
+    {
+      "name": "https://electronics-101-six.vercel.app/assets/three-D4ynir_D.js",
+      "initiatorType": "other",
+      "transferSize": 149711,
+      "decodedBodySize": 584442,
+      "duration": 132
+    },
+    {
+      "name": "https://electronics-101-six.vercel.app/assets/index-D5regKeS.js",
+      "initiatorType": "script",
+      "transferSize": 225738,
+      "decodedBodySize": 699141,
+      "duration": 163
+    }
+  ],
+  "bodyTextPreview": "HOME LESSONS COMPONENTS SETTINGS LANGUAGE EN DESIGNED BY x.com/DilumSanjaya ELECTRONICS 101 DISCOVER · EXPERIMENT · BUILD BATTERY Current leaves its + and comes back to −. SWITCH Click it to open or close the gap. BULB Lights only while the loop is closed. BATTERY SWITCH BULB 300 mA Drag or WASD to pan · Q / E to rotate · Scroll to zoom BASICS 0/9 DEC 04, 2026 17:16:47 OVERVIEW COMPONENTS CIRCUIT MATHS CIRCUIT Click a highlighted part to change it. 3 V + bulb closed 300 mA SWITCH A gap you can open and close: click it to lift the blade out of its clip, or drop it back in. Switch closed LESSON: BASICS 1. OPEN & CLOSED 2. CONDUCTORS & INSULATORS 3. VOLTS, AMPS & OHMS 4. TYPES OF CIRCUIT 5. SERIES & PARALLEL CELLS 6. AC AND DC 7. USING A BREADBOARD 8. USING A MULTIMETER 9. KIRCHHOFF’S TWO RULES"
+}

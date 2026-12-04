@@ -1,0 +1,178 @@
+[
+  {
+    "url": "https://spark-to-wheels.vercel.app/",
+    "status": 200,
+    "mimeType": "text/html",
+    "type": "Document",
+    "encodedDataLength": 420,
+    "headers": {
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/assets/barlow-condensed-latin-800-normal-BKzMuPgK.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 210,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/assets/barlow-semi-condensed-latin-500-normal-G0uxJNrM.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 143,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/assets/index-Bd9DUHj4.css",
+    "status": 200,
+    "mimeType": "text/css",
+    "type": "Stylesheet",
+    "encodedDataLength": 132,
+    "headers": {
+      "content-type": "text/css; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/assets/cycle-vOyQeQmk.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 113,
+    "headers": {
+      "content-type": "application/javascript; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/assets/index-t0WY3mWo.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 141,
+    "headers": {
+      "content-type": "application/javascript; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/assets/barlow-latin-400-normal-qiz4-Cze.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 132,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/site.webmanifest",
+    "status": 200,
+    "mimeType": "application/manifest+json",
+    "type": "Manifest",
+    "encodedDataLength": 413,
+    "headers": {
+      "content-type": "application/manifest+json; charset=utf-8",
+      "cache-control": "public, max-age=0, must-revalidate"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/assets/barlow-semi-condensed-latin-600-normal-BkLiAYu4.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 172,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 167,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/assets/barlow-semi-condensed-latin-700-normal-BpqDG8I9.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 176,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/assets/barlow-latin-600-normal-DILqtrty.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 354,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/assets/stage-MrpyxiA8.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 143,
+    "headers": {
+      "content-type": "application/javascript; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/favicon.svg",
+    "status": 200,
+    "mimeType": "image/svg+xml",
+    "type": "Other",
+    "encodedDataLength": 154,
+    "headers": {
+      "content-type": "image/svg+xml",
+      "cache-control": "public, max-age=0, must-revalidate"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/assets/kit-C3f__pYY.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 139,
+    "headers": {
+      "content-type": "application/javascript; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://spark-to-wheels.vercel.app/favicon.svg",
+    "status": 200,
+    "mimeType": "image/svg+xml",
+    "type": "Other",
+    "encodedDataLength": 46,
+    "headers": {
+      "content-type": "image/svg+xml",
+      "cache-control": "public, max-age=0, must-revalidate"
+    }
+  }
+]

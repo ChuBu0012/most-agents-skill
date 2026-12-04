@@ -1,0 +1,1094 @@
+{
+  "finalUrl": "https://designed-to-scale.vercel.app/#/consistent-hashing/3",
+  "title": "Consistent Hashing · System Design",
+  "metaTags": [
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "An interactive system design course: each idea is an animated diagram you step through — load balancing, caching, sharding, consensus, queues and whole-system designs, from one server to millions of u"
+    },
+    {
+      "name": "author",
+      "content": "Dilum Sanjaya"
+    },
+    {
+      "name": "theme-color",
+      "content": "#f4ebe0"
+    },
+    {
+      "name": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "og:site_name",
+      "content": "System Design"
+    },
+    {
+      "name": "og:title",
+      "content": "System Design — an interactive course"
+    },
+    {
+      "name": "og:description",
+      "content": "An interactive system design course: each idea is an animated diagram you step through — load balancing, caching, sharding, consensus, queues and whole-system designs, from one server to millions of u"
+    },
+    {
+      "name": "og:url",
+      "content": "https://designed-to-scale.vercel.app/"
+    },
+    {
+      "name": "og:image",
+      "content": "https://designed-to-scale.vercel.app/og.jpg"
+    },
+    {
+      "name": "og:image:type",
+      "content": "image/jpeg"
+    },
+    {
+      "name": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "System Design: an isometric diagram of users, a load balancer and three servers."
+    },
+    {
+      "name": "og:locale",
+      "content": "en_US"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:creator",
+      "content": "@DilumSanjaya"
+    },
+    {
+      "name": "twitter:title",
+      "content": "System Design — an interactive course"
+    },
+    {
+      "name": "twitter:description",
+      "content": "An interactive system design course: each idea is an animated diagram you step through — load balancing, caching, sharding, consensus, queues and whole-system designs, from one server to millions of u"
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://designed-to-scale.vercel.app/og.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "System Design: an isometric diagram of users, a load balancer and three servers."
+    }
+  ],
+  "fingerprints": {
+    "hasNextData": false,
+    "hasNuxt": false,
+    "hasVite": true,
+    "hasReactRootKey": false,
+    "hasVueApp": false,
+    "hasSvelteClass": false,
+    "hasTailwindIndicators": false,
+    "htmlClasses": "",
+    "bodyClasses": ""
+  },
+  "scripts": [
+    "/assets/index-BjdPFbgR.js"
+  ],
+  "stylesheets": [
+    "/assets/index-D3X9mk_0.css"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Consistent Hashing"
+    },
+    {
+      "tag": "h2",
+      "text": "Each key goes clockwise"
+    }
+  ],
+  "navLinks": [
+    {
+      "text": "System Design",
+      "href": "#/"
+    },
+    {
+      "text": "designed by @DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    },
+    {
+      "text": "How a Request Travels",
+      "href": "#/request-lifecycle/1"
+    },
+    {
+      "text": "Latency & Throughput",
+      "href": "#/latency-throughput/1"
+    },
+    {
+      "text": "Napkin Math",
+      "href": "#/napkin-math/1"
+    },
+    {
+      "text": "Vertical vs Horizontal",
+      "href": "#/vertical-horizontal/1"
+    },
+    {
+      "text": "Load Balancing",
+      "href": "#/load-balancing/1"
+    },
+    {
+      "text": "Stateless Services",
+      "href": "#/stateless/1"
+    },
+    {
+      "text": "Caching",
+      "href": "#/caching/1"
+    },
+    {
+      "text": "Content Delivery",
+      "href": "#/cdn/1"
+    },
+    {
+      "text": "SQL vs NoSQL",
+      "href": "#/sql-nosql/1"
+    },
+    {
+      "text": "Indexes",
+      "href": "#/indexes/1"
+    },
+    {
+      "text": "Storage Engines",
+      "href": "#/storage-engines/1"
+    },
+    {
+      "text": "Replication",
+      "href": "#/replication/1"
+    },
+    {
+      "text": "Sharding",
+      "href": "#/sharding/1"
+    },
+    {
+      "text": "Consistent Hashing",
+      "href": "#/consistent-hashing/1"
+    },
+    {
+      "text": "Unique IDs at Scale",
+      "href": "#/unique-ids/1"
+    },
+    {
+      "text": "CAP & Consistency",
+      "href": "#/cap/1"
+    },
+    {
+      "text": "Consensus & Leaders",
+      "href": "#/consensus/1"
+    },
+    {
+      "text": "Transactions & Isolation",
+      "href": "#/transactions/1"
+    },
+    {
+      "text": "Files & Media",
+      "href": "#/files/1"
+    },
+    {
+      "text": "REST, RPC & GraphQL",
+      "href": "#/apis/1"
+    },
+    {
+      "text": "Message Queues",
+      "href": "#/queues/1"
+    },
+    {
+      "text": "Pub/Sub & Events",
+      "href": "#/pubsub/1"
+    },
+    {
+      "text": "Real-time Updates",
+      "href": "#/realtime/1"
+    },
+    {
+      "text": "Redundancy & Failover",
+      "href": "#/redundancy/1"
+    },
+    {
+      "text": "Rate Limiting",
+      "href": "#/rate-limiting/1"
+    },
+    {
+      "text": "Timeouts & Retries",
+      "href": "#/timeouts-retries/1"
+    },
+    {
+      "text": "Observability",
+      "href": "#/observability/1"
+    },
+    {
+      "text": "Monolith vs Microservices",
+      "href": "#/microservices/1"
+    },
+    {
+      "text": "Service Discovery",
+      "href": "#/service-discovery/1"
+    },
+    {
+      "text": "Sagas & Distributed Tx",
+      "href": "#/sagas/1"
+    },
+    {
+      "text": "Batch & Stream Processing",
+      "href": "#/batch-stream/1"
+    },
+    {
+      "text": "Authentication",
+      "href": "#/authentication/1"
+    },
+    {
+      "text": "Authorization",
+      "href": "#/authorization/1"
+    },
+    {
+      "text": "Encryption & Secrets",
+      "href": "#/encryption/1"
+    },
+    {
+      "text": "Testing",
+      "href": "#/testing/1"
+    },
+    {
+      "text": "CI/CD & Deployments",
+      "href": "#/cicd/1"
+    },
+    {
+      "text": "HLD & LLD",
+      "href": "#/hld-lld/1"
+    },
+    {
+      "text": "Design a URL Shortener",
+      "href": "#/design-url-shortener/1"
+    },
+    {
+      "text": "Design a News Feed",
+      "href": "#/design-news-feed/1"
+    },
+    {
+      "text": "Design a Chat System",
+      "href": "#/design-chat/1"
+    },
+    {
+      "text": "designed by@DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Open the course menu",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Learn",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Practice",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Design Lab",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Cheatsheets",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Search lessons & concepts… ⌘K",
+      "ariaLabel": "Search the course",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "EN",
+      "ariaLabel": "Language: English",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "EnglishEnglish",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "ES EspañolSpanish",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "PT PortuguêsPortuguese",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "FR FrançaisFrench",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "IT ItalianoItalian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "DE DeutschGerman",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "NL NederlandsDutch",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "PL PolskiPolish",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "TR TürkçeTurkish",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "ID Bahasa IndonesiaIndonesian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "VI Tiếng ViệtVietnamese",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "EL ΕλληνικάGreek",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "UA УкраїнськаUkrainian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "RU РусскийRussian",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "简 简体中文Chinese (Simplified)",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "繁 繁體中文Chinese (Traditional)",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "JA 日本語Japanese",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "KO 한국어Korean",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "HI हिन्दीHindi",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "AR العربيةArabic",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "menuitemradio",
+      "text": "HE עבריתHebrew",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Switch to dark theme",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Learn",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Practice",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Design Lab",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Cheatsheets",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Close the course menu",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "01. Foundations 0/3",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "02. Scaling 0/5",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "03. Data & Storage 0/11",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "04. Communication 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "05. Reliability 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "06. Architecture 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "07. Security 0/3",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "08. Shipping 0/2",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "09. Whole Systems 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "PROGRESS 0 / 40",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "English",
+      "ariaLabel": "Language: English",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Fit",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Replay",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Pause",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Show the diagram full screen",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "1 The problem",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "2 The ring",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "3 Keys",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "4 Add a server",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "5 Remove one",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "6 Uneven",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "7 Virtual nodes",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "8 Replicas",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "9 Cache fleet",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "10 Recap",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Back",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Next: Add a server",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Clear",
+      "ariaLabel": "Clear search",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "esc",
+      "ariaLabel": "Close search",
+      "ariaPressed": null,
+      "ariaSelected": null
+    }
+  ],
+  "controls": {
+    "inputs": [
+      {
+        "type": "text",
+        "min": null,
+        "max": null,
+        "step": null,
+        "ariaLabel": null
+      }
+    ],
+    "selects": 0,
+    "textareas": 0,
+    "details": 0,
+    "slidersRole": 0,
+    "tabsRole": 0,
+    "dialogsRole": 1,
+    "monacoCount": 0,
+    "codemirrorCount": 0,
+    "ariaElementCount": 15
+  },
+  "reducedMotionRules": 1,
+  "canvases": [],
+  "canvasContextsCaptured": [],
+  "workersCaptured": [],
+  "audioConstructed": false,
+  "svgSummary": {
+    "totalCount": 109,
+    "largest": [
+      {
+        "className": "stage-svg",
+        "width": 804,
+        "height": 536,
+        "nodeCount": 199,
+        "paths": 51,
+        "circles": 19,
+        "rects": 8,
+        "lines": 0,
+        "texts": 8,
+        "groups": 41
+      },
+      {
+        "className": "i ",
+        "width": 12,
+        "height": 12,
+        "nodeCount": 9,
+        "paths": 8,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "logo",
+        "width": 26,
+        "height": 26,
+        "nodeCount": 7,
+        "paths": 3,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "i ",
+        "width": 11,
+        "height": 11,
+        "nodeCount": 6,
+        "paths": 6,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "i ",
+        "width": 11,
+        "height": 11,
+        "nodeCount": 5,
+        "paths": 5,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "i ",
+        "width": 15,
+        "height": 15,
+        "nodeCount": 4,
+        "paths": 3,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "i ",
+        "width": 15,
+        "height": 15,
+        "nodeCount": 4,
+        "paths": 2,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "i ",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 4,
+        "paths": 3,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "i ",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 4,
+        "paths": 2,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "i ",
+        "width": 10,
+        "height": 10,
+        "nodeCount": 4,
+        "paths": 0,
+        "circles": 0,
+        "rects": 2,
+        "lines": 2,
+        "texts": 0,
+        "groups": 0
+      }
+    ]
+  },
+  "loadedFonts": [
+    {
+      "family": "JetBrains Mono",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "typography": {
+    "body": {
+      "fontFamily": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "fontSize": "13px",
+      "color": "rgb(29, 27, 24)",
+      "backgroundColor": "rgb(244, 235, 224)"
+    },
+    "h1": {
+      "fontFamily": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "fontSize": "30px",
+      "fontWeight": "800",
+      "color": "rgb(29, 27, 24)"
+    },
+    "code": null
+  },
+  "cssVars": {
+    "--paper": "#f4ebe0",
+    "--paper-2": "#f7efe4",
+    "--sheet": "#f9f2e8",
+    "--card": "#f8f0e6",
+    "--card-2": "#f6eee3",
+    "--line": "#ddd3c5",
+    "--line-soft": "#e6ddd0",
+    "--line-strong": "#c6bbac",
+    "--edge": "#46413b",
+    "--ink": "#1d1b18",
+    "--ink-2": "#34302b",
+    "--muted": "#6f6961",
+    "--muted-2": "#8b847a",
+    "--green": "#cfe3b2",
+    "--green-2": "#b2d491",
+    "--green-3": "#7fc278",
+    "--green-tile": "#e8efd9",
+    "--green-tile-line": "#c9d6b3",
+    "--violet": "#e7ddf5",
+    "--violet-tile": "#ebe3f1",
+    "--violet-tile-line": "#d5c8e2",
+    "--orange": "#fcdcbd",
+    "--mint": "#dff0de",
+    "--rust": "#d0683a",
+    "--rust-2": "#d97a4f",
+    "--pop-shadow": "1.5px 2.5px 0 var(--drop)",
+    "--card-shadow": "inset 0 1px 0 var(--a-27), 0 1px 0 var(--a-28), 0 10px 22px -16px var(--a-29)",
+    "--radius": "12px",
+    "--font": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+    "--lightningcss-light": "initial",
+    "--lightningcss-dark": "",
+    "--drop": "var(--ink)",
+    "--drop-2": "var(--ink-2)",
+    "--c-12240f": "#12240f",
+    "--c-1d7066": "#1d7066",
+    "--c-1f3b1c": "#1f3b1c",
+    "--c-1f63a0": "#1f63a0",
+    "--c-24521c": "#24521c",
+    "--c-2a7a3d": "#2a7a3d",
+    "--c-2a9d8f": "#2a9d8f",
+    "--c-2f86ce": "#2f86ce",
+    "--c-2f8a43": "#2f8a43",
+    "--c-3f8f4e": "#3f8f4e",
+    "--c-3fa456": "#3fa456",
+    "--c-434e61": "#434e61",
+    "--c-4caf50": "#4caf50",
+    "--c-5a43a6": "#5a43a6",
+    "--c-5c564e": "#5c564e",
+    "--c-5d564e": "#5d564e",
+    "--c-5f584f": "#5f584f",
+    "--c-5fae57": "#5fae57",
+    "--c-626d26": "#626d26",
+    "--c-64728a": "#64728a",
+    "--c-6d4a0c": "#6d4a0c",
+    "--c-7c63d0": "#7c63d0",
+    "--c-7d241d": "#7d241d",
+    "--c-8c9a3c": "#8c9a3c",
+    "--c-8f2a22": "#8f2a22",
+    "--c-8f8478": "#8f8478",
+    "--c-8f877c": "#8f877c"
+  },
+  "perfResources": [
+    {
+      "name": "https://designed-to-scale.vercel.app/assets/index-BjdPFbgR.js",
+      "initiatorType": "script",
+      "transferSize": 240847,
+      "decodedBodySize": 792190,
+      "duration": 114
+    },
+    {
+      "name": "https://designed-to-scale.vercel.app/assets/index-D3X9mk_0.css",
+      "initiatorType": "link",
+      "transferSize": 13308,
+      "decodedBodySize": 51252,
+      "duration": 60
+    },
+    {
+      "name": "https://designed-to-scale.vercel.app/site.webmanifest",
+      "initiatorType": "link",
+      "transferSize": 846,
+      "decodedBodySize": 546,
+      "duration": 149
+    },
+    {
+      "name": "https://designed-to-scale.vercel.app/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+      "initiatorType": "css",
+      "transferSize": 40704,
+      "decodedBodySize": 40404,
+      "duration": 140
+    },
+    {
+      "name": "https://designed-to-scale.vercel.app/icon-192.png",
+      "initiatorType": "other",
+      "transferSize": 4754,
+      "decodedBodySize": 4454,
+      "duration": 259
+    }
+  ],
+  "bodyTextPreview": "System Design Learn Practice Design Lab Cheatsheets Search lessons & concepts… ⌘K EN designed by @DilumSanjaya Course 40 lessons 01. Foundations 0/3 How a Request Travels Latency & Throughput Napkin Math 02. Scaling 0/5 Vertical vs Horizontal Load Balancing Stateless Services Caching Content Delivery 03. Data & Storage 0/11 SQL vs NoSQL Indexes Storage Engines Replication Sharding Consistent Hashing Unique IDs at Scale CAP & Consistency Consensus & Leaders Transactions & Isolation Files & Media 04. Communication 0/4 REST, RPC & GraphQL Message Queues Pub/Sub & Events Real-time Updates 05. Reliability 0/4 Redundancy & Failover Rate Limiting Timeouts & Retries Observability 06. Architecture 0/4 Monolith vs Microservices Service Discovery Sagas & Distributed Tx Batch & Stream Processing 07. Security 0/3 Authentication Authorization Encryption & Secrets 08. Shipping 0/2 Testing CI/CD & Deployments 09. Whole Systems 0/4 HLD & LLD Design a URL Shortener Design a News Feed Design a Chat System PROGRESS 0 / 40 Foundations 0/3 Scaling 0/5 Data & Storage 0/11 Communication 0/4 Reliability 0/4 Architecture 0/4 Security 0/3 Shipping 0/2 Whole Systems 0/4 03. Data & Storage / Lesson 6 of 11 Consistent Hashing 10 min Intermediate 10 steps Add or remove servers and move only a sliver of the data. SERVERS ON RING 4 KEYS MOVED — BIGGEST SHARE 28% Replay Pause A D B C hash ring · 0 → 2³² key @ 160° key @ 54° request moving data / copies IN THIS LESSON Step 3 of 10 1 The problem 2 The ring 3 Keys 4 Add a server 5 Remove one 6 Uneven 7 Virtual nodes 8 Replicas 9 Cache fleet 10 Recap STEP 3 / 10 TECHNIQUE Each key goes clockwise Hash each key onto the ring too. A key belongs to the first server clockwise from it. The coloured arcs show which server owns which stretch; each dot is a key, coloured by its owner. Watch a lookup travel clockwise from a key to its server. KEY IDEA To find a key’s server: hash the key, walk clockwise, stop at the first server. Clients do this with a sorted list and a binary search. WHAT CHANGED + Keys on the ring ~ Each key owned by the next server clockwise Back Next: Add a server ← → step · R replay · Space pause YOU’LL LEARN Why hash % N reshuffles everything Keys belong to the next server clockwise Adding or removing a server moves one arc Virtual nodes even out the load Replicas on the ring, and cache clusters"
+}

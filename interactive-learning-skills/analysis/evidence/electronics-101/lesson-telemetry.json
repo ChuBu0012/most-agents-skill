@@ -1,0 +1,1150 @@
+{
+  "finalUrl": "https://electronics-101-six.vercel.app/cap-tank",
+  "title": "Like a water tank · Electronics 101",
+  "metaTags": [
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "Learn electronics from scratch with free interactive 3D lessons: batteries, resistors, LEDs, capacitors, switches, transistors, sensors, op-amps, 555 timers and logic gates. Switch each circuit on, ch"
+    },
+    {
+      "name": "author",
+      "content": "Dilum Sanjaya"
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-image-preview:large"
+    },
+    {
+      "name": "theme-color",
+      "content": "#f6eddd"
+    },
+    {
+      "name": "color-scheme",
+      "content": "light"
+    },
+    {
+      "name": "application-name",
+      "content": "Electronics 101"
+    },
+    {
+      "name": "apple-mobile-web-app-title",
+      "content": "Electronics 101"
+    },
+    {
+      "name": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "og:site_name",
+      "content": "Electronics 101"
+    },
+    {
+      "name": "og:locale",
+      "content": "en_US"
+    },
+    {
+      "name": "og:title",
+      "content": "Electronics 101 — hands-on 3D lessons for beginners"
+    },
+    {
+      "name": "og:description",
+      "content": "Free interactive 3D lessons: switch each circuit on, change its parts and watch the current flow. Batteries, resistors, LEDs, capacitors, transistors, sensors and more."
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:creator",
+      "content": "@DilumSanjaya"
+    },
+    {
+      "name": "og:url",
+      "content": "https://electronics-101-six.vercel.app/"
+    },
+    {
+      "name": "og:image",
+      "content": "https://electronics-101-six.vercel.app/og-image.jpg?v=e3b8fd3e"
+    },
+    {
+      "name": "og:image:type",
+      "content": "image/jpeg"
+    },
+    {
+      "name": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "Electronics 101: hands-on lessons on an illustrated 3D workbench — a motor and fan, a water-tank capacitor, a transistor and LEDs"
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://electronics-101-six.vercel.app/og-image.jpg?v=e3b8fd3e"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Electronics 101: hands-on lessons on an illustrated 3D workbench — a motor and fan, a water-tank capacitor, a transistor and LEDs"
+    }
+  ],
+  "fingerprints": {
+    "hasNextData": false,
+    "hasNuxt": false,
+    "hasVite": true,
+    "hasReactRootKey": false,
+    "hasVueApp": false,
+    "hasSvelteClass": false,
+    "hasTailwindIndicators": false,
+    "htmlClasses": "has-fonts has-chart",
+    "bodyClasses": ""
+  },
+  "scripts": [
+    "/assets/index-D5regKeS.js"
+  ],
+  "stylesheets": [
+    "/assets/fonts-latin-D09RdYjp.css"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "ELECTRONICS 101"
+    },
+    {
+      "tag": "h3",
+      "text": "SUPPLY TANK"
+    },
+    {
+      "tag": "h3",
+      "text": "TAP"
+    },
+    {
+      "tag": "h3",
+      "text": "NARROW PIPE"
+    },
+    {
+      "tag": "h3",
+      "text": "GLASS TANK"
+    },
+    {
+      "tag": "h3",
+      "text": "DRAIN"
+    },
+    {
+      "tag": "h2",
+      "text": "Circuit"
+    },
+    {
+      "tag": "h2",
+      "text": "CIRCUIT"
+    },
+    {
+      "tag": "h3",
+      "text": "MEDIUM TANK · THE CAPACITOR"
+    }
+  ],
+  "navLinks": [
+    {
+      "text": "HOME",
+      "href": "#"
+    },
+    {
+      "text": "LESSONS",
+      "href": "#"
+    },
+    {
+      "text": "COMPONENTS",
+      "href": "#"
+    },
+    {
+      "text": "SETTINGS",
+      "href": "#"
+    },
+    {
+      "text": "LANGUAGE EN",
+      "href": "#"
+    },
+    {
+      "text": "DESIGNED BY x.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    },
+    {
+      "text": "Designed byx.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Expand sidebar",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "SUPPLY TANK",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "TAP",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "NARROW PIPE",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "GLASS TANK",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "DRAIN",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "span",
+      "role": "button",
+      "text": "",
+      "ariaLabel": "Resize the chart",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Fold the chart away",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Diagram",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Breadboard",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Close",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "See through the parts",
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom out",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom in",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Show all of it",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Turn left",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Turn right",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom out",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom in",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Reset view",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "View from above",
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "OVERVIEW",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "COMPONENTS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "CIRCUIT",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "MATHS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Open the circuit larger",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Put the values back",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "TAP OPEN",
+      "ariaLabel": null,
+      "ariaPressed": "true",
+      "ariaSelected": null
+    },
+    {
+      "tag": "g",
+      "role": "button",
+      "text": "tap open",
+      "ariaLabel": "Change: Tap · the switch",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "g",
+      "role": "button",
+      "text": "medium pipe",
+      "ariaLabel": "Change: Medium pipe · the resistor",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "g",
+      "role": "button",
+      "text": "medium tank29.9 cm",
+      "ariaLabel": "Change: Medium tank · the capacitor",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "g",
+      "role": "button",
+      "text": "drain",
+      "ariaLabel": "Change: Drain · the push button",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "Small",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "Medium",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "Large",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "LESSON: CAPACITORS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Basics9 lessons 0/9",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Resistors10 lessons 0/10",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "LEDs & diodes8 lessons 0/8",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Capacitors9 lessons 0/9",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Switches & buttons4 lessons 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Transistors6 lessons 0/6",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Sensors7 lessons 0/7",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Op-amps & comparators5 lessons 0/5",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "The 555 timer4 lessons 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "option",
+      "text": "Logic & digital6 lessons 0/6",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "1. LIKE A WATER TANK",
+      "ariaLabel": "Lesson 1: Like a water tank",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "2. CHARGE IT UP",
+      "ariaLabel": "Lesson 2: Charge it up",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "3. FADING LIGHT",
+      "ariaLabel": "Lesson 3: Fading light",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "4. ONLY WHILE CHARGING",
+      "ariaLabel": "Lesson 4: Only while charging",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "5. SERIES & PARALLEL",
+      "ariaLabel": "Lesson 5: In series & parallel",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "6. SMOOTHING AC TO DC",
+      "ariaLabel": "Lesson 6: Smoothing",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "7. TIMED DELAY",
+      "ariaLabel": "Lesson 7: Timed delay",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "8. READING THE CODE",
+      "ariaLabel": "Lesson 8: Reading the code",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "li",
+      "role": "button",
+      "text": "9. TWO FLASHING LEDS",
+      "ariaLabel": "Lesson 9: Two flashing LEDs",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Scroll back",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Scroll on",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Previous lesson",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Next lesson",
+      "ariaPressed": null,
+      "ariaSelected": null
+    }
+  ],
+  "controls": {
+    "inputs": [],
+    "selects": 0,
+    "textareas": 0,
+    "details": 0,
+    "slidersRole": 0,
+    "tabsRole": 6,
+    "dialogsRole": 2,
+    "monacoCount": 0,
+    "codemirrorCount": 0,
+    "ariaElementCount": 54
+  },
+  "reducedMotionRules": 2,
+  "canvases": [
+    {
+      "id": "board-canvas",
+      "className": "",
+      "attrWidth": 1650,
+      "attrHeight": 1357,
+      "rectWidth": 947,
+      "rectHeight": 779
+    }
+  ],
+  "canvasContextsCaptured": [
+    {
+      "id": "board-canvas",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "webgl2"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 304,
+      "height": 136,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 96,
+      "height": 640,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 96,
+      "height": 640,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    }
+  ],
+  "workersCaptured": [],
+  "audioConstructed": false,
+  "svgSummary": {
+    "totalCount": 69,
+    "largest": [
+      {
+        "className": "traces",
+        "width": 1440,
+        "height": 900,
+        "nodeCount": 76,
+        "paths": 30,
+        "circles": 12,
+        "rects": 31,
+        "lines": 0,
+        "texts": 0,
+        "groups": 3
+      },
+      {
+        "className": "schematic is-on",
+        "width": 361,
+        "height": 184,
+        "nodeCount": 45,
+        "paths": 16,
+        "circles": 6,
+        "rects": 5,
+        "lines": 0,
+        "texts": 7,
+        "groups": 11
+      },
+      {
+        "className": "",
+        "width": 271,
+        "height": 145,
+        "nodeCount": 24,
+        "paths": 12,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 11,
+        "groups": 0
+      },
+      {
+        "className": "leaders is-free",
+        "width": 947,
+        "height": 779,
+        "nodeCount": 16,
+        "paths": 5,
+        "circles": 5,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 6
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 5,
+        "paths": 0,
+        "circles": 4,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "brand-logo",
+        "width": 50,
+        "height": 50,
+        "nodeCount": 4,
+        "paths": 3,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "callout-icon  ",
+        "width": 30,
+        "height": 30,
+        "nodeCount": 4,
+        "paths": 3,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 19,
+        "height": 19,
+        "nodeCount": 4,
+        "paths": 2,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 4,
+        "paths": 4,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 29,
+        "height": 29,
+        "nodeCount": 3,
+        "paths": 1,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      }
+    ]
+  },
+  "loadedFonts": [
+    {
+      "family": "Barlow",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Ext",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Ext",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed Ext",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed Ext",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed Ext",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Ext",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Ext",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Ext",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Ext",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed Ext",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed Ext",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed Ext",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Ext",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Ext",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "typography": {
+    "body": {
+      "fontFamily": "Barlow, \"Barlow Ext\", system-ui, sans-serif",
+      "fontSize": "16px",
+      "color": "rgb(79, 83, 91)",
+      "backgroundColor": "rgb(246, 237, 221)"
+    },
+    "h1": {
+      "fontFamily": "\"Barlow Semi Condensed\", \"Barlow Semi Condensed Ext\", Barlow, \"Barlow Ext\", system-ui, sans-serif",
+      "fontSize": "36.5px",
+      "fontWeight": "600",
+      "color": "rgb(24, 33, 61)"
+    },
+    "code": null
+  },
+  "cssVars": {
+    "--bg": "#f6eddd",
+    "--bg-deep": "#efe3d1",
+    "--sidebar": "#e9dcca",
+    "--card": "#f9f2e5",
+    "--card-soft": "#faf4e9f7",
+    "--code-bg": "#f8f0e3",
+    "--line": "#cec0ad",
+    "--line-soft": "#e2d7c7",
+    "--navy": "#18213d",
+    "--navy-2": "#24304a",
+    "--ink": "#4f535b",
+    "--muted": "#696d74",
+    "--faint": "#ada293",
+    "--teal": "#1aa3a1",
+    "--teal-deep": "#3f7f8e",
+    "--trace": "#d3bea3",
+    "--track": "#e3d8ca",
+    "--kw": "#2a56a3",
+    "--fn": "#c0652d",
+    "--gutter": "#aaa59d",
+    "--sans": "\"Barlow\", \"Barlow Ext\", system-ui, sans-serif",
+    "--cond": "\"Barlow Semi Condensed\", \"Barlow Semi Condensed Ext\", \"Barlow\", \"Barlow Ext\", system-ui, sans-serif",
+    "--mono": "\"JetBrains Mono\", \"JetBrains Mono Ext\", ui-monospace, monospace",
+    "--lightningcss-light": "initial",
+    "--lightningcss-dark": ""
+  },
+  "perfResources": [
+    {
+      "name": "https://electronics-101-six.vercel.app/assets/fonts-latin-D09RdYjp.css",
+      "initiatorType": "link",
+      "transferSize": 157439,
+      "decodedBodySize": 210855,
+      "duration": 161
+    },
+    {
+      "name": "https://electronics-101-six.vercel.app/assets/three-D4ynir_D.js",
+      "initiatorType": "other",
+      "transferSize": 149711,
+      "decodedBodySize": 584442,
+      "duration": 76
+    },
+    {
+      "name": "https://electronics-101-six.vercel.app/assets/index-D5regKeS.js",
+      "initiatorType": "script",
+      "transferSize": 225738,
+      "decodedBodySize": 699141,
+      "duration": 175
+    }
+  ],
+  "bodyTextPreview": "HOME LESSONS COMPONENTS SETTINGS LANGUAGE EN DESIGNED BY x.com/DilumSanjaya ELECTRONICS 101 DISCOVER · EXPERIMENT · BUILD SUPPLY TANK Kept full, like a battery. TAP Click it to open or shut it. NARROW PIPE Holds the flow back: a resistor. GLASS TANK Fills like a capacitor. DRAIN Hold it to empty the tank. SUPPLY TANK TAP NARROW PIPE GLASS TANK DRAIN 29.9 cm WATER IN THE TANK 29.9 cm 0 10 20 30 now −2.5 s −5 s −7.5 s −10 s cm 63% · after one τ Drag or WASD to pan · Q / E to rotate · Scroll to zoom CAPACITORS 0/9 DEC 04, 2026 17:17:30 OVERVIEW COMPONENTS CIRCUIT MATHS CIRCUIT TAP OPEN Click a highlighted part to change it. 30 cm + tap open medium pipe medium tank 29.9 cm drain MEDIUM TANK · THE CAPACITOR Fills until its water is as high as the supply’s (the red ring). A wider tank holds more water for the same height — like a bigger capacitance — and takes longer to fill. Click it to try another. TANK Small Medium Large About twice the water for the same height. LESSON: CAPACITORS 1. LIKE A WATER TANK 2. CHARGE IT UP 3. FADING LIGHT 4. ONLY WHILE CHARGING 5. SERIES & PARALLEL 6. SMOOTHING AC TO DC 7. TIMED DELAY 8. READING THE CODE 9. TWO FLASHING LEDS"
+}

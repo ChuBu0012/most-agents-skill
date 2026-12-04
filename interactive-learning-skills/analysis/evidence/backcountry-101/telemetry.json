@@ -1,0 +1,2397 @@
+{
+  "finalUrl": "https://backcountry-101.vercel.app/?lesson=fire",
+  "title": "Backcountry 101 · Survival skills, step by step, in 3D",
+  "metaTags": [
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0"
+    },
+    {
+      "name": "description",
+      "content": "Learn survival skills in interactive 3D: light a campfire, make a bow drill, filter water, build a lean-to, signal for rescue and pack a survival kit."
+    },
+    {
+      "name": "author",
+      "content": "Dilum Sanjaya"
+    },
+    {
+      "name": "theme-color",
+      "content": "#f2e8d5"
+    },
+    {
+      "name": "color-scheme",
+      "content": "light"
+    },
+    {
+      "name": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "og:site_name",
+      "content": "Backcountry 101"
+    },
+    {
+      "name": "og:title",
+      "content": "Backcountry 101"
+    },
+    {
+      "name": "og:description",
+      "content": "Survival skills, step by step, in interactive 3D: fire, water, shelter, signalling for rescue, foraging and a survival kit."
+    },
+    {
+      "name": "og:url",
+      "content": "https://backcountry-101.vercel.app/"
+    },
+    {
+      "name": "og:image",
+      "content": "https://backcountry-101.vercel.app/og.jpg"
+    },
+    {
+      "name": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "Backcountry 101: a campfire burning in a ring of stones, drawn in 3D on a topographic map"
+    },
+    {
+      "name": "og:locale",
+      "content": "en_US"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:creator",
+      "content": "@DilumSanjaya"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Backcountry 101: a campfire burning in a ring of stones, drawn in 3D on a topographic map"
+    }
+  ],
+  "fingerprints": {
+    "hasNextData": false,
+    "hasNuxt": false,
+    "hasVite": true,
+    "hasReactRootKey": false,
+    "hasVueApp": false,
+    "hasSvelteClass": false,
+    "hasTailwindIndicators": false,
+    "htmlClasses": "",
+    "bodyClasses": ""
+  },
+  "scripts": [
+    "/assets/index-C0Ksl-uG.js"
+  ],
+  "stylesheets": [
+    "/assets/app-wLg0GNXM.css"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "BACKCOUNTRY 101"
+    },
+    {
+      "tag": "h2",
+      "text": "GATHER MATERIALS"
+    },
+    {
+      "tag": "h2",
+      "text": "Lessons"
+    }
+  ],
+  "navLinks": [
+    {
+      "text": "MAKING FIRE",
+      "href": "/?lesson=fire"
+    },
+    {
+      "text": "ALL LESSONS",
+      "href": "/"
+    },
+    {
+      "text": "SIGNAL FOR RESCUE",
+      "href": "/?lesson=signal"
+    },
+    {
+      "text": "PACK A SURVIVAL KIT",
+      "href": "/?lesson=kit"
+    },
+    {
+      "text": "EDIBLE OR POISONOUS",
+      "href": "/?lesson=forage"
+    },
+    {
+      "text": "DESIGNED BY x.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    },
+    {
+      "text": "1. GATHER MATERIALS 1. GATHER MATERIALS",
+      "href": "#"
+    },
+    {
+      "text": "2. PREPARE FIRE RING 2. PREPARE FIRE RING",
+      "href": "#"
+    },
+    {
+      "text": "3. BUILD THE FIRE 3. BUILD THE FIRE",
+      "href": "#"
+    },
+    {
+      "text": "4. LIGHT IT 4. LIGHT IT",
+      "href": "#"
+    },
+    {
+      "text": "5. KEEP IT GOING 5. KEEP IT GOING",
+      "href": "#"
+    },
+    {
+      "text": "6. PUT IT OUT 6. PUT IT OUT",
+      "href": "#"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Expand sidebar",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "EN LANGUAGE ENGLISH",
+      "ariaLabel": "Language: English",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Rotate view counter-clockwise",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Reset view",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Rotate view clockwise",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Restart lesson",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Pause",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "1×",
+      "ariaLabel": "Playback speed",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "INSTRUCTIONS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "EXPLANATION",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "TIPS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Fullscreen",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "LESSON: MAKING FIRE",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Previous stage",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Next stage",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Close",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "All19",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Fire2",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Water2",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Shelter3",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Navigation3",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Food2",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Wildlife2",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Safety5",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Making fire Fire · 6 stages · 19 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Bow-drill fire Fire · 6 stages · 18 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Filtering water Water · 6 stages · 16 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Finding water Water · 6 stages · 18 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Building a lean-to Shelter · 6 stages · 15 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Essential knots Shelter · 5 stages · 17 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Pitch a tarp shelter Shelter · 6 stages · 14 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Find north with a shadow stick Navigation · 6 stages · 9 st",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Navigate by the stars Navigation · 6 stages · 17 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Map and compass Navigation · 6 stages · 17 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Explore Current Edible or poisonous Food · 6 to explore",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Explore Current Deadly mushrooms Food · 6 to explore",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Explore Current Dangerous or harmless Wildlife · 6 to explore",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Explore Current Animal tracks Wildlife · 6 to explore",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Lost? Stop and stay put Safety · 6 stages · 18 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Signal for rescue Safety · 6 stages · 19 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Dressing a wound Safety · 6 stages · 15 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Step by step Current Hypothermia: spot it, warm up Safety · 6 stages · 18 steps",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Explore Current Pack a survival kit Safety · 6 to explore",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    }
+  ],
+  "controls": {
+    "inputs": [],
+    "selects": 1,
+    "textareas": 0,
+    "details": 0,
+    "slidersRole": 0,
+    "tabsRole": 11,
+    "dialogsRole": 0,
+    "monacoCount": 0,
+    "codemirrorCount": 0,
+    "ariaElementCount": 25
+  },
+  "reducedMotionRules": 4,
+  "canvases": [
+    {
+      "id": null,
+      "className": "",
+      "attrWidth": 2756,
+      "attrHeight": 1800,
+      "rectWidth": 1378,
+      "rectHeight": 900
+    }
+  ],
+  "canvasContextsCaptured": [
+    {
+      "id": null,
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "webgl2"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 243,
+      "height": 135,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 130,
+      "height": 72,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 195,
+      "height": 108,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 98,
+      "height": 54,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 81,
+      "height": 45,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 146,
+      "height": 81,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 98,
+      "height": 54,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 65,
+      "height": 36,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 81,
+      "height": 45,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 65,
+      "height": 36,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 146,
+      "height": 86,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 93,
+      "height": 55,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 66,
+      "height": 39,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 106,
+      "height": 63,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 93,
+      "height": 55,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 106,
+      "height": 63,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 78,
+      "height": 63,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 63,
+      "height": 51,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 71,
+      "height": 57,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 71,
+      "height": 57,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 71,
+      "height": 57,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 63,
+      "height": 51,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 71,
+      "height": 57,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 77,
+      "height": 63,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 76,
+      "height": 62,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 72,
+      "height": 58,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 59,
+      "height": 47,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 72,
+      "height": 58,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 83,
+      "height": 67,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 67,
+      "height": 54,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 63,
+      "height": 51,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 63,
+      "height": 51,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 57,
+      "height": 46,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 61,
+      "height": 49,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 120,
+      "height": 155,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 72,
+      "height": 93,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 106,
+      "height": 136,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 72,
+      "height": 93,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 63,
+      "height": 81,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 120,
+      "height": 155,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 149,
+      "height": 192,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 87,
+      "height": 112,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 111,
+      "height": 143,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 63,
+      "height": 81,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 125,
+      "height": 161,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 82,
+      "height": 106,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 58,
+      "height": 75,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 72,
+      "height": 93,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 63,
+      "height": 81,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 159,
+      "height": 204,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 140,
+      "height": 180,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 63,
+      "height": 81,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 149,
+      "height": 192,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 82,
+      "height": 106,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 96,
+      "height": 124,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 101,
+      "height": 130,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 120,
+      "height": 155,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 125,
+      "height": 161,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 87,
+      "height": 112,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 63,
+      "height": 81,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 135,
+      "height": 174,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 72,
+      "height": 93,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 53,
+      "height": 68,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 63,
+      "height": 81,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 58,
+      "height": 75,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 82,
+      "height": 106,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 68,
+      "height": 87,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 87,
+      "height": 112,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 63,
+      "height": 81,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 102,
+      "height": 132,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 59,
+      "height": 76,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 66,
+      "height": 84,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 143,
+      "height": 184,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 78,
+      "height": 100,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 114,
+      "height": 146,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 77,
+      "height": 99,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 135,
+      "height": 174,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 114,
+      "height": 146,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 76,
+      "height": 97,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 89,
+      "height": 115,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 59,
+      "height": 76,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 65,
+      "height": 84,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 118,
+      "height": 152,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 60,
+      "height": 77,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 113,
+      "height": 145,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 79,
+      "height": 101,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 144,
+      "height": 185,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 74,
+      "height": 96,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 112,
+      "height": 144,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 119,
+      "height": 153,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 77,
+      "height": 100,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 142,
+      "height": 183,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 130,
+      "height": 167,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 109,
+      "height": 140,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 110,
+      "height": 142,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 68,
+      "height": 87,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 79,
+      "height": 102,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 89,
+      "height": 115,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 126,
+      "height": 162,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 113,
+      "height": 145,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 143,
+      "height": 185,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 72,
+      "height": 93,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 85,
+      "height": 109,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 132,
+      "height": 170,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 75,
+      "height": 96,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 136,
+      "height": 175,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 92,
+      "height": 118,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 134,
+      "height": 172,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 98,
+      "height": 126,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 78,
+      "height": 100,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 129,
+      "height": 166,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 76,
+      "height": 98,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 63,
+      "height": 81,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 62,
+      "height": 80,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 103,
+      "height": 133,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 121,
+      "height": 156,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 126,
+      "height": 162,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 67,
+      "height": 86,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 116,
+      "height": 149,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 102,
+      "height": 131,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 127,
+      "height": 164,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 113,
+      "height": 145,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 85,
+      "height": 109,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 70,
+      "height": 90,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 81,
+      "height": 105,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 137,
+      "height": 176,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 105,
+      "height": 135,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 102,
+      "height": 132,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 123,
+      "height": 158,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 81,
+      "height": 104,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 109,
+      "height": 140,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 67,
+      "height": 86,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 68,
+      "height": 88,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 127,
+      "height": 163,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 124,
+      "height": 159,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 82,
+      "height": 105,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 110,
+      "height": 141,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 125,
+      "height": 161,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 136,
+      "height": 175,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 87,
+      "height": 111,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 91,
+      "height": 117,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 139,
+      "height": 178,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 60,
+      "height": 77,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 80,
+      "height": 102,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 101,
+      "height": 130,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 143,
+      "height": 184,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 118,
+      "height": 152,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 2048,
+      "height": 1009,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 240,
+      "height": 260,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 240,
+      "height": 260,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 240,
+      "height": 260,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 240,
+      "height": 260,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 300,
+      "height": 234,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 300,
+      "height": 234,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 300,
+      "height": 234,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 160,
+      "height": 160,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 160,
+      "height": 160,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 160,
+      "height": 160,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 160,
+      "height": 160,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 256,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 1024,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 256,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 1024,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 256,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 1024,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 256,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 512,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 520,
+      "height": 352,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 520,
+      "height": 136,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 256,
+      "height": 136,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 256,
+      "height": 128,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 128,
+      "height": 256,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 512,
+      "height": 128,
+      "contextType": "2d"
+    }
+  ],
+  "workersCaptured": [],
+  "audioConstructed": false,
+  "svgSummary": {
+    "totalCount": 87,
+    "largest": [
+      {
+        "className": "",
+        "width": 27,
+        "height": 27,
+        "nodeCount": 16,
+        "paths": 14,
+        "circles": 2,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 192,
+        "height": 275,
+        "nodeCount": 11,
+        "paths": 10,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 11,
+        "paths": 3,
+        "circles": 7,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 68,
+        "height": 70,
+        "nodeCount": 10,
+        "paths": 9,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 10,
+        "paths": 2,
+        "circles": 6,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 2
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 7,
+        "paths": 2,
+        "circles": 4,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 23,
+        "height": 23,
+        "nodeCount": 6,
+        "paths": 3,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 6,
+        "paths": 3,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 6,
+        "paths": 3,
+        "circles": 0,
+        "rects": 3,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 6,
+        "paths": 5,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      }
+    ]
+  },
+  "loadedFonts": [
+    {
+      "family": "Barlow Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "typography": {
+    "body": {
+      "fontFamily": "Barlow, system-ui, sans-serif",
+      "fontSize": "16px",
+      "color": "rgb(31, 36, 33)",
+      "backgroundColor": "rgb(242, 232, 213)"
+    },
+    "h1": {
+      "fontFamily": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif",
+      "fontSize": "48.5px",
+      "fontWeight": "600",
+      "color": "rgb(44, 74, 55)"
+    },
+    "code": null
+  },
+  "cssVars": {
+    "--ui": "1",
+    "--bg": "#f2e8d5",
+    "--sidebar": "#2e392c",
+    "--sidebar-active": "#1c2d20",
+    "--sidebar-icon": "#b4b2a4",
+    "--brand": "#2c4a37",
+    "--green": "#215d3f",
+    "--orange": "#e8692b",
+    "--orange-soft": "#eda36a",
+    "--peach": "#fde1c3",
+    "--ink": "#1f2421",
+    "--ink-2": "#2b2a27",
+    "--muted": "#8d877e",
+    "--text-2": "#6f6961",
+    "--card": "#f7f1e3",
+    "--card-2": "#f6eddc",
+    "--line": "#ddd3c0",
+    "--line-2": "#e2d9c7",
+    "--f-cond": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif",
+    "--f-body": "\"Barlow\", system-ui, sans-serif",
+    "--f-mono": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace"
+  },
+  "perfResources": [
+    {
+      "name": "https://backcountry-101.vercel.app/assets/index-C0Ksl-uG.js",
+      "initiatorType": "script",
+      "transferSize": 5136,
+      "decodedBodySize": 10250,
+      "duration": 116
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/assets/three-Bm7gKq_H.js",
+      "initiatorType": "other",
+      "transferSize": 162186,
+      "decodedBodySize": 631746,
+      "duration": 116
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/assets/app-BfM7j8Cq.js",
+      "initiatorType": "other",
+      "transferSize": 126568,
+      "decodedBodySize": 363291,
+      "duration": 89
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/assets/app-wLg0GNXM.css",
+      "initiatorType": "link",
+      "transferSize": 12720,
+      "decodedBodySize": 52953,
+      "duration": 97
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/site.webmanifest",
+      "initiatorType": "link",
+      "transferSize": 813,
+      "decodedBodySize": 513,
+      "duration": 160
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2",
+      "initiatorType": "css",
+      "transferSize": 22608,
+      "decodedBodySize": 22308,
+      "duration": 56
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/assets/barlow-latin-600-normal-DILqtrty.woff2",
+      "initiatorType": "css",
+      "transferSize": 23072,
+      "decodedBodySize": 22772,
+      "duration": 58
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2",
+      "initiatorType": "css",
+      "transferSize": 21724,
+      "decodedBodySize": 21424,
+      "duration": 52
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2",
+      "initiatorType": "css",
+      "transferSize": 22744,
+      "decodedBodySize": 22444,
+      "duration": 55
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/assets/barlow-latin-400-normal-qiz4-Cze.woff2",
+      "initiatorType": "css",
+      "transferSize": 22496,
+      "decodedBodySize": 22196,
+      "duration": 52
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/assets/world-DPe5GPjV.js",
+      "initiatorType": "script",
+      "transferSize": 4854,
+      "decodedBodySize": 10314,
+      "duration": 43
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/thumbs/fire.webp?v=eec0fd2a",
+      "initiatorType": "img",
+      "transferSize": 129578,
+      "decodedBodySize": 129278,
+      "duration": 59
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/textures/textures.webp?v=80d2b76e",
+      "initiatorType": "img",
+      "transferSize": 1107284,
+      "decodedBodySize": 1106984,
+      "duration": 185
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/favicon.svg",
+      "initiatorType": "other",
+      "transferSize": 762,
+      "decodedBodySize": 462,
+      "duration": 42
+    },
+    {
+      "name": "https://backcountry-101.vercel.app/icon-192.png",
+      "initiatorType": "other",
+      "transferSize": 6625,
+      "decodedBodySize": 6325,
+      "duration": 45
+    }
+  ],
+  "bodyTextPreview": "MAKING FIRE ALL LESSONS SIGNAL FOR RESCUE PACK A SURVIVAL KIT EDIBLE OR POISONOUS EN LANGUAGE ENGLISH FUEL WOOD BACKCOUNTRY 101 LEARN · PRACTICE · PREPARE 1× FIRE BASICS 0/6 DESIGNED BY x.com/DilumSanjaya INSTRUCTIONS EXPLANATION TIPS GATHER MATERIALS Collect every size of fuel before you strike a match: tinder to catch the flame, kindling to grow it and fuel wood to keep it going. 1. STACK THE FUEL WOOD 1. STACK THE FUEL WOOD 2. GATHER DRY KINDLING 2. GATHER DRY KINDLING 3. CARVE TINDER SHAVINGS 3. CARVE TINDER SHAVINGS 4. SET OUT MATCHES AND WATER 4. SET OUT MATCHES AND WATER LESSON: MAKING FIRE 1. GATHER MATERIALS 1. GATHER MATERIALS 2. PREPARE FIRE RING 2. PREPARE FIRE RING 3. BUILD THE FIRE 3. BUILD THE FIRE 4. LIGHT IT 4. LIGHT IT 5. KEEP IT GOING 5. KEEP IT GOING 6. PUT IT OUT 6. PUT IT OUT"
+}

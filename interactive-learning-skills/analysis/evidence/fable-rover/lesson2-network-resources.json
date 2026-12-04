@@ -1,0 +1,111 @@
+[
+  {
+    "url": "https://fable-rover.vercel.app/?terrain=dunes&mode=line&on=labels,explode,solar,scout&view=iso",
+    "status": 200,
+    "mimeType": "text/html",
+    "type": "Document",
+    "encodedDataLength": 423,
+    "headers": {
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "url": "https://fable-rover.vercel.app/assets/ibm-plex-mono-latin-600-normal-BgSNZQsw.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 180,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://fable-rover.vercel.app/assets/ibm-plex-mono-latin-400-normal-DMJ8VG8y.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 138,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://fable-rover.vercel.app/assets/index-7r2T8rcX.css",
+    "status": 200,
+    "mimeType": "text/css",
+    "type": "Stylesheet",
+    "encodedDataLength": 130,
+    "headers": {
+      "content-type": "text/css; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://fable-rover.vercel.app/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 138,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.06  0 0 0 0 0.05  0 0 0 0 0.03  0 0 0 0.5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>",
+    "status": 200,
+    "mimeType": "image/svg+xml",
+    "type": "Image",
+    "encodedDataLength": 0,
+    "headers": {
+      "content-type": "image/svg+xml"
+    }
+  },
+  {
+    "url": "https://fable-rover.vercel.app/assets/index-IUeVgBPd.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 196,
+    "headers": {
+      "content-type": "application/javascript; charset=utf-8",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://fable-rover.vercel.app/site.webmanifest",
+    "status": 200,
+    "mimeType": "application/manifest+json",
+    "type": "Manifest",
+    "encodedDataLength": 430,
+    "headers": {
+      "content-type": "application/manifest+json; charset=utf-8",
+      "cache-control": "public, max-age=86400, stale-while-revalidate=604800"
+    }
+  },
+  {
+    "url": "https://fable-rover.vercel.app/favicon.svg",
+    "status": 200,
+    "mimeType": "image/svg+xml",
+    "type": "Other",
+    "encodedDataLength": 162,
+    "headers": {
+      "content-type": "image/svg+xml",
+      "cache-control": "public, max-age=86400, stale-while-revalidate=604800"
+    }
+  },
+  {
+    "url": "https://fable-rover.vercel.app/icon-192.png",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Other",
+    "encodedDataLength": 120,
+    "headers": {
+      "content-type": "image/png",
+      "cache-control": "public, max-age=86400, stale-while-revalidate=604800"
+    }
+  }
+]

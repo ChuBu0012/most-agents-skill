@@ -1,0 +1,248 @@
+[
+  {
+    "url": "https://backcountry-101.vercel.app/",
+    "status": 200,
+    "mimeType": "text/html",
+    "type": "Document",
+    "encodedDataLength": 357,
+    "headers": {
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/assets/index-C0Ksl-uG.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 111,
+    "headers": {
+      "cache-control": "public, max-age=31536000, immutable",
+      "content-type": "application/javascript; charset=utf-8"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/assets/app-wLg0GNXM.css",
+    "status": 200,
+    "mimeType": "text/css",
+    "type": "Stylesheet",
+    "encodedDataLength": 129,
+    "headers": {
+      "cache-control": "public, max-age=31536000, immutable",
+      "content-type": "text/css; charset=utf-8"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/assets/app-BfM7j8Cq.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 194,
+    "headers": {
+      "cache-control": "public, max-age=31536000, immutable",
+      "content-type": "application/javascript; charset=utf-8"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/assets/three-Bm7gKq_H.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 141,
+    "headers": {
+      "cache-control": "public, max-age=31536000, immutable",
+      "content-type": "application/javascript; charset=utf-8"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/assets/barlow-latin-600-normal-DILqtrty.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 349,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 139,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/site.webmanifest",
+    "status": 200,
+    "mimeType": "application/manifest+json",
+    "type": "Manifest",
+    "encodedDataLength": 363,
+    "headers": {
+      "content-type": "application/manifest+json; charset=utf-8",
+      "cache-control": "public, max-age=604800, stale-while-revalidate=86400"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/assets/world-DPe5GPjV.js",
+    "status": 200,
+    "mimeType": "application/javascript",
+    "type": "Script",
+    "encodedDataLength": 143,
+    "headers": {
+      "cache-control": "public, max-age=31536000, immutable",
+      "content-type": "application/javascript; charset=utf-8"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/textures/textures.webp?v=80d2b76e",
+    "status": 200,
+    "mimeType": "image/webp",
+    "type": "Image",
+    "encodedDataLength": 175,
+    "headers": {
+      "content-type": "image/webp",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/thumbs/fire.webp?v=eec0fd2a",
+    "status": 200,
+    "mimeType": "image/webp",
+    "type": "Image",
+    "encodedDataLength": 111,
+    "headers": {
+      "content-type": "image/webp",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/assets/barlow-latin-400-normal-qiz4-Cze.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 137,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 138,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2",
+    "status": 200,
+    "mimeType": "font/woff2",
+    "type": "Font",
+    "encodedDataLength": 139,
+    "headers": {
+      "content-type": "font/woff2",
+      "cache-control": "public, max-age=31536000, immutable"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/icon-192.png",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Other",
+    "encodedDataLength": 132,
+    "headers": {
+      "content-type": "image/png",
+      "cache-control": "public, max-age=604800, stale-while-revalidate=86400"
+    }
+  },
+  {
+    "url": "https://backcountry-101.vercel.app/favicon.svg",
+    "status": 200,
+    "mimeType": "image/svg+xml",
+    "type": "Other",
+    "encodedDataLength": 208,
+    "headers": {
+      "content-type": "image/svg+xml",
+      "cache-control": "public, max-age=604800, stale-while-revalidate=86400"
+    }
+  },
+  {
+    "url": "blob:https://backcountry-101.vercel.app/8f056773-9102-472c-a136-baf740bb7358",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Image",
+    "encodedDataLength": -1,
+    "headers": {
+      "content-type": "image/png"
+    }
+  },
+  {
+    "url": "blob:https://backcountry-101.vercel.app/cb084985-48ee-4a64-bccd-fe6d3b9a6f4a",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Image",
+    "encodedDataLength": -1,
+    "headers": {
+      "content-type": "image/png"
+    }
+  },
+  {
+    "url": "blob:https://backcountry-101.vercel.app/4e70778e-5dba-4915-97ce-f6c9b465bfd2",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Image",
+    "encodedDataLength": -1,
+    "headers": {
+      "content-type": "image/png"
+    }
+  },
+  {
+    "url": "blob:https://backcountry-101.vercel.app/910c0ee9-2774-4522-b255-0e1f8f47b5c1",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Image",
+    "encodedDataLength": -1,
+    "headers": {
+      "content-type": "image/png"
+    }
+  },
+  {
+    "url": "blob:https://backcountry-101.vercel.app/f3d45143-1718-4a43-aa96-07b2975a762e",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Image",
+    "encodedDataLength": -1,
+    "headers": {
+      "content-type": "image/png"
+    }
+  },
+  {
+    "url": "blob:https://backcountry-101.vercel.app/f759fd1f-0209-4f02-a055-d43f7ca6adf4",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Image",
+    "encodedDataLength": -1,
+    "headers": {
+      "content-type": "image/png"
+    }
+  },
+  {
+    "url": "blob:https://backcountry-101.vercel.app/77d40114-8f93-49d3-9119-b19ad8bc4614",
+    "status": 200,
+    "mimeType": "image/png",
+    "type": "Image",
+    "encodedDataLength": -1,
+    "headers": {
+      "content-type": "image/png"
+    }
+  }
+]

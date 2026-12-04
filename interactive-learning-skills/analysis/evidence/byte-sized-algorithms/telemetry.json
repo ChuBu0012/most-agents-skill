@@ -1,0 +1,1075 @@
+{
+  "finalUrl": "https://byte-sized-algorithms.vercel.app/#/big-o/1",
+  "title": "Big-O Notation · Algo Lab",
+  "metaTags": [
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0"
+    },
+    {
+      "name": "color-scheme",
+      "content": "light dark"
+    },
+    {
+      "name": "theme-color",
+      "content": "#f7f4ee"
+    },
+    {
+      "name": "description",
+      "content": "Learn data structures and algorithms in 86 short lessons. Each one is a step-by-step walkthrough with an isometric diagram that moves as you go."
+    },
+    {
+      "name": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "og:site_name",
+      "content": "Algo Lab"
+    },
+    {
+      "name": "og:title",
+      "content": "Algo Lab · Data structures and algorithms, step by step"
+    },
+    {
+      "name": "og:description",
+      "content": "86 short lessons, each a step-by-step walkthrough with an isometric diagram that moves as you go."
+    },
+    {
+      "name": "og:url",
+      "content": "https://byte-sized-algorithms.vercel.app/"
+    },
+    {
+      "name": "og:image",
+      "content": "https://byte-sized-algorithms.vercel.app/og.png"
+    },
+    {
+      "name": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "Algo Lab: an isometric diagram of a stack, with the words “Data structures and algorithms, step by step”."
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Algo Lab · Data structures and algorithms, step by step"
+    },
+    {
+      "name": "twitter:description",
+      "content": "86 short lessons, each a step-by-step walkthrough with an isometric diagram that moves as you go."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://byte-sized-algorithms.vercel.app/og.png"
+    },
+    {
+      "name": "twitter:creator",
+      "content": "@DilumSanjaya"
+    }
+  ],
+  "fingerprints": {
+    "hasNextData": false,
+    "hasNuxt": false,
+    "hasVite": true,
+    "hasReactRootKey": false,
+    "hasVueApp": false,
+    "hasSvelteClass": false,
+    "hasTailwindIndicators": false,
+    "htmlClasses": "",
+    "bodyClasses": ""
+  },
+  "scripts": [
+    "/assets/index-CIekwtG8.js"
+  ],
+  "stylesheets": [
+    "/assets/index-DJl4KaEG.css"
+  ],
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "Course"
+    },
+    {
+      "tag": "h1",
+      "text": "Big-O Notation"
+    },
+    {
+      "tag": "h2",
+      "text": "IN THIS LESSON"
+    },
+    {
+      "tag": "h2",
+      "text": "Count steps, not seconds"
+    },
+    {
+      "tag": "h3",
+      "text": "NOTICE"
+    },
+    {
+      "tag": "h2",
+      "text": "Double the input"
+    },
+    {
+      "tag": "h2",
+      "text": "Double it again"
+    },
+    {
+      "tag": "h3",
+      "text": "Read it as"
+    },
+    {
+      "tag": "h2",
+      "text": "O(1): constant"
+    },
+    {
+      "tag": "h2",
+      "text": "O(log n): logarithmic"
+    },
+    {
+      "tag": "h2",
+      "text": "O(n): linear"
+    },
+    {
+      "tag": "h2",
+      "text": "O(n²): quadratic"
+    },
+    {
+      "tag": "h3",
+      "text": "Rule of thumb"
+    },
+    {
+      "tag": "h2",
+      "text": "Pseudocode"
+    },
+    {
+      "tag": "h2",
+      "text": "Steps taken"
+    }
+  ],
+  "navLinks": [
+    {
+      "text": "Algo Lab",
+      "href": "#"
+    },
+    {
+      "text": "Learn",
+      "href": "#"
+    },
+    {
+      "text": "designed by @DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    },
+    {
+      "text": "Big-O Notation",
+      "href": "#/big-o"
+    },
+    {
+      "text": "Memory & Pointers",
+      "href": "#/memory"
+    },
+    {
+      "text": "Recursion",
+      "href": "#/recursion"
+    },
+    {
+      "text": "Divide & Conquer",
+      "href": "#/divide-and-conquer"
+    },
+    {
+      "text": "Arrays",
+      "href": "#/arrays"
+    },
+    {
+      "text": "Dynamic Arrays",
+      "href": "#/dynamic-arrays"
+    },
+    {
+      "text": "Two Pointers",
+      "href": "#/two-pointers"
+    },
+    {
+      "text": "Sliding Window",
+      "href": "#/sliding-window"
+    },
+    {
+      "text": "Prefix Sums",
+      "href": "#/prefix-sums"
+    },
+    {
+      "text": "Maximum Subarray",
+      "href": "#/maximum-subarray"
+    },
+    {
+      "text": "Merge Intervals",
+      "href": "#/merge-intervals"
+    },
+    {
+      "text": "Pattern Matching",
+      "href": "#/pattern-matching"
+    },
+    {
+      "text": "KMP Search",
+      "href": "#/kmp"
+    },
+    {
+      "text": "2D Arrays",
+      "href": "#/matrices"
+    },
+    {
+      "text": "Singly Linked Lists",
+      "href": "#/linked-lists"
+    },
+    {
+      "text": "Doubly Linked Lists",
+      "href": "#/doubly-linked-lists"
+    },
+    {
+      "text": "Fast & Slow Pointers",
+      "href": "#/fast-slow"
+    },
+    {
+      "text": "Reversing a List",
+      "href": "#/reversing-a-list"
+    },
+    {
+      "text": "Merging Sorted Lists",
+      "href": "#/merge-sorted-lists"
+    },
+    {
+      "text": "LRU Cache",
+      "href": "#/lru-cache"
+    },
+    {
+      "text": "Stacks",
+      "href": "#/stacks"
+    },
+    {
+      "text": "Balanced Brackets",
+      "href": "#/balanced-brackets"
+    },
+    {
+      "text": "Queues",
+      "href": "#/queues"
+    },
+    {
+      "text": "Circular Buffer",
+      "href": "#/circular-buffer"
+    },
+    {
+      "text": "Deques",
+      "href": "#/deques"
+    },
+    {
+      "text": "Monotonic Stack",
+      "href": "#/monotonic-stack"
+    },
+    {
+      "text": "Monotonic Queue",
+      "href": "#/monotonic-queue"
+    },
+    {
+      "text": "Hash Tables",
+      "href": "#/hash-tables"
+    },
+    {
+      "text": "Collision Handling",
+      "href": "#/collision-handling"
+    },
+    {
+      "text": "Resizing & Rehashing",
+      "href": "#/resizing"
+    },
+    {
+      "text": "Sets & Maps",
+      "href": "#/sets-and-maps"
+    },
+    {
+      "text": "Bloom Filters",
+      "href": "#/bloom-filters"
+    },
+    {
+      "text": "Binary Trees",
+      "href": "#/binary-trees"
+    },
+    {
+      "text": "Tree Traversals",
+      "href": "#/tree-traversals"
+    },
+    {
+      "text": "Lowest Common Ancestor",
+      "href": "#/lowest-common-ancestor"
+    },
+    {
+      "text": "Binary Search Trees",
+      "href": "#/binary-search-trees"
+    },
+    {
+      "text": "BST Deletion",
+      "href": "#/bst-deletion"
+    },
+    {
+      "text": "Balanced Trees",
+      "href": "#/balanced-trees"
+    },
+    {
+      "text": "Tries",
+      "href": "#/tries"
+    },
+    {
+      "text": "Segment Trees",
+      "href": "#/segment-trees"
+    },
+    {
+      "text": "Binary Heaps",
+      "href": "#/binary-heaps"
+    },
+    {
+      "text": "Building a Heap",
+      "href": "#/building-a-heap"
+    },
+    {
+      "text": "Priority Queues",
+      "href": "#/priority-queues"
+    },
+    {
+      "text": "Top-K Problems",
+      "href": "#/top-k"
+    },
+    {
+      "text": "Median of a Stream",
+      "href": "#/median-of-a-stream"
+    },
+    {
+      "text": "Heap Sort",
+      "href": "#/heap-sort"
+    },
+    {
+      "text": "Graph Representation",
+      "href": "#/graph-representation"
+    },
+    {
+      "text": "Breadth-First Search",
+      "href": "#/breadth-first-search"
+    },
+    {
+      "text": "Depth-First Search",
+      "href": "#/depth-first-search"
+    },
+    {
+      "text": "Connected Components",
+      "href": "#/connected-components"
+    },
+    {
+      "text": "Cycle Detection",
+      "href": "#/cycle-detection"
+    },
+    {
+      "text": "Topological Sort",
+      "href": "#/topological-sort"
+    },
+    {
+      "text": "Strongly Connected Components",
+      "href": "#/strongly-connected-components"
+    },
+    {
+      "text": "Shortest Paths",
+      "href": "#/shortest-paths"
+    },
+    {
+      "text": "Bellman–Ford",
+      "href": "#/bellman-ford"
+    },
+    {
+      "text": "Floyd–Warshall",
+      "href": "#/floyd-warshall"
+    },
+    {
+      "text": "Union-Find",
+      "href": "#/union-find"
+    },
+    {
+      "text": "Minimum Spanning Trees",
+      "href": "#/minimum-spanning-trees"
+    },
+    {
+      "text": "Prim’s Algorithm",
+      "href": "#/prims-algorithm"
+    },
+    {
+      "text": "Binary Search",
+      "href": "#/binary-search"
+    },
+    {
+      "text": "Binary Search on the Answer",
+      "href": "#/binary-search-on-answer"
+    },
+    {
+      "text": "Simple Sorts",
+      "href": "#/simple-sorts"
+    },
+    {
+      "text": "Merge Sort",
+      "href": "#/merge-sort"
+    },
+    {
+      "text": "Quick Sort",
+      "href": "#/quick-sort"
+    },
+    {
+      "text": "Quickselect",
+      "href": "#/quickselect"
+    },
+    {
+      "text": "Counting & Radix Sort",
+      "href": "#/counting-radix-sort"
+    },
+    {
+      "text": "Stability & the Sorting Limit",
+      "href": "#/stability-and-limits"
+    },
+    {
+      "text": "Interval Scheduling",
+      "href": "#/interval-scheduling"
+    },
+    {
+      "text": "Huffman Coding",
+      "href": "#/huffman-coding"
+    },
+    {
+      "text": "When Greedy Fails",
+      "href": "#/when-greedy-fails"
+    },
+    {
+      "text": "Subsets",
+      "href": "#/subsets"
+    },
+    {
+      "text": "Permutations",
+      "href": "#/permutations"
+    },
+    {
+      "text": "N-Queens",
+      "href": "#/n-queens"
+    },
+    {
+      "text": "Solving a Maze",
+      "href": "#/maze"
+    },
+    {
+      "text": "Memoization",
+      "href": "#/memoization"
+    },
+    {
+      "text": "Tabulation",
+      "href": "#/tabulation"
+    },
+    {
+      "text": "Grid Paths",
+      "href": "#/grid-paths"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Course contents",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Practice",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Cheatsheets",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Challenges",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Progress",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Search topics, algorithms...",
+      "ariaLabel": "Search topics and algorithms",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "EN",
+      "ariaLabel": "Language: English",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Switch to the dark theme",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "01. Foundations 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "02. Arrays & Strings 0/10",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "03. Linked Lists 0/6",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "04. Stacks & Queues 0/7",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "05. Hashing 0/5",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "06. Trees 0/8",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "07. Heaps 0/6",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "08. Graphs 0/13",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "09. Sorting & Searching 0/8",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "10. Greedy Algorithms 0/3",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "11. Backtracking 0/4",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "12. Dynamic Programming 0/8",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "13. Bit Manipulation 0/3",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "treeitem",
+      "text": "14. Hard Problems 0/1",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Show earlier steps",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "1 Count steps, not seconds",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "2 Double the input",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "3 Double it again",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "4 O(1): constant",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "5 O(log n): logarithmic",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "6 O(n): linear",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "7 O(n²): quadratic",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Show later steps",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Back",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Next: Double the input",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    }
+  ],
+  "controls": {
+    "inputs": [],
+    "selects": 0,
+    "textareas": 0,
+    "details": 0,
+    "slidersRole": 0,
+    "tabsRole": 0,
+    "dialogsRole": 0,
+    "monacoCount": 0,
+    "codemirrorCount": 0,
+    "ariaElementCount": 15
+  },
+  "reducedMotionRules": 8,
+  "canvases": [],
+  "canvasContextsCaptured": [
+    {
+      "id": null,
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "2d"
+    }
+  ],
+  "workersCaptured": [],
+  "audioConstructed": false,
+  "svgSummary": {
+    "totalCount": 138,
+    "largest": [
+      {
+        "className": "scene",
+        "width": 680,
+        "height": 572,
+        "nodeCount": 845,
+        "paths": 729,
+        "circles": 5,
+        "rects": 9,
+        "lines": 0,
+        "texts": 9,
+        "groups": 86
+      },
+      {
+        "className": "stairs",
+        "width": 72,
+        "height": 55,
+        "nodeCount": 44,
+        "paths": 36,
+        "circles": 1,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 4
+      },
+      {
+        "className": "icon code-panel__icon",
+        "width": 24,
+        "height": 24,
+        "nodeCount": 6,
+        "paths": 6,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 32,
+        "height": 32,
+        "nodeCount": 5,
+        "paths": 3,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "icon",
+        "width": 24,
+        "height": 24,
+        "nodeCount": 5,
+        "paths": 5,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "icon",
+        "width": 24,
+        "height": 24,
+        "nodeCount": 4,
+        "paths": 4,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "icon",
+        "width": 24,
+        "height": 24,
+        "nodeCount": 4,
+        "paths": 4,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "stage-grid",
+        "width": 680,
+        "height": 572,
+        "nodeCount": 4,
+        "paths": 1,
+        "circles": 0,
+        "rects": 1,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "icon",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 3,
+        "paths": 3,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "icon",
+        "width": 24,
+        "height": 24,
+        "nodeCount": 3,
+        "paths": 3,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      }
+    ]
+  },
+  "loadedFonts": [
+    {
+      "family": "Inter Variable",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter Variable",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter Variable",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter Variable",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Variable",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Variable",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Variable",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Variable",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter Variable",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Inter Variable",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono Variable",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "JetBrains Mono Variable",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "typography": {
+    "body": {
+      "fontFamily": "\"Inter Variable\", Inter, ui-sans-serif, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "fontSize": "15px",
+      "color": "rgb(42, 43, 47)",
+      "backgroundColor": "rgb(247, 244, 238)"
+    },
+    "h1": {
+      "fontFamily": "\"Inter Variable\", Inter, ui-sans-serif, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "fontSize": "30px",
+      "fontWeight": "800",
+      "color": "rgb(42, 43, 47)"
+    },
+    "code": {
+      "fontFamily": "\"JetBrains Mono Variable\", \"JetBrains Mono\", ui-monospace, \"SF Mono\", Menlo, Consolas, monospace, monospace",
+      "fontSize": "12.3px"
+    }
+  },
+  "cssVars": {
+    "--lightningcss-light": "initial",
+    "--lightningcss-dark": "",
+    "--page": "#f7f4ee",
+    "--paper": "#f7f4ee",
+    "--paper-raised": "#f9f7f2",
+    "--paper-sunk": "#e9e3da",
+    "--paper-sunk-strong": "#e1dbd2",
+    "--line": "#dfdbd2",
+    "--line-soft": "#e7e3db",
+    "--line-strong": "#cfc9bf",
+    "--ink": "#2a2b2f",
+    "--ink-2": "#434247",
+    "--ink-3": "#77746f",
+    "--ink-4": "#a5a19a",
+    "--coral": "#e2705a",
+    "--coral-deep": "#d6624b",
+    "--coral-300": "#f3bcae",
+    "--coral-200": "#f7cec0",
+    "--coral-100": "#fae0d6",
+    "--coral-50": "#fcece5",
+    "--coral-ink": "#7c2717",
+    "--code-bg": "#2d2e32",
+    "--code-fg": "#e9e6e0",
+    "--code-dim": "#a3a7b8",
+    "--code-gutter": "#7c7e87",
+    "--code-kw": "#f08a6d",
+    "--code-str": "#e6c477",
+    "--code-type": "#93cfc6",
+    "--font-sans": "\"Inter Variable\", \"Inter\", var(--script-fonts,ui-sans-serif), ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "--font-mono": "\"JetBrains Mono Variable\", \"JetBrains Mono\", ui-monospace, \"SF Mono\", Menlo, Consolas, var(--script-fonts,monospace), monospace",
+    "--r-card": "14px",
+    "--r-ctl": "8px",
+    "--r-chip": "7px",
+    "--shadow-card": "0 1px 0 #ffffffbf inset, 0 1px 2px #4a3a280a, 0 6px 14px -8px #4a3a281f",
+    "--shadow-ctl": "0 1px 0 #fffc inset, 0 1px 2px #4a3a280d",
+    "--shadow-coral": "0 1px 0 #ffffff38 inset, 0 1px 2px #a03c2847, 0 4px 10px -4px #d45f4873",
+    "--shadow-pop": "0 1px 0 #ffffffbf inset, 0 2px 4px #4a3a280f, 0 30px 60px -22px #4a3a2873",
+    "--hover": "#2b2c300d",
+    "--veil": "#e9e3da9e",
+    "--stage": "var(--paper-raised)",
+    "--grid-line": "#d2cabd",
+    "--on-coral": "#fff",
+    "--mark": "var(--coral-200)",
+    "--mark-ink": "inherit",
+    "--brand-tile": "var(--ink)",
+    "--brand-line": "var(--paper)",
+    "--grain": ".55",
+    "--grain-blend": "multiply"
+  },
+  "perfResources": [
+    {
+      "name": "https://byte-sized-algorithms.vercel.app/assets/index-CIekwtG8.js",
+      "initiatorType": "script",
+      "transferSize": 89532,
+      "decodedBodySize": 255128,
+      "duration": 177
+    },
+    {
+      "name": "https://byte-sized-algorithms.vercel.app/assets/index-DJl4KaEG.css",
+      "initiatorType": "link",
+      "transferSize": 16058,
+      "decodedBodySize": 55555,
+      "duration": 146
+    },
+    {
+      "name": "https://byte-sized-algorithms.vercel.app/assets/inter-latin-BwkfbSeq.woff2",
+      "initiatorType": "css",
+      "transferSize": 73220,
+      "decodedBodySize": 72920,
+      "duration": 70
+    },
+    {
+      "name": "https://byte-sized-algorithms.vercel.app/assets/jetbrains-mono-latin-B9CIFXIH.woff2",
+      "initiatorType": "css",
+      "transferSize": 40704,
+      "decodedBodySize": 40404,
+      "duration": 71
+    },
+    {
+      "name": "https://byte-sized-algorithms.vercel.app/assets/later-CYdbctpq.js",
+      "initiatorType": "script",
+      "transferSize": 75468,
+      "decodedBodySize": 220517,
+      "duration": 50
+    }
+  ],
+  "bodyTextPreview": "Algo Lab Learn Practice Cheatsheets Challenges Progress Search topics, algorithms... EN designed by @DilumSanjaya Course 86 lessons 01. Foundations 0/4 Big-O Notation Memory & Pointers Recursion Divide & Conquer 02. Arrays & Strings 0/10 03. Linked Lists 0/6 04. Stacks & Queues 0/7 05. Hashing 0/5 06. Trees 0/8 07. Heaps 0/6 08. Graphs 0/13 09. Sorting & Searching 0/8 10. Greedy Algorithms 0/3 11. Backtracking 0/4 12. Dynamic Programming 0/8 13. Bit Manipulation 0/3 14. Hard Problems 0/1 Progress 0 / 86 Big-O Notation 01 Foundations LESSON 1 OF 4 O(n²) O(n) O(log n) O(1) 4 steps 2 steps 1 step 1 step n = 2 IN THIS LESSON ← → to step Step 1 of 7 1 Count steps, not seconds 2 Double the input 3 Double it again 4 O(1): constant 5 O(log n): logarithmic 6 O(n): linear 7 O(n²): quadratic STEP 1 / 7 CONCEPT Count steps, not seconds How fast is an algorithm? Seconds depend on the machine. So instead we count steps, and ask how that count depends on the size of the input, n. Here are four kinds of algorithm working on 2 items. Each block is one step of work. They look much the same. NOTICE On small inputs almost anything is fast. The differences show when n grows. Back Next: Double the input Pseudocode 1 first(a): 2 return a[0] 3 4 search(a, x): 5 repeat: look at the middle, keep one half 6 7 total(a): 8 for each item in a: 9 add it on 10 11 any_pair(a): 12 for each item in a: 13 for each other item in a: 14 compare the two Steps taken O(1)constant 1 O(log n)logarithmic 1 O(n)linear 2 O(n²)quadratic 4 Steps for n = 2 items."
+}

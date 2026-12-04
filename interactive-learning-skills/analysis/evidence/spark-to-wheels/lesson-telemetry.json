@@ -1,0 +1,873 @@
+{
+  "finalUrl": "https://spark-to-wheels.vercel.app/#differential",
+  "title": "The differential · Spark to Wheels",
+  "metaTags": [
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "See how a car works in interactive, animated 3D: ignition, engine, fuel, transmission, steering, brakes and suspension, one system at a time."
+    },
+    {
+      "name": "author",
+      "content": "Dilum Sanjaya"
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-image-preview:large"
+    },
+    {
+      "name": "theme-color",
+      "content": "#faf0da"
+    },
+    {
+      "name": "color-scheme",
+      "content": "light"
+    },
+    {
+      "name": "application-name",
+      "content": "Spark to Wheels"
+    },
+    {
+      "name": "apple-mobile-web-app-title",
+      "content": "Spark to Wheels"
+    },
+    {
+      "name": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "og:site_name",
+      "content": "Spark to Wheels"
+    },
+    {
+      "name": "og:locale",
+      "content": "en_US"
+    },
+    {
+      "name": "og:title",
+      "content": "Spark to Wheels — how a car works, in interactive 3D"
+    },
+    {
+      "name": "og:description",
+      "content": "32 animated 3D lessons on how a car works, from the spark at the plug to the wheels on the road. Every part labelled, every system running."
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:creator",
+      "content": "@DilumSanjaya"
+    },
+    {
+      "name": "og:url",
+      "content": "https://spark-to-wheels.vercel.app/"
+    },
+    {
+      "name": "og:image",
+      "content": "https://spark-to-wheels.vercel.app/og-image.png"
+    },
+    {
+      "name": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "Spark to Wheels: how a car works, in interactive 3D. Beside the title, a car’s front suspension drawn in 3D, its two wheels on strips of road and a speed hump just behind one of them"
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://spark-to-wheels.vercel.app/og-image.png"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Spark to Wheels: how a car works, in interactive 3D. Beside the title, a car’s front suspension drawn in 3D, its two wheels on strips of road and a speed hump just behind one of them"
+    }
+  ],
+  "fingerprints": {
+    "hasNextData": false,
+    "hasNuxt": false,
+    "hasVite": true,
+    "hasReactRootKey": false,
+    "hasVueApp": false,
+    "hasSvelteClass": false,
+    "hasTailwindIndicators": false,
+    "htmlClasses": "",
+    "bodyClasses": ""
+  },
+  "scripts": [
+    "/assets/index-t0WY3mWo.js"
+  ],
+  "stylesheets": [
+    "/assets/index-Bd9DUHj4.css"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "SPARK TO WHEELS"
+    }
+  ],
+  "navLinks": [
+    {
+      "text": "SPARK TO WHEELS",
+      "href": "#distributor"
+    },
+    {
+      "text": "DESIGNED BY x.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    },
+    {
+      "text": "Designed byx.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "button",
+      "role": null,
+      "text": "EN",
+      "ariaLabel": "Language: English",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Settings",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Labels",
+      "ariaPressed": "true",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Pause",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom in",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom out",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Quarter turn",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Reset the view",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "OVERVIEW",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "KEY PARTS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "STEPS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Controls",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Enlarge the diagram: Two wheels, two circles",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Enlarge the diagram: From the propeller shaft to the two wheels",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Enlarge the diagram: What one wheel gains, the other loses",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "PinionThe small bevel gear on its own short shaft, with a yoke on the end for th",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Crown wheelA ring of teeth bolted to the differential’s case. With nearly four t",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Differential caseA hollow ball the crown wheel turns, on a bearing each side. Th",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Planet gearsTwo small bevel gears on the pin across the case, each in mesh with ",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Side gearsA bevel gear on the inner end of each half shaft, inside the case. The",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Half shaftsOne to each wheel, from its side gear out through the middle of the c",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Carrier bearingsThe two bearings the differential’s case turns in, each held in ",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Pinion housingThe tapered nose that grows out of the front of the axle housing. ",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Axle housingThe axle’s case, one casting: a round bulge over the crown wheel and",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Previous lesson",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Next lesson",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "DRIVELINE",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "1 THE DIFFERENTIAL 9 parts",
+      "ariaLabel": "Lesson 1: The differential",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Play",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "2 LIMITED-SLIP DIFFERENTIAL 10 parts",
+      "ariaLabel": "Lesson 2: Limited-slip differential",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Play",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "3 DRIVESHAFTS AND JOINTS 10 parts",
+      "ariaLabel": "Lesson 3: Driveshafts and joints",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Play",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "4 FOUR-WHEEL DRIVE 11 parts",
+      "ariaLabel": "Lesson 4: Four-wheel drive",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Play",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Earlier lessons",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "More lessons",
+      "ariaPressed": null,
+      "ariaSelected": null
+    }
+  ],
+  "controls": {
+    "inputs": [],
+    "selects": 0,
+    "textareas": 0,
+    "details": 0,
+    "slidersRole": 0,
+    "tabsRole": 4,
+    "dialogsRole": 1,
+    "monacoCount": 0,
+    "codemirrorCount": 0,
+    "ariaElementCount": 34
+  },
+  "reducedMotionRules": 3,
+  "canvases": [
+    {
+      "id": "board-canvas",
+      "className": "",
+      "attrWidth": 300,
+      "attrHeight": 150,
+      "rectWidth": 0,
+      "rectHeight": 0
+    }
+  ],
+  "canvasContextsCaptured": [
+    {
+      "id": "board-canvas",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "webgl2"
+    },
+    {
+      "id": "board-canvas",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "webgl2"
+    }
+  ],
+  "workersCaptured": [],
+  "audioConstructed": false,
+  "svgSummary": {
+    "totalCount": 44,
+    "largest": [
+      {
+        "className": "",
+        "width": 407,
+        "height": 173,
+        "nodeCount": 25,
+        "paths": 7,
+        "circles": 0,
+        "rects": 8,
+        "lines": 0,
+        "texts": 10,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 407,
+        "height": 182,
+        "nodeCount": 24,
+        "paths": 14,
+        "circles": 0,
+        "rects": 2,
+        "lines": 0,
+        "texts": 8,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 407,
+        "height": 182,
+        "nodeCount": 12,
+        "paths": 4,
+        "circles": 1,
+        "rects": 3,
+        "lines": 0,
+        "texts": 4,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 16,
+        "height": 16,
+        "nodeCount": 4,
+        "paths": 1,
+        "circles": 3,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "brand-logo",
+        "width": 38,
+        "height": 38,
+        "nodeCount": 3,
+        "paths": 1,
+        "circles": 2,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "insp-lines",
+        "width": 922,
+        "height": 700,
+        "nodeCount": 3,
+        "paths": 1,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 3,
+        "paths": 1,
+        "circles": 2,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "lang-globe",
+        "width": 16,
+        "height": 16,
+        "nodeCount": 2,
+        "paths": 1,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 33,
+        "height": 33,
+        "nodeCount": 2,
+        "paths": 1,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 2,
+        "paths": 1,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      }
+    ]
+  },
+  "loadedFonts": [
+    {
+      "family": "Barlow",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "800",
+      "style": "normal",
+      "status": "loaded"
+    }
+  ],
+  "typography": {
+    "body": {
+      "fontFamily": "Barlow, system-ui, sans-serif",
+      "fontSize": "16px",
+      "color": "rgb(70, 65, 58)",
+      "backgroundColor": "rgb(250, 240, 218)"
+    },
+    "h1": {
+      "fontFamily": "\"Barlow Condensed\", \"Barlow Semi Condensed\", system-ui, sans-serif",
+      "fontSize": "44px",
+      "fontWeight": "800",
+      "color": "rgb(36, 33, 29)"
+    },
+    "code": null
+  },
+  "cssVars": {
+    "--bg": "#faf0da",
+    "--panel": "#fffaee8c",
+    "--card": "#fdf6e6",
+    "--card-soft": "#fdf7e8f7",
+    "--code-bg": "#fbf3e2",
+    "--ink": "#24211d",
+    "--ink-2": "#36312a",
+    "--text": "#46413a",
+    "--muted": "#736b5e",
+    "--faint": "#a69c89",
+    "--red": "#b3281f",
+    "--red-deep": "#8f1d1d",
+    "--red-soft": "#f7dccb",
+    "--frame": "#8f1d1d9e",
+    "--line": "#cdb994",
+    "--line-strong": "#b29a6e",
+    "--line-soft": "#e2d4b6",
+    "--rule": "#bcae90",
+    "--track": "#e8dcc2",
+    "--green": "#2f9a58",
+    "--kw": "#2b4f93",
+    "--fn": "#b5532a",
+    "--gutter": "#b2a790",
+    "--sans": "\"Barlow\", system-ui, sans-serif",
+    "--cond": "\"Barlow Semi Condensed\", \"Barlow\", system-ui, sans-serif",
+    "--display": "\"Barlow Condensed\", \"Barlow Semi Condensed\", system-ui, sans-serif",
+    "--mono": "\"JetBrains Mono\", ui-monospace, monospace",
+    "--lightningcss-light": "initial",
+    "--lightningcss-dark": "",
+    "--tab-h": "50px",
+    "--row-h": "128px"
+  },
+  "perfResources": [
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-condensed-latin-800-normal-BKzMuPgK.woff2",
+      "initiatorType": "link",
+      "transferSize": 22764,
+      "decodedBodySize": 22464,
+      "duration": 89
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-semi-condensed-latin-500-normal-G0uxJNrM.woff2",
+      "initiatorType": "link",
+      "transferSize": 22728,
+      "decodedBodySize": 22428,
+      "duration": 70
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/index-t0WY3mWo.js",
+      "initiatorType": "script",
+      "transferSize": 184453,
+      "decodedBodySize": 612670,
+      "duration": 112
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/index-Bd9DUHj4.css",
+      "initiatorType": "link",
+      "transferSize": 18978,
+      "decodedBodySize": 83205,
+      "duration": 77
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/cycle-vOyQeQmk.js",
+      "initiatorType": "other",
+      "transferSize": 20566,
+      "decodedBodySize": 47287,
+      "duration": 78
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/site.webmanifest",
+      "initiatorType": "link",
+      "transferSize": 1094,
+      "decodedBodySize": 794,
+      "duration": 158
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-semi-condensed-latin-600-normal-BkLiAYu4.woff2",
+      "initiatorType": "css",
+      "transferSize": 23284,
+      "decodedBodySize": 22984,
+      "duration": 61
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2",
+      "initiatorType": "css",
+      "transferSize": 22744,
+      "decodedBodySize": 22444,
+      "duration": 62
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-semi-condensed-latin-700-normal-BpqDG8I9.woff2",
+      "initiatorType": "css",
+      "transferSize": 23544,
+      "decodedBodySize": 23244,
+      "duration": 72
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-latin-400-normal-qiz4-Cze.woff2",
+      "initiatorType": "css",
+      "transferSize": 22496,
+      "decodedBodySize": 22196,
+      "duration": 64
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-latin-600-normal-DILqtrty.woff2",
+      "initiatorType": "css",
+      "transferSize": 23072,
+      "decodedBodySize": 22772,
+      "duration": 52
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/stage-MrpyxiA8.js",
+      "initiatorType": "script",
+      "transferSize": 109356,
+      "decodedBodySize": 412136,
+      "duration": 52
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/kit-C3f__pYY.js",
+      "initiatorType": "script",
+      "transferSize": 317364,
+      "decodedBodySize": 935088,
+      "duration": 88
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/favicon.svg",
+      "initiatorType": "other",
+      "transferSize": 785,
+      "decodedBodySize": 485,
+      "duration": 70
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/favicon.svg",
+      "initiatorType": "other",
+      "transferSize": 300,
+      "decodedBodySize": 485,
+      "duration": 114
+    }
+  ],
+  "bodyTextPreview": "SPARK TO WHEELS DESIGNED BY x.com/DilumSanjaya EN 3D VIEW UNAVAILABLE The 3D scenes are drawn with WebGL, which this browser has turned off. Turn on hardware acceleration in its settings, or try another browser — the lessons and their text still work. OVERVIEW KEY PARTS STEPS Take a car round a corner and its wheels trace four different curves. The outside wheels go round a bigger circle than the inside ones, so they have farther to go in the same time, and have to turn faster. For wheels that only roll, that is no trouble. For the two that the engine drives, it is: join them with one solid axle and they are forced to turn at the same speed, so in every corner one tyre has to scrub and slip. TWO WHEELS, TWO CIRCLES the middle of the corner 8.2 m 10.6 m the outside wheel goes farther Inside wheel’s path Outside wheel’s path A quarter of a turn round a corner 6 m across to the middle of the car, with the wheels 1.5 m apart. The inside wheel goes 8.2 m and the outside one 10.6 m, in the same time: the outside wheel has to turn 29 per cent faster than the inside one. Two wheels, two circles Corner, to the middle of the car Inside wheel Outside wheel Outside faster by 50 m across 49.25 m for each metre the car goes: 99 % 101 % 3 % 20 m across 19.25 m for each metre the car goes: 96 % 104 % 8 % 10 m across 9.25 m for each metre the car goes: 93 % 108 % 16 % 6 m across 5.25 m for each metre the car goes: 88 % 113 % 29 % 3 m across 2.25 m for each metre the car goes: 75 % 125 % 67 % The differential is the answer, and it lives in the middle of the driven axle, inside the final drive, the last pair of gears before the wheels. The propeller shaft ends in a small bevel gear, the pinion. It turns a big ring of teeth, the crown wheel, set at right angles to it. That does two jobs at once. It turns the drive through a right angle, from the shaft along the car to the half shafts across it. And it gears it down once more, here by 3.9 to 1, so the wheels turn slower and harder than the gearbox’s shaft. The teeth are cut on a slant so that they run quietly; in most cars the pinion is also set a little below the middle of the crown wheel, which is not shown here. The crown wheel does not turn the half shafts itself. It is bolted to a hollow case, and the case has a pin across its middle with two small bevel gears on it, the planet gears. Each half shaft ends inside the case in a bevel gear of its own, a side gear, and both side gears are in mesh with both planets. So the drive goes from the crown wheel to the case, from the case through the pin to the planets, and from the planets’ teeth to the two side gears. FROM THE PROPELLER SHAFT TO THE TWO WHEELS to the left wheel to the right wheel from the gearbox crown wheel pinion case planet side gear Pinion Crown wheel, case and pin Planets Left wheel’s side Right wheel’s side The final drive from above, as a diagram. The pinion turns the crown wheel, and the crown wheel the case. The pin across the case carries the two"
+}

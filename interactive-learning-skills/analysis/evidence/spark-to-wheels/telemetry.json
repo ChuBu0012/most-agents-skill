@@ -1,0 +1,945 @@
+{
+  "finalUrl": "https://spark-to-wheels.vercel.app/",
+  "title": "The four-stroke cycle · Spark to Wheels",
+  "metaTags": [
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "See how a car works in interactive, animated 3D: ignition, engine, fuel, transmission, steering, brakes and suspension, one system at a time."
+    },
+    {
+      "name": "author",
+      "content": "Dilum Sanjaya"
+    },
+    {
+      "name": "robots",
+      "content": "index, follow, max-image-preview:large"
+    },
+    {
+      "name": "theme-color",
+      "content": "#faf0da"
+    },
+    {
+      "name": "color-scheme",
+      "content": "light"
+    },
+    {
+      "name": "application-name",
+      "content": "Spark to Wheels"
+    },
+    {
+      "name": "apple-mobile-web-app-title",
+      "content": "Spark to Wheels"
+    },
+    {
+      "name": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "og:site_name",
+      "content": "Spark to Wheels"
+    },
+    {
+      "name": "og:locale",
+      "content": "en_US"
+    },
+    {
+      "name": "og:title",
+      "content": "Spark to Wheels — how a car works, in interactive 3D"
+    },
+    {
+      "name": "og:description",
+      "content": "32 animated 3D lessons on how a car works, from the spark at the plug to the wheels on the road. Every part labelled, every system running."
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:creator",
+      "content": "@DilumSanjaya"
+    },
+    {
+      "name": "og:url",
+      "content": "https://spark-to-wheels.vercel.app/"
+    },
+    {
+      "name": "og:image",
+      "content": "https://spark-to-wheels.vercel.app/og-image.png"
+    },
+    {
+      "name": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "Spark to Wheels: how a car works, in interactive 3D. Beside the title, a car’s front suspension drawn in 3D, its two wheels on strips of road and a speed hump just behind one of them"
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://spark-to-wheels.vercel.app/og-image.png"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "Spark to Wheels: how a car works, in interactive 3D. Beside the title, a car’s front suspension drawn in 3D, its two wheels on strips of road and a speed hump just behind one of them"
+    }
+  ],
+  "fingerprints": {
+    "hasNextData": false,
+    "hasNuxt": false,
+    "hasVite": true,
+    "hasReactRootKey": false,
+    "hasVueApp": false,
+    "hasSvelteClass": false,
+    "hasTailwindIndicators": false,
+    "htmlClasses": "",
+    "bodyClasses": ""
+  },
+  "scripts": [
+    "/assets/index-t0WY3mWo.js"
+  ],
+  "stylesheets": [
+    "/assets/index-Bd9DUHj4.css"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "SPARK TO WHEELS"
+    }
+  ],
+  "navLinks": [
+    {
+      "text": "SPARK TO WHEELS",
+      "href": "#distributor"
+    },
+    {
+      "text": "DESIGNED BY x.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    },
+    {
+      "text": "Designed byx.com/DilumSanjaya",
+      "href": "https://x.com/DilumSanjaya"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "button",
+      "role": null,
+      "text": "EN",
+      "ariaLabel": "Language: English",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Settings",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Labels",
+      "ariaPressed": "true",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Pause",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom in",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Zoom out",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Quarter turn",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Reset the view",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "OVERVIEW",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "KEY PARTS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "STEPS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "text": "Controls",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": "false"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Enlarge the diagram: The four strokes",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Enlarge the diagram: One cycle, two turns",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Enlarge the diagram: Half the crank’s speed",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Air filterCleans the air on its way into the engine.",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Fuel injectorSprays a fine mist of fuel into the air on its way in.",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Intake valveOpens to let the air and fuel into the cylinder, then seals it shut.",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Exhaust valveOpens to let the burned gas out of the cylinder.",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "CamshaftsTheir cams push the valves open through the buckets on top of them; spr",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Spark plugSparks just before the top of the compression stroke and lights the mi",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "PistonSlides up and down in the cylinder. Its rings seal it against the cylinder",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Connecting rodJoins the piston to the crankshaft.",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "CrankshaftTurns the piston’s up-and-down into turning. Its counterweights balanc",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "Exhaust pipe and mufflerCarry the burned gas away and quieten it.",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Previous lesson",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Next lesson",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "THE ENGINE",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "1 THE FOUR-STROKE CYCLE 10 parts",
+      "ariaLabel": "Lesson 1: The four-stroke cycle",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Play",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "2 THE TWO-STROKE ENGINE 10 parts",
+      "ariaLabel": "Lesson 2: The two-stroke engine",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Play",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "3 FOUR CYLINDERS IN TIME 8 parts",
+      "ariaLabel": "Lesson 3: Four cylinders in time",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Play",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "4 VARIABLE VALVE TIMING 8 parts",
+      "ariaLabel": "Lesson 4: Variable valve timing",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Play",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "5 THE DIESEL ENGINE 10 parts",
+      "ariaLabel": "Lesson 5: The diesel engine",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Play",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "6 THE ROTARY ENGINE 8 parts",
+      "ariaLabel": "Lesson 6: The rotary engine",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Play",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "7 THE COOLING SYSTEM 12 parts",
+      "ariaLabel": "Lesson 7: The cooling system",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Play",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "8 LUBRICATION 11 parts",
+      "ariaLabel": "Lesson 8: Lubrication",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Play",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "Earlier lessons",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "",
+      "ariaLabel": "More lessons",
+      "ariaPressed": null,
+      "ariaSelected": null
+    }
+  ],
+  "controls": {
+    "inputs": [],
+    "selects": 0,
+    "textareas": 0,
+    "details": 0,
+    "slidersRole": 0,
+    "tabsRole": 4,
+    "dialogsRole": 1,
+    "monacoCount": 0,
+    "codemirrorCount": 0,
+    "ariaElementCount": 42
+  },
+  "reducedMotionRules": 3,
+  "canvases": [
+    {
+      "id": "board-canvas",
+      "className": "",
+      "attrWidth": 300,
+      "attrHeight": 150,
+      "rectWidth": 0,
+      "rectHeight": 0
+    }
+  ],
+  "canvasContextsCaptured": [
+    {
+      "id": "board-canvas",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "webgl2"
+    },
+    {
+      "id": "board-canvas",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "webgl2"
+    }
+  ],
+  "workersCaptured": [],
+  "audioConstructed": false,
+  "svgSummary": {
+    "totalCount": 56,
+    "largest": [
+      {
+        "className": "",
+        "width": 407,
+        "height": 214,
+        "nodeCount": 162,
+        "paths": 110,
+        "circles": 12,
+        "rects": 17,
+        "lines": 0,
+        "texts": 8,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 407,
+        "height": 182,
+        "nodeCount": 25,
+        "paths": 6,
+        "circles": 0,
+        "rects": 4,
+        "lines": 0,
+        "texts": 14,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 407,
+        "height": 166,
+        "nodeCount": 13,
+        "paths": 3,
+        "circles": 4,
+        "rects": 0,
+        "lines": 0,
+        "texts": 4,
+        "groups": 2
+      },
+      {
+        "className": "",
+        "width": 16,
+        "height": 16,
+        "nodeCount": 4,
+        "paths": 1,
+        "circles": 3,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "brand-logo",
+        "width": 38,
+        "height": 38,
+        "nodeCount": 3,
+        "paths": 1,
+        "circles": 2,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "insp-lines",
+        "width": 922,
+        "height": 700,
+        "nodeCount": 3,
+        "paths": 1,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 1
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 3,
+        "paths": 1,
+        "circles": 2,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "lang-globe",
+        "width": 16,
+        "height": 16,
+        "nodeCount": 2,
+        "paths": 1,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 33,
+        "height": 33,
+        "nodeCount": 2,
+        "paths": 1,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 2,
+        "paths": 1,
+        "circles": 1,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      }
+    ]
+  },
+  "loadedFonts": [
+    {
+      "family": "Barlow",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": "800",
+      "style": "normal",
+      "status": "loaded"
+    }
+  ],
+  "typography": {
+    "body": {
+      "fontFamily": "Barlow, system-ui, sans-serif",
+      "fontSize": "16px",
+      "color": "rgb(70, 65, 58)",
+      "backgroundColor": "rgb(250, 240, 218)"
+    },
+    "h1": {
+      "fontFamily": "\"Barlow Condensed\", \"Barlow Semi Condensed\", system-ui, sans-serif",
+      "fontSize": "44px",
+      "fontWeight": "800",
+      "color": "rgb(36, 33, 29)"
+    },
+    "code": null
+  },
+  "cssVars": {
+    "--bg": "#faf0da",
+    "--panel": "#fffaee8c",
+    "--card": "#fdf6e6",
+    "--card-soft": "#fdf7e8f7",
+    "--code-bg": "#fbf3e2",
+    "--ink": "#24211d",
+    "--ink-2": "#36312a",
+    "--text": "#46413a",
+    "--muted": "#736b5e",
+    "--faint": "#a69c89",
+    "--red": "#b3281f",
+    "--red-deep": "#8f1d1d",
+    "--red-soft": "#f7dccb",
+    "--frame": "#8f1d1d9e",
+    "--line": "#cdb994",
+    "--line-strong": "#b29a6e",
+    "--line-soft": "#e2d4b6",
+    "--rule": "#bcae90",
+    "--track": "#e8dcc2",
+    "--green": "#2f9a58",
+    "--kw": "#2b4f93",
+    "--fn": "#b5532a",
+    "--gutter": "#b2a790",
+    "--sans": "\"Barlow\", system-ui, sans-serif",
+    "--cond": "\"Barlow Semi Condensed\", \"Barlow\", system-ui, sans-serif",
+    "--display": "\"Barlow Condensed\", \"Barlow Semi Condensed\", system-ui, sans-serif",
+    "--mono": "\"JetBrains Mono\", ui-monospace, monospace",
+    "--lightningcss-light": "initial",
+    "--lightningcss-dark": "",
+    "--tab-h": "50px",
+    "--row-h": "128px"
+  },
+  "perfResources": [
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-condensed-latin-800-normal-BKzMuPgK.woff2",
+      "initiatorType": "link",
+      "transferSize": 22764,
+      "decodedBodySize": 22464,
+      "duration": 55
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-semi-condensed-latin-500-normal-G0uxJNrM.woff2",
+      "initiatorType": "link",
+      "transferSize": 22728,
+      "decodedBodySize": 22428,
+      "duration": 73
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/cycle-vOyQeQmk.js",
+      "initiatorType": "other",
+      "transferSize": 20566,
+      "decodedBodySize": 47287,
+      "duration": 94
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/index-t0WY3mWo.js",
+      "initiatorType": "script",
+      "transferSize": 184453,
+      "decodedBodySize": 612670,
+      "duration": 113
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/index-Bd9DUHj4.css",
+      "initiatorType": "link",
+      "transferSize": 18978,
+      "decodedBodySize": 83205,
+      "duration": 96
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/site.webmanifest",
+      "initiatorType": "link",
+      "transferSize": 1094,
+      "decodedBodySize": 794,
+      "duration": 141
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-semi-condensed-latin-600-normal-BkLiAYu4.woff2",
+      "initiatorType": "css",
+      "transferSize": 23284,
+      "decodedBodySize": 22984,
+      "duration": 57
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-semi-condensed-latin-700-normal-BpqDG8I9.woff2",
+      "initiatorType": "css",
+      "transferSize": 23544,
+      "decodedBodySize": 23244,
+      "duration": 64
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2",
+      "initiatorType": "css",
+      "transferSize": 22744,
+      "decodedBodySize": 22444,
+      "duration": 60
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-latin-400-normal-qiz4-Cze.woff2",
+      "initiatorType": "css",
+      "transferSize": 22496,
+      "decodedBodySize": 22196,
+      "duration": 52
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/barlow-latin-600-normal-DILqtrty.woff2",
+      "initiatorType": "css",
+      "transferSize": 23072,
+      "decodedBodySize": 22772,
+      "duration": 61
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/stage-MrpyxiA8.js",
+      "initiatorType": "script",
+      "transferSize": 109356,
+      "decodedBodySize": 412136,
+      "duration": 77
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/assets/kit-C3f__pYY.js",
+      "initiatorType": "script",
+      "transferSize": 317364,
+      "decodedBodySize": 935088,
+      "duration": 122
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/favicon.svg",
+      "initiatorType": "other",
+      "transferSize": 785,
+      "decodedBodySize": 485,
+      "duration": 86
+    },
+    {
+      "name": "https://spark-to-wheels.vercel.app/favicon.svg",
+      "initiatorType": "other",
+      "transferSize": 300,
+      "decodedBodySize": 485,
+      "duration": 137
+    }
+  ],
+  "bodyTextPreview": "SPARK TO WHEELS DESIGNED BY x.com/DilumSanjaya EN 3D VIEW UNAVAILABLE The 3D scenes are drawn with WebGL, which this browser has turned off. Turn on hardware acceleration in its settings, or try another browser — the lessons and their text still work. OVERVIEW KEY PARTS STEPS Almost every car engine works the same way. It burns a little fuel inside a closed cylinder, very fast, and turns the push of the hot gas into turning. This lesson follows one cylinder through the four strokes it repeats over and over: in, squeeze, bang, out. A piston slides up and down in the cylinder. A connecting rod joins it to the crankshaft, which turns the up-and-down into round-and-round, the way your legs turn a bicycle’s pedals. Each trip of the piston, up or down, is one stroke. THE FOUR STROKES 1 INTAKE in 2 COMPRESSION squeeze 3 POWER bang 4 EXHAUST out Air and fuel Burning Burned gas One cycle: the piston goes down, up, down, up. Only the third stroke pushes; the other three are the crankshaft’s work, carried by its counterweights. In the intake stroke the piston goes down with the intake valve open, and draws in air; the fuel injector sprays fuel into it on the way. In the compression stroke both valves shut and the piston comes up, squeezing the mixture into a small space at the top. Just before the top, the spark plug sparks: the mixture burns, the hot gas pushes the piston down hard — the power stroke, the only one of the four that makes power. Then the exhaust valve opens and the piston comes up again, pushing the burned gas out to the exhaust pipe. The valves are opened by cams — egg-shaped bumps on the two camshafts above them — and shut again by their springs. Each valve opens once in every cycle, and a cycle takes two turns of the crankshaft, so the camshafts are turned by a toothed belt at exactly half the crank’s speed. ONE CYCLE, TWO TURNS INTAKE COMPRESSION POWER EXHAUST Top Bottom Open Shut 0° 180° 360° 540° 720° Crank turning → Piston Intake valve Exhaust valve Across two turns of the crank: the piston down, up, down, up; the intake valve open for the first stroke, the exhaust valve for the last; the spark just before the top that starts the power stroke. One cycle, two turns Stroke Crank Piston Intake valve Exhaust valve Intake 0° to 180° down open shut Compression 180° to 360° up shut shut Power 360° to 540° down shut shut Exhaust 540° to 720° up shut open HALF THE CRANK’S SPEED CAMSHAFT: 24 TEETH one turn a cycle CRANKSHAFT: 12 TEETH two turns a cycle The cam’s sprocket has twice the crank’s teeth, so the belt turns it once for every two turns of the crank: once a cycle, and each valve opens once a cycle. The cut shows what keeps it all alive, too: coolant (teal) in passages round the cylinder and through the head carries the heat away, and oil (amber) in the pan underneath is pumped to every bearing. The bronze rings round the ports are the valves’ seats; the bronze tubes their stems slide in are their guides. Only one stroke in four pushes. "
+}

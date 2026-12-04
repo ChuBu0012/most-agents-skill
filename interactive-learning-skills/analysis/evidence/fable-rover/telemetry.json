@@ -1,0 +1,790 @@
+{
+  "finalUrl": "https://fable-rover.vercel.app/",
+  "title": "ER-6 Terrain Explorer — a rover that drives itself across Mars",
+  "metaTags": [
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "An interactive engineering sheet: a six-wheel rocker-bogie rover with working suspension, a route planner, a scout rotorcraft, solar wings and a fission reactor, driving itself over Mars in your brows"
+    },
+    {
+      "name": "theme-color",
+      "content": "#ebe5d4"
+    },
+    {
+      "name": "color-scheme",
+      "content": "light"
+    },
+    {
+      "name": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "og:site_name",
+      "content": "ER-6 Terrain Explorer"
+    },
+    {
+      "name": "og:title",
+      "content": "ER-6 Terrain Explorer — a rover that drives itself across Mars"
+    },
+    {
+      "name": "og:description",
+      "content": "An interactive engineering sheet: working rocker-bogie suspension, a route planner, a scout rotorcraft, solar wings and a fission reactor. Watch it find its way over dunes, boulders and ice, or drive "
+    },
+    {
+      "name": "og:url",
+      "content": "https://fable-rover.vercel.app/"
+    },
+    {
+      "name": "og:image",
+      "content": "https://fable-rover.vercel.app/og.jpg"
+    },
+    {
+      "name": "og:image:type",
+      "content": "image/jpeg"
+    },
+    {
+      "name": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "og:image:alt",
+      "content": "A six-wheel exploration rover drawn as an engineering sheet, crossing contoured Mars terrain towards a waypoint flag."
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "ER-6 Terrain Explorer — a rover that drives itself across Mars"
+    },
+    {
+      "name": "twitter:description",
+      "content": "An interactive engineering sheet: working rocker-bogie suspension, a route planner, a scout rotorcraft, solar wings and a fission reactor."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://fable-rover.vercel.app/og.jpg"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "A six-wheel exploration rover drawn as an engineering sheet, crossing contoured Mars terrain towards a waypoint flag."
+    }
+  ],
+  "fingerprints": {
+    "hasNextData": false,
+    "hasNuxt": false,
+    "hasVite": true,
+    "hasReactRootKey": false,
+    "hasVueApp": false,
+    "hasSvelteClass": false,
+    "hasTailwindIndicators": false,
+    "htmlClasses": "",
+    "bodyClasses": ""
+  },
+  "scripts": [
+    "/assets/index-IUeVgBPd.js"
+  ],
+  "stylesheets": [
+    "/assets/index-7r2T8rcX.css"
+  ],
+  "headings": [
+    {
+      "tag": "h3",
+      "text": "SENSOR SUITE"
+    },
+    {
+      "tag": "h3",
+      "text": "CREW / PAYLOAD MODULE"
+    },
+    {
+      "tag": "h3",
+      "text": "POWER UNIT"
+    },
+    {
+      "tag": "h3",
+      "text": "ROCKER-BOGIE SUSPENSION"
+    },
+    {
+      "tag": "h3",
+      "text": "ALL-TERRAIN WHEEL"
+    },
+    {
+      "tag": "h3",
+      "text": "UTILITY MOUNT"
+    },
+    {
+      "tag": "h4",
+      "text": "LOOK AND DRIVE"
+    },
+    {
+      "tag": "h4",
+      "text": "LOOK"
+    },
+    {
+      "tag": "h4",
+      "text": "DRIVE"
+    },
+    {
+      "tag": "h4",
+      "text": "SYSTEMS"
+    },
+    {
+      "tag": "h4",
+      "text": "DRAWING"
+    },
+    {
+      "tag": "h4",
+      "text": "THINGS TO TRY"
+    }
+  ],
+  "navLinks": [],
+  "buttons": [
+    {
+      "tag": "button",
+      "role": null,
+      "text": "? HELP",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "01SENSOR SUITELIDAR / STEREO / THERMALMAST + SCOUT ROTORCRAFT",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "02CREW / PAYLOAD MODULEPRESSURIZED CABIN2 CREW + MODULAR PAYLOAD BAYS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "03POWER UNITFISSION-STIRLING + BATTERYRADIATORS + ROLL-OUT SOLAR",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "04ROCKER-BOGIE SUSPENSION6-WHEEL ARTICULATED SYSTEMDIFFERENTIAL BAR LINKAGE",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "05ALL-TERRAIN WHEELAIRLESS TREAD / FLEX SPOKESHUB MOTOR · SLIP CONTROL",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "06UTILITY MOUNTTOW POINT / WINCH / TOOL I/FSTANDARDIZED HARDPOINT",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "REACTOR 6.0 kWX",
+      "ariaLabel": null,
+      "ariaPressed": "true",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "RADIATOR PANELS DEPLOYEDR",
+      "ariaLabel": null,
+      "ariaPressed": "true",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "SOLAR WINGS STOWEDP",
+      "ariaLabel": null,
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "LIDAR SCAN SWEEPL",
+      "ariaLabel": null,
+      "ariaPressed": "true",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "SOIL IMAGER ONI",
+      "ariaLabel": null,
+      "ariaPressed": "true",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "SCOUT ROTORCRAFT DOCKEDU",
+      "ariaLabel": null,
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "FLOODLIGHTS OFFF",
+      "ariaLabel": null,
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "LABELSK",
+      "ariaLabel": null,
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "HAZARDSH",
+      "ariaLabel": null,
+      "ariaPressed": "true",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "DIMSM",
+      "ariaLabel": null,
+      "ariaPressed": "true",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "EXPLODEE",
+      "ariaLabel": null,
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "HOVER HIGHLIGHT + SPECO",
+      "ariaLabel": null,
+      "ariaPressed": "false",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "SHADED",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "LINE",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "X-RAY",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "POINT TURN 360°",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "BOULDERS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "DUNES",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "POLAR ICE",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "DURICRUST",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "LAVA FLOW",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "YARDANGS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "CHANNEL",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "SALT FLAT",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": "radio",
+      "text": "LUNAR 1/6 g",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "AUTONOMOUS MODE",
+      "ariaLabel": null,
+      "ariaPressed": "true",
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "NEXT WAYPOINT ›",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "SYSTEMS",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "VEHICLE",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "ISO",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "FRONT",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "SIDE",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "TOP",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "REAR",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "−1H",
+      "ariaLabel": "One hour earlier",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "+1H",
+      "ariaLabel": "One hour later",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "■",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "CLOSE ✕",
+      "ariaLabel": "Close",
+      "ariaPressed": null,
+      "ariaSelected": null
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "text": "RELOAD THE SHEET",
+      "ariaLabel": null,
+      "ariaPressed": null,
+      "ariaSelected": null
+    }
+  ],
+  "controls": {
+    "inputs": [
+      {
+        "type": "range",
+        "min": "-100",
+        "max": "100",
+        "step": "1",
+        "ariaLabel": "Throttle"
+      }
+    ],
+    "selects": 0,
+    "textareas": 0,
+    "details": 0,
+    "slidersRole": 0,
+    "tabsRole": 0,
+    "dialogsRole": 1,
+    "monacoCount": 0,
+    "codemirrorCount": 0,
+    "ariaElementCount": 8
+  },
+  "reducedMotionRules": 1,
+  "canvases": [
+    {
+      "id": "gl",
+      "className": "",
+      "attrWidth": 1440,
+      "attrHeight": 900,
+      "rectWidth": 1440,
+      "rectHeight": 900
+    },
+    {
+      "id": "mini",
+      "className": "",
+      "attrWidth": 256,
+      "attrHeight": 118,
+      "rectWidth": 256,
+      "rectHeight": 118
+    },
+    {
+      "id": "susp",
+      "className": "",
+      "attrWidth": 280,
+      "attrHeight": 126,
+      "rectWidth": 280,
+      "rectHeight": 126
+    },
+    {
+      "id": "loads",
+      "className": "",
+      "attrWidth": 280,
+      "attrHeight": 38,
+      "rectWidth": 280,
+      "rectHeight": 38
+    }
+  ],
+  "canvasContextsCaptured": [
+    {
+      "id": "gl",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "webgl2"
+    },
+    {
+      "id": "susp",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "2d"
+    },
+    {
+      "id": null,
+      "className": "",
+      "width": 8,
+      "height": 8,
+      "contextType": "2d"
+    },
+    {
+      "id": "loads",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "2d"
+    },
+    {
+      "id": "mini",
+      "className": "",
+      "width": 300,
+      "height": 150,
+      "contextType": "webgl2"
+    }
+  ],
+  "workersCaptured": [],
+  "audioConstructed": false,
+  "svgSummary": {
+    "totalCount": 4,
+    "largest": [
+      {
+        "className": "",
+        "width": 1440,
+        "height": 900,
+        "nodeCount": 62,
+        "paths": 20,
+        "circles": 13,
+        "rects": 0,
+        "lines": 3,
+        "texts": 15,
+        "groups": 11
+      },
+      {
+        "className": "",
+        "width": 13,
+        "height": 13,
+        "nodeCount": 2,
+        "paths": 2,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 44,
+        "height": 30,
+        "nodeCount": 2,
+        "paths": 2,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      },
+      {
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "nodeCount": 0,
+        "paths": 0,
+        "circles": 0,
+        "rects": 0,
+        "lines": 0,
+        "texts": 0,
+        "groups": 0
+      }
+    ]
+  },
+  "loadedFonts": [
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    }
+  ],
+  "typography": {
+    "body": {
+      "fontFamily": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "fontSize": "16px",
+      "color": "rgb(42, 43, 41)",
+      "backgroundColor": "rgba(0, 0, 0, 0)"
+    },
+    "h1": null,
+    "code": null
+  },
+  "cssVars": {
+    "--paper": "#ebe5d4",
+    "--paper-2": "#e2dbc7",
+    "--card": "#ede8dae0",
+    "--ink": "#2a2b29",
+    "--ink-2": "#4b4a43",
+    "--ink-3": "#85816f",
+    "--rule": "#2a2b2999",
+    "--rule-2": "#2a2b2933",
+    "--orange": "#e36b24",
+    "--olive": "#6a7044",
+    "--mono": "\"IBM Plex Mono\", ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace",
+    "--lw": "clamp(268px, 17vw, 316px)",
+    "--rw": "clamp(292px, 18.6vw, 344px)",
+    "--fr": "22px"
+  },
+  "perfResources": [
+    {
+      "name": "https://fable-rover.vercel.app/assets/ibm-plex-mono-latin-400-normal-DMJ8VG8y.woff2",
+      "initiatorType": "link",
+      "transferSize": 15008,
+      "decodedBodySize": 14708,
+      "duration": 64
+    },
+    {
+      "name": "https://fable-rover.vercel.app/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2",
+      "initiatorType": "link",
+      "transferSize": 15188,
+      "decodedBodySize": 14888,
+      "duration": 53
+    },
+    {
+      "name": "https://fable-rover.vercel.app/assets/ibm-plex-mono-latin-600-normal-BgSNZQsw.woff2",
+      "initiatorType": "link",
+      "transferSize": 15920,
+      "decodedBodySize": 15620,
+      "duration": 76
+    },
+    {
+      "name": "https://fable-rover.vercel.app/assets/index-IUeVgBPd.js",
+      "initiatorType": "script",
+      "transferSize": 226572,
+      "decodedBodySize": 800616,
+      "duration": 95
+    },
+    {
+      "name": "https://fable-rover.vercel.app/assets/index-7r2T8rcX.css",
+      "initiatorType": "link",
+      "transferSize": 6432,
+      "decodedBodySize": 22482,
+      "duration": 65
+    },
+    {
+      "name": "https://fable-rover.vercel.app/site.webmanifest",
+      "initiatorType": "link",
+      "transferSize": 873,
+      "decodedBodySize": 573,
+      "duration": 130
+    },
+    {
+      "name": "https://fable-rover.vercel.app/favicon.svg",
+      "initiatorType": "other",
+      "transferSize": 533,
+      "decodedBodySize": 233,
+      "duration": 46
+    },
+    {
+      "name": "https://fable-rover.vercel.app/icon-192.png",
+      "initiatorType": "other",
+      "transferSize": 2717,
+      "decodedBodySize": 2417,
+      "duration": 44
+    }
+  ],
+  "bodyTextPreview": "1 1 2 2 3 3 4 4 5 5 6 6 A A B B C C D D EXPLORATION VEHICLE // ROVER-6 DWG VX-226 ISOMETRIC VIEW REV C SHEET 1 OF 2 ? HELP SYSTEMS // CONTROL S-01 REACTOR 6.0 kWX RADIATOR PANELS DEPLOYEDR SOLAR WINGS STOWEDP LIDAR SCAN SWEEPL SOIL IMAGER ONI SCOUT ROTORCRAFT DOCKEDU FLOODLIGHTS OFFF SHOW LABELSK HAZARDSH DIMSM EXPLODEE HOVER HIGHLIGHT + SPECO RENDER SHADED LINE X-RAY POINT TURN 360° ORTHOGRAPHIC // LIVE O-02 FRONT W 2 626 H 2 195 SIDE L 3 935 TOP 3 935 × 2 626 AZ 000° · EL 00° MODE: SHADED SUN 55° · 505 W/M² DRAG · ORBIT WHEEL · ZOOM DBL-CLICK GROUND · SEND IT THERE W/S/A/D · DRIVE ? · EVERY CONTROL VEHICLE ID ER-6 TERRAIN EXPLORER EXPEDITION DIVISION CREW 2 PAYLOAD 500 KG LENGTH 3.9 M WIDTH 2.6 M HEIGHT 2.2 M CLEARANCE 410 MM DRY MASS 3,200 KG GROSS MASS 4,500 KG POWER 10 KWE + 120 KWH MAX SPEED 15 KM/H SITES VISITED 0 ODOMETER 0.000 KM TERRAIN PROFILE T-02 BOULDERS DUNES POLAR ICE DURICRUST LAVA FLOW YARDANGS CHANNEL SALT FLAT LUNAR 1/6 g AUTONOMOUS MODE NEXT WAYPOINT › MARS · g 3.71 · μ 0.80 · ROLL 0.06 · SINK 4 mm SUSPENSION // KINEMATICS K-04 ROCKER Δ +2.5° BOGIE L +6.7° BOGIE R −0.9° PITCH +1.4° ROLL −1.9° SLIP 1% GRIP USED 11% TIP MARGIN 46° BELLY GAP 151 mm SOFT SOIL 0% PLAN — GENERAL ARRANGEMENT SCALE 1:20 VIEW ISO FRONT SIDE TOP REAR SOL −1H 10:00 +1H DRIVE ■ 0.6 KM/H 3935 OVERALL LENGTH 410 CLEARANCE 58° APPROACH 66° DEPARTURE X·FWD Y·UP Z·STBD"
+}

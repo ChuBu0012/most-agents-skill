@@ -28,6 +28,7 @@ All skills within this repository follow the **Pure Markdown (Zero-Dependency)**
   - [`threejs-animation/`](.agents/skills/threejs-animation/SKILL.md): Three.js keyframe animation, mixer, morph targets, and rigging (sourced from `cloudai-x/threejs-skills`).
   - [`threejs-shaders/`](.agents/skills/threejs-shaders/SKILL.md): Custom GLSL/TSL shaders and procedural material effects in Three.js (sourced from `cloudai-x/threejs-skills`).
   - [`build-threejs-scroll-worlds/`](.agents/skills/build-threejs-scroll-worlds/SKILL.md): Scroll-driven 3D storytelling worlds in Three.js (sourced from `mengto/skills`).
+  - [`architecture-diagram/`](.agents/skills/architecture-diagram/SKILL.md): Interactive click-through flow diagrams with animated packets and mode toggles (sourced from `konraddzbik/architecture-diagram-skill`).
   - Future skills are added as peer directories under `.agents/skills/<skill-name>/`.
 - **Designs Directory**: `designs/`
   - `designs/README.md`: Central index of curated `DESIGN.md` files (`designs/<design-name>/DESIGN.md`).

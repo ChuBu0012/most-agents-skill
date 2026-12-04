@@ -27,6 +27,7 @@
 | **`threejs-animation`** | [`.agents/skills/threejs-animation`](.agents/skills/threejs-animation/SKILL.md) | Three.js keyframe animation, mixer, morph targets และ skeletal rigging (ติดตั้งจาก `cloudai-x/threejs-skills`) |
 | **`threejs-shaders`** | [`.agents/skills/threejs-shaders`](.agents/skills/threejs-shaders/SKILL.md) | Custom GLSL/TSL shaders, ShaderMaterial และ procedural effects (ติดตั้งจาก `cloudai-x/threejs-skills`) |
 | **`build-threejs-scroll-worlds`** | [`.agents/skills/build-threejs-scroll-worlds`](.agents/skills/build-threejs-scroll-worlds/SKILL.md) | สร้างประสบการณ์ 3D scrollytelling ด้วย Three.js ผูกกับ scroll chapters (ติดตั้งจาก `mengto/skills`) |
+| **`architecture-diagram`** | [`.agents/skills/architecture-diagram`](.agents/skills/architecture-diagram/SKILL.md) | สร้างแผนภาพสถาปัตยกรรมแบบ interactive คลิกดูแต่ละ flow พร้อม mode toggles (ติดตั้งจาก `konraddzbik/architecture-diagram-skill`) |
 
 *(กำลังทยอยเพิ่ม Skills อื่น ๆ เพิ่มเติมอย่างต่อเนื่อง)*
 
@@ -42,6 +43,8 @@ most-agents-skill/
 │   │   └── rules.md
 │   └── skills/                               # 🌟 Central skills directory
 │       ├── animation-vocabulary/             # [Skill 13] UI Motion Craft (from emilkowalski/skills)
+│       │   └── SKILL.md
+│       ├── architecture-diagram/             # [Skill 18] Interactive Architecture Diagrams (from konraddzbik/architecture-diagram-skill)
 │       │   └── SKILL.md
 │       ├── build-threejs-scroll-worlds/      # [Skill 17] 3D Scrollytelling (from mengto/skills)
 │       │   └── SKILL.md

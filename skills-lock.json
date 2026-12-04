@@ -7,6 +7,13 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "architecture-diagram": {
+      "commit": "7ae6a5e00331ac847f9488d1ad6af43fd5b179c8",
+      "computedHash": "9b7d7d14ad3383e86e967b5988a973b9f4f6cedabb387434a1185c87508e478e",
+      "skillPath": "skills/architecture-diagram/SKILL.md",
+      "source": "konraddzbik/architecture-diagram-skill",
+      "sourceType": "github"
+    },
     "build-threejs-scroll-worlds": {
       "commit": "d84065d6b19f4a2cf69b550e342d651a82411840",
       "computedHash": "d6d4d42844d6462066b0502789b3bbd2529b620dfc273c4f7c530692953ed350",

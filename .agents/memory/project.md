@@ -28,6 +28,7 @@
 - [Fact 2026-12-03] ติดตั้ง `cathrynlavery/diagram-design` (`diagram-design`) ระดับ Project และ sync catalog แล้ว (นำ `archify` และ `archify-pr` ออกแล้ว)
 - [Fact 2026-12-03] สกัดและเพิ่ม `designs/elysiajs/DESIGN.md` (จาก `https://elysiajs.com/`) เข้าคลัง `designs/` แล้ว
 - [Fact 2026-12-03] ติดตั้ง 7 skills (`gsap-core`, `gsap-scrolltrigger`, `animation-vocabulary`, `threejs-fundamentals`, `threejs-animation`, `threejs-shaders`, `build-threejs-scroll-worlds`) ระดับ Project และ sync catalog แล้ว
+- [Fact 2026-12-04] เพิ่ม `architecture-diagram` ระดับ Project และ sync catalog ใน `README.md` / `AGENTS.md` แล้ว
 
 ## Decisions
 - [Decision 2026-11-25] รีแบรนด์โปรเจกต์เป็น `most-agents-skill` เพื่อเป็น Hub รวบรวม Skill ทั้งหมดของผู้ใช้

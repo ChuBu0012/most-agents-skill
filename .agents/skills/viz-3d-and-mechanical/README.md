@@ -93,7 +93,7 @@
 
 ## 7. ข้อจำกัดและความมั่นใจของข้อมูล
 
-ข้อมูลสถาปัตยกรรมอ้างอิงจากรายงานวิเคราะห์ Phase 1–2 ใน `interactive-learning-skills/analysis/` ซึ่งมีข้อจำกัดที่ต้องทราบดังนี้:
+ข้อมูลสถาปัตยกรรมอ้างอิงจากรายงานวิเคราะห์ Phase 1–2 ใน `docs/interactive-learning-analysis/` ซึ่งมีข้อจำกัดที่ต้องทราบดังนี้:
 - **ภาพเรนเดอร์ 3D จริงของ `spark-to-wheels` และ `how-its-wired` เป็น `[Unknown]` ในภาพนิ่งทดสอบ**: สภาพแวดล้อม headless Chromium ที่ใช้เก็บหลักฐานไม่สามารถ initialize WebGLRenderer บนสองเว็บนี้ได้ (แสดงการ์ด fallback `3D VIEW UNAVAILABLE`) จึงยืนยันรายละเอียด Three.js, procedural geometries และ shaders จากการวิเคราะห์ JS bundles โดยตรง (`[Observed]`) แต่ยังไม่เห็นคุณภาพแสงเงาและเฟรมเรตบน GPU จริงของสองเว็บนั้น (`[Unknown]`) `[Observed]`
 - **`fable-rover` ผ่านการเรนเดอร์ WebGL จริงในภาพนิ่งทดสอบ**: ยืนยันภาพของโหมด `SHADED`, `LINE`, `EXPLODE`, `LABELS` และ Dual Viewport `#mini` ได้โดยตรง (`[Observed]`) ยกเว้นการลากหมุน/ขับ `W/S/A/D` ต่อเนื่องและโหมดกลางคืน `SOL` ที่ไม่ได้บันทึกเป็นวิดีโอ (`[Unknown]` / `[Inferred]`) `[Observed]`
 - **แนวทางบางส่วนเป็น `[Inferred]`**: เช่น การใช้ `Float32Array` + `DataTexture` เพื่อรักษา CPU–GPU heightfield parity, การใช้ `.glb` low-poly + `EdgesGeometry` เป็นทางเลือกแทน procedural 100%, และเทคนิคแยก logic `StageEngine` กับ `LessonRig` เพื่อนำโครงสร้างไปสร้างซ้ำได้ง่าย `[Inferred]`

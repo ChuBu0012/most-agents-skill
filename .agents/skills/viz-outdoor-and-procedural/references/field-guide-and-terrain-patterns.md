@@ -1,6 +1,6 @@
 # Field Guide, Dual-Mode & Procedural Terrain Patterns
 
-เอกสารอ้างอิงเชิงสถาปัตยกรรมสำหรับ Sub-skill `viz-outdoor-and-procedural` สังเคราะห์จากรายงานวิเคราะห์ [`backcountry-101.md`](../../../analysis/sites/backcountry-101.md), [`fable-rover.md`](../../../analysis/sites/fable-rover.md) และ [`visualization-taxonomy.md`](../../../analysis/synthesis/visualization-taxonomy.md)
+เอกสารอ้างอิงเชิงสถาปัตยกรรมสำหรับ Sub-skill `viz-outdoor-and-procedural` สังเคราะห์จากรายงานวิเคราะห์ [`backcountry-101.md`](../../../../docs/interactive-learning-analysis/sites/backcountry-101.md), [`fable-rover.md`](../../../../docs/interactive-learning-analysis/sites/fable-rover.md) และ [`visualization-taxonomy.md`](../../../../docs/interactive-learning-analysis/synthesis/visualization-taxonomy.md)
 
 > **เกณฑ์ความมั่นใจ:** `[Observed]` = พบโดยตรงใน DOM, network logs, telemetry หรือ JS bundle ของเว็บต้นแบบ; `[Inferred]` = สรุปแนวทางออกแบบซ้ำจากการสังเคราะห์; `[Unknown]` = ส่วนที่ไม่ได้เปิดตรวจครบทุกไฟล์/ทุกเฟรม
 

@@ -1,6 +1,6 @@
 # Step-Through Trace & SVG Visualization Patterns
 
-เอกสารอ้างอิงเชิงเทคนิคสำหรับ skill `viz-algorithm-and-data` สังเคราะห์จากหลักฐานของ [`byte-sized-algorithms`](../../../analysis/sites/byte-sized-algorithms.md), [`well-structured-queries`](../../../analysis/sites/well-structured-queries.md) และ [`visualization-taxonomy`](../../../analysis/synthesis/visualization-taxonomy.md)
+เอกสารอ้างอิงเชิงเทคนิคสำหรับ skill `viz-algorithm-and-data` สังเคราะห์จากหลักฐานของ [`byte-sized-algorithms`](../../../../docs/interactive-learning-analysis/sites/byte-sized-algorithms.md), [`well-structured-queries`](../../../../docs/interactive-learning-analysis/sites/well-structured-queries.md) และ [`visualization-taxonomy`](../../../../docs/interactive-learning-analysis/synthesis/visualization-taxonomy.md)
 
 > **เกณฑ์ป้ายความมั่นใจ**
 > - `[Observed]` พฤติกรรมหรือโครงสร้างที่พบโดยตรงใน DOM telemetry, network logs, screenshots หรือ bundle ของเว็บต้นแบบ

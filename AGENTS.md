@@ -29,9 +29,21 @@ All skills within this repository follow the **Pure Markdown (Zero-Dependency)**
   - [`threejs-shaders/`](.agents/skills/threejs-shaders/SKILL.md): Custom GLSL/TSL shaders and procedural material effects in Three.js (sourced from `cloudai-x/threejs-skills`).
   - [`build-threejs-scroll-worlds/`](.agents/skills/build-threejs-scroll-worlds/SKILL.md): Scroll-driven 3D storytelling worlds in Three.js (sourced from `mengto/skills`).
   - [`architecture-diagram/`](.agents/skills/architecture-diagram/SKILL.md): Interactive click-through flow diagrams with animated packets and mode toggles (sourced from `konraddzbik/architecture-diagram-skill`).
+  - [`interactive-learning-router/`](.agents/skills/interactive-learning-router/SKILL.md): Router skill classifying interactive learning tasks to the right sub-skills, with 10 site cards and analysis playbook.
+  - [`lesson-architecture/`](.agents/skills/lesson-architecture/SKILL.md): Unified lesson content schema, routing patterns, `localStorage` persistence, and lazy i18n.
+  - [`viz-algorithm-and-data/`](.agents/skills/viz-algorithm-and-data/SKILL.md): Step-through trace, 2.5D isometric SVG, and hybrid DOM+SVG SQL/algorithm visualizers.
+  - [`viz-3d-and-mechanical/`](.agents/skills/viz-3d-and-mechanical/SKILL.md): Procedural Three.js mechanical stages, exploded views, callouts, and dual viewports.
+  - [`viz-circuits-and-hardware/`](.agents/skills/viz-circuits-and-hardware/SKILL.md): Circuit transient solvers, `InstancedMesh` current beads, SVG schematics, and Arduino tracers.
+  - [`viz-network-and-systems/`](.agents/skills/viz-network-and-systems/SKILL.md): Isometric SVG packet flows, time-sloped sequence diagrams, and byte-level inspectors.
+  - [`viz-outdoor-and-procedural/`](.agents/skills/viz-outdoor-and-procedural/SKILL.md): Dual-mode field guides (step-by-step + explore), Canvas2D terrain, and time-sliced thumbnails.
+  - [`ui-elements-and-design-system/`](.agents/skills/ui-elements-and-design-system/SKILL.md): Interactive workbench layouts, playback bars, OKLCH/`light-dark()` tokens, and accessibility.
+  - [`assets-and-resources/`](.agents/skills/assets-and-resources/SKILL.md): Pre-flight resource checklists, procedural fallbacks, browser gates, and bundle budgets.
+  - [`thai-natural-writing/`](.agents/skills/thai-natural-writing/SKILL.md): Write and rewrite natural, idiomatic Thai across 6 social contexts (client, close friend, formal, job application, email, report) without AI translationese.
   - Future skills are added as peer directories under `.agents/skills/<skill-name>/`.
 - **Designs Directory**: `designs/`
   - `designs/README.md`: Central index of curated `DESIGN.md` files (`designs/<design-name>/DESIGN.md`).
+- **Analysis & Docs Directory**: `docs/interactive-learning-analysis/`
+  - Evidence, 10 site reports (`sites/`), and 7 cross-site synthesis docs (`synthesis/`) backing the interactive-learning skill suite.
 - **Global Documentation**:
   - `README.md`: Public catalog, installation instructions, and contributor guidelines.
 
@@ -45,4 +57,3 @@ All skills within this repository follow the **Pure Markdown (Zero-Dependency)**
 4. **Webview Security**: All webviews must have a strict Content Security Policy (`script-src 'nonce-...'`) and restricted `localResourceRoots`.
 5. **Language Policy**: Default response language is Thai (ตอบเป็นภาษาไทย), with code and canonical terms in English.
 6. **Skill Catalog Sync**: Always update the Skill catalog in `README.md` and `AGENTS.md` whenever any skill is added or updated.
-7. **Skill Catalog Sync**: Always update the Skill catalog in `README.md`, `INTRODUCTION.md`, and `AGENTS.md` whenever any skill is added or updated.

@@ -77,9 +77,9 @@
 | **Pseudocode/SQL Keyword Sync & Pipeline** | ไฮไลต์บรรทัดทำงาน + ลำดับ clause (`FROM → ... → LIMIT`) | Lightweight Keyword Tokenizer + absolute `.hl-band` `[Observed]` | ทั้ง 2 เว็บต้นแบบ |
 
 เอกสารวิเคราะห์อ้างอิงในคลัง:
-- [รายงานวิเคราะห์ byte-sized-algorithms](../../analysis/sites/byte-sized-algorithms.md)
-- [รายงานวิเคราะห์ well-structured-queries](../../analysis/sites/well-structured-queries.md)
-- [เอกสารสังเคราะห์ Visualization Taxonomy](../../analysis/synthesis/visualization-taxonomy.md)
+- [รายงานวิเคราะห์ byte-sized-algorithms](../../../docs/interactive-learning-analysis/sites/byte-sized-algorithms.md)
+- [รายงานวิเคราะห์ well-structured-queries](../../../docs/interactive-learning-analysis/sites/well-structured-queries.md)
+- [เอกสารสังเคราะห์ Visualization Taxonomy](../../../docs/interactive-learning-analysis/synthesis/visualization-taxonomy.md)
 - [คู่มือ Pattern เชิงเทคนิคของ Skill นี้](references/step-trace-and-svg-patterns.md)
 
 ---

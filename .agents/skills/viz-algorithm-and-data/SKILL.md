@@ -26,8 +26,8 @@ Skill สำหรับออกแบบและสร้างสื่อ�
 ## ขั้นตอนทำงาน
 
 1. **จำแนกโดเมนและเลือก Render Mode**
-   - **กลุ่ม Algorithm & Data Structures** → เลือก **2.5D Isometric SVG Engine** (`cos(25°)/sin(25°)` projection, `plate`/`tray`/`prism`/`beads`, painter's algorithm z-sort, auto `viewBox`) แบบ [`byte-sized-algorithms`](../../analysis/sites/byte-sized-algorithms.md) `[Observed]`
-   - **กลุ่ม SQL & Tabular Data** → เลือก **Hybrid DOM + SVG Overlay (`svg.sc-links`) + WAAPI** (ตาราง DOM ยกแถว 3D ด้วย CSS shadow + เส้นโค้ง Bezier เชื่อม foreign/join keys + Simulated App Frame) แบบ [`well-structured-queries`](../../analysis/sites/well-structured-queries.md) `[Observed]`
+   - **กลุ่ม Algorithm & Data Structures** → เลือก **2.5D Isometric SVG Engine** (`cos(25°)/sin(25°)` projection, `plate`/`tray`/`prism`/`beads`, painter's algorithm z-sort, auto `viewBox`) แบบ [`byte-sized-algorithms`](../../../docs/interactive-learning-analysis/sites/byte-sized-algorithms.md) `[Observed]`
+   - **กลุ่ม SQL & Tabular Data** → เลือก **Hybrid DOM + SVG Overlay (`svg.sc-links`) + WAAPI** (ตาราง DOM ยกแถว 3D ด้วย CSS shadow + เส้นโค้ง Bezier เชื่อม foreign/join keys + Simulated App Frame) แบบ [`well-structured-queries`](../../../docs/interactive-learning-analysis/sites/well-structured-queries.md) `[Observed]`
    - ดูรายละเอียดสถาปัตยกรรมและคณิตศาสตร์ใน [references/step-trace-and-svg-patterns.md](references/step-trace-and-svg-patterns.md)
 
 2. **ออกแบบ Declarative `StepSnapshot` และ Trace Precomputation**

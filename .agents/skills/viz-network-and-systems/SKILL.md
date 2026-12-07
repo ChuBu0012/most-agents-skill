@@ -26,8 +26,8 @@ Skill สำหรับออกแบบและสร้างสื่อ�
 ## ขั้นตอนทำงาน
 
 1. **เลือกสถาปัตยกรรมแผนภาพให้ตรงโจทย์**
-   - **Protocol Topology & Packet Dissection** → ใช้แนวทาง **Master Isometric SVG** (เปิด/ปิด subset ของ node และ edge ตามโปรโตคอล + zoom focus) คู่กับ **Dynamic Time-Sloped Sequence SVG** และ **Byte-Level Inspector** แบบ [`protocol-explorer`](../../analysis/sites/protocol-explorer.md) `[Observed]`
-   - **System Architecture & Scaling** → ใช้แนวทาง **6-Layer Primitive Engine** (`floor` → `links` → `packets` → `ents` → `over` → `hud`) พร้อม primitives (`block`, `crowd`, `ghost`, `device`, `db`, `zone`, `queue`, `panel`, `ring`) และ `WHAT CHANGED` diff แบบ [`designed-to-scale`](../../analysis/sites/designed-to-scale.md) `[Observed]`
+   - **Protocol Topology & Packet Dissection** → ใช้แนวทาง **Master Isometric SVG** (เปิด/ปิด subset ของ node และ edge ตามโปรโตคอล + zoom focus) คู่กับ **Dynamic Time-Sloped Sequence SVG** และ **Byte-Level Inspector** แบบ [`protocol-explorer`](../../../docs/interactive-learning-analysis/sites/protocol-explorer.md) `[Observed]`
+   - **System Architecture & Scaling** → ใช้แนวทาง **6-Layer Primitive Engine** (`floor` → `links` → `packets` → `ents` → `over` → `hud`) พร้อม primitives (`block`, `crowd`, `ghost`, `device`, `db`, `zone`, `queue`, `panel`, `ring`) และ `WHAT CHANGED` diff แบบ [`designed-to-scale`](../../../docs/interactive-learning-analysis/sites/designed-to-scale.md) `[Observed]`
    - อ่านรายละเอียดเชิงลึกทั้งหมดใน [references/isometric-packets-and-sequences.md](references/isometric-packets-and-sequences.md)
 
 2. **วาง Isometric Projection และ Collision-Aware Auto-Layout**

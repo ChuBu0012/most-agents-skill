@@ -75,4 +75,4 @@
 - **จุดที่เป็น `[Inferred]` / `[Unknown]`:**
   - ใน 10 เว็บที่ตรวจ พบปุ่มโหมด `"coming soon"` ใน 3 เว็บ (`Practice`, `Challenges`, `Cheatsheets`, `Design Lab`) จึงยัง `[Unknown]` ว่าสถาปัตยกรรมโหมดฝึกหัดในอนาคตจะใช้เครื่องมือใด
   - บทเรียนย่อยปลายทางและไฟล์แปลภาษาทั้งหมดไม่ได้ถูกเปิด render ครบ 100% เพื่อหลีกเลี่ยงการยิงเว็บหนัก และไม่ปรากฏชื่อผู้สร้างของ `fable-rover` ชัดเจนใน bundle (`[Unknown]`)
-  - รายละเอียดข้อจำกัดทั้งหมดดูได้ที่ [gaps-and-conflicts.md](../../analysis/synthesis/gaps-and-conflicts.md)
+  - รายละเอียดข้อจำกัดทั้งหมดดูได้ที่ [gaps-and-conflicts.md](../../../docs/interactive-learning-analysis/synthesis/gaps-and-conflicts.md)

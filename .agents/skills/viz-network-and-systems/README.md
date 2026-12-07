@@ -73,9 +73,9 @@
 | **Narrative Diff & Learning Progress** | `WHAT CHANGED` (`+`, `~`), `YOU'LL LEARN`, OSI Layer Marker (`1`–`7`) | DOM Panel + `localStorage` + `ResizeObserver` sliding marker `[Observed]` | ทั้ง 2 เว็บต้นแบบ |
 
 เอกสารวิเคราะห์และอ้างอิงภายในคลัง:
-- [รายงานวิเคราะห์ Protocol Explorer](../../analysis/sites/protocol-explorer.md)
-- [รายงานวิเคราะห์ Designed to Scale](../../analysis/sites/designed-to-scale.md)
-- [เอกสารสังเคราะห์ Visualization Taxonomy](../../analysis/synthesis/visualization-taxonomy.md)
+- [รายงานวิเคราะห์ Protocol Explorer](../../../docs/interactive-learning-analysis/sites/protocol-explorer.md)
+- [รายงานวิเคราะห์ Designed to Scale](../../../docs/interactive-learning-analysis/sites/designed-to-scale.md)
+- [เอกสารสังเคราะห์ Visualization Taxonomy](../../../docs/interactive-learning-analysis/synthesis/visualization-taxonomy.md)
 - [คู่มือเทคนิค Isometric Packets, Auto-Layout, Sequence & Byte Inspector](references/isometric-packets-and-sequences.md)
 
 ---

@@ -1,6 +1,6 @@
 # คู่มือเทคนิค: Isometric Packets, Auto-Layout, Sequence Diagrams & Byte Inspectors
 
-เอกสารอ้างอิงเชิงสถาปัตยกรรมสำหรับสร้าง Interactive Learning Visualizer ด้านเครือข่ายและสถาปัตยกรรมระบบ โดยสังเคราะห์จากหลักฐานของ [`protocol-explorer`](../../../analysis/sites/protocol-explorer.md), [`designed-to-scale`](../../../analysis/sites/designed-to-scale.md) และ [Visualization Taxonomy](../../../analysis/synthesis/visualization-taxonomy.md) `[Observed]`
+เอกสารอ้างอิงเชิงสถาปัตยกรรมสำหรับสร้าง Interactive Learning Visualizer ด้านเครือข่ายและสถาปัตยกรรมระบบ โดยสังเคราะห์จากหลักฐานของ [`protocol-explorer`](../../../../docs/interactive-learning-analysis/sites/protocol-explorer.md), [`designed-to-scale`](../../../../docs/interactive-learning-analysis/sites/designed-to-scale.md) และ [Visualization Taxonomy](../../../../docs/interactive-learning-analysis/synthesis/visualization-taxonomy.md) `[Observed]`
 
 > **กฎการติดป้ายหลักฐาน**
 > - `[Observed]` พฤติกรรม โครงสร้าง DOM/SVG หรือตัวเลขที่ตรวจพบโดยตรงในรายงานวิเคราะห์และ telemetry
@@ -123,7 +123,7 @@
 
 | หัวข้อ | ระดับความมั่นใจ | ที่มาในคลังวิเคราะห์ |
 |---|---|---|
-| Master SVG 929 nodes, Dual-View `NETWORK`/`SEQUENCE`, Byte Inspector, `rAF` + WAAPI + `ViewTransition` | `[Observed]` | [`protocol-explorer.md`](../../../analysis/sites/protocol-explorer.md) |
-| 6-Layer SVG, 9 Primitives, Consistent Hashing Ring, Collision Solver (`cardClear`/`layoutOf`), Hash Routing | `[Observed]` | [`designed-to-scale.md`](../../../analysis/sites/designed-to-scale.md) |
+| Master SVG 929 nodes, Dual-View `NETWORK`/`SEQUENCE`, Byte Inspector, `rAF` + WAAPI + `ViewTransition` | `[Observed]` | [`protocol-explorer.md`](../../../../docs/interactive-learning-analysis/sites/protocol-explorer.md) |
+| 6-Layer SVG, 9 Primitives, Consistent Hashing Ring, Collision Solver (`cardClear`/`layoutOf`), Hash Routing | `[Observed]` | [`designed-to-scale.md`](../../../../docs/interactive-learning-analysis/sites/designed-to-scale.md) |
 | สมการ Isometric projection, Polyline `t ∈ [0..1]` algorithm, `cardClear` candidate scoring, Byte parity test | `[Inferred]` | สังเคราะห์จากโครงสร้าง DOM/bundle ในรายงานทั้งสอง |
 | พฤติกรรมเฉพาะของโปรโตคอล/บทเรียนที่ไม่ได้เปิดเรนเดอร์จริง (อีก ~37 โปรโตคอล และ ~37 บทเรียน) | `[Unknown]` | ส่วน `Unknowns` ท้ายรายงานทั้งสองฉบับ |

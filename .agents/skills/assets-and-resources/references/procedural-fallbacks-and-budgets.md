@@ -1,6 +1,6 @@
 # Procedural Fallbacks, Capability Gates & Performance Budgets
 
-เอกสารอ้างอิงเชิงเทคนิคสำหรับวางแผน Resource, Fallback ทดแทนเมื่อไม่มี Asset จริง, การคุม Browser Capabilities และงบประมาณ Bundle/Performance โดยสังเคราะห์จากหลักฐานข้าม 10 เว็บไซต์ใน [`resource-matrix.md`](../../../analysis/synthesis/resource-matrix.md) และ [`gaps-and-conflicts.md`](../../../analysis/synthesis/gaps-and-conflicts.md)
+เอกสารอ้างอิงเชิงเทคนิคสำหรับวางแผน Resource, Fallback ทดแทนเมื่อไม่มี Asset จริง, การคุม Browser Capabilities และงบประมาณ Bundle/Performance โดยสังเคราะห์จากหลักฐานข้าม 10 เว็บไซต์ใน [`resource-matrix.md`](../../../../docs/interactive-learning-analysis/synthesis/resource-matrix.md) และ [`gaps-and-conflicts.md`](../../../../docs/interactive-learning-analysis/synthesis/gaps-and-conflicts.md)
 
 ---
 

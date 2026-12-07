@@ -8,15 +8,15 @@
 
 | ถ้างานของคุณคือ... | ใช้ Skill นี้ | เสริมด้วย (ถ้ามี) | แรงบันดาลใจจากเว็บต้นแบบ |
 |---|---|---|---|
-| **ยังเลือกไม่ถูก / ทำเว็บครบทั้งระบบ** | [interactive-learning-router](interactive-learning-router/README.md) | Router จะเลือก 1–3 ตัวล่างให้อัตโนมัติ | ทั้ง 10 เว็บ |
-| **สอน Algorithm, Data Structure, Sorting, SQL Query** | [viz-algorithm-and-data](viz-algorithm-and-data/README.md) | `lesson-architecture`, `ui-elements-and-design-system` | [byte-sized-algorithms](https://byte-sized-algorithms.vercel.app/), [well-structured-queries](https://well-structured-queries.vercel.app/) |
-| **ฉาก 3D กลไก, เครื่องยนต์, Exploded View, ยานสำรวจ** | [viz-3d-and-mechanical](viz-3d-and-mechanical/README.md) | `assets-and-resources`, `ui-elements-and-design-system` | [spark-to-wheels](https://spark-to-wheels.vercel.app/), [fable-rover](https://fable-rover.vercel.app/) |
-| **วงจรไฟฟ้า, LED + ตัวต้านทาน, Breadboard, Arduino** | [viz-circuits-and-hardware](viz-circuits-and-hardware/README.md) | `assets-and-resources`, `lesson-architecture` | [electronics-101](https://electronics-101-six.vercel.app/), [learn-arduino](https://learn-arduino-red.vercel.app/), [how-its-wired](https://how-its-wired.vercel.app/) |
-| **Network Protocol (TCP/TLS/HTTP), Distributed System, Scaling** | [viz-network-and-systems](viz-network-and-systems/README.md) | `lesson-architecture`, `ui-elements-and-design-system` | [protocol-explorer](https://protocol-explorer-alpha.vercel.app/), [designed-to-scale](https://designed-to-scale.vercel.app/) |
-| **ทักษะภาคปฏิบัติ, How-to ทีละขั้น, คู่มือภาคสนาม, Terrain** | [viz-outdoor-and-procedural](viz-outdoor-and-procedural/README.md) | `lesson-architecture`, `assets-and-resources` | [backcountry-101](https://backcountry-101.vercel.app/?lesson=fire) |
-| **โครงสร้างบทเรียน, Content Schema, Routing, Progress, i18n** | [lesson-architecture](lesson-architecture/README.md) | `ui-elements-and-design-system` | ทั้ง 10 เว็บ |
-| **UI Elements, Dual-Pane Workbench, Playback Bar, Design Tokens** | [ui-elements-and-design-system](ui-elements-and-design-system/README.md) | `lesson-architecture` | ทั้ง 10 เว็บ |
-| **ตรวจ Resource, ไม่มีโมเดล `.glb`, Browser Gate, Bundle Budget** | [assets-and-resources](assets-and-resources/README.md) | Sub-skill เฉพาะทางตามหมวดภาพ | ทั้ง 10 เว็บ |
+| **ยังเลือกไม่ถูก / ทำเว็บครบทั้งระบบ** | [interactive-learning-router](../../interactive-learning-router/README.md) | Router จะเลือก 1–3 ตัวล่างให้อัตโนมัติ | ทั้ง 10 เว็บ |
+| **สอน Algorithm, Data Structure, Sorting, SQL Query** | [viz-algorithm-and-data](../../viz-algorithm-and-data/README.md) | `lesson-architecture`, `ui-elements-and-design-system` | [byte-sized-algorithms](https://byte-sized-algorithms.vercel.app/), [well-structured-queries](https://well-structured-queries.vercel.app/) |
+| **ฉาก 3D กลไก, เครื่องยนต์, Exploded View, ยานสำรวจ** | [viz-3d-and-mechanical](../../viz-3d-and-mechanical/README.md) | `assets-and-resources`, `ui-elements-and-design-system` | [spark-to-wheels](https://spark-to-wheels.vercel.app/), [fable-rover](https://fable-rover.vercel.app/) |
+| **วงจรไฟฟ้า, LED + ตัวต้านทาน, Breadboard, Arduino** | [viz-circuits-and-hardware](../../viz-circuits-and-hardware/README.md) | `assets-and-resources`, `lesson-architecture` | [electronics-101](https://electronics-101-six.vercel.app/), [learn-arduino](https://learn-arduino-red.vercel.app/), [how-its-wired](https://how-its-wired.vercel.app/) |
+| **Network Protocol (TCP/TLS/HTTP), Distributed System, Scaling** | [viz-network-and-systems](../../viz-network-and-systems/README.md) | `lesson-architecture`, `ui-elements-and-design-system` | [protocol-explorer](https://protocol-explorer-alpha.vercel.app/), [designed-to-scale](https://designed-to-scale.vercel.app/) |
+| **ทักษะภาคปฏิบัติ, How-to ทีละขั้น, คู่มือภาคสนาม, Terrain** | [viz-outdoor-and-procedural](../../viz-outdoor-and-procedural/README.md) | `lesson-architecture`, `assets-and-resources` | [backcountry-101](https://backcountry-101.vercel.app/?lesson=fire) |
+| **โครงสร้างบทเรียน, Content Schema, Routing, Progress, i18n** | [lesson-architecture](../../lesson-architecture/README.md) | `ui-elements-and-design-system` | ทั้ง 10 เว็บ |
+| **UI Elements, Dual-Pane Workbench, Playback Bar, Design Tokens** | [ui-elements-and-design-system](../../ui-elements-and-design-system/README.md) | `lesson-architecture` | ทั้ง 10 เว็บ |
+| **ตรวจ Resource, ไม่มีโมเดล `.glb`, Browser Gate, Bundle Budget** | [assets-and-resources](../../assets-and-resources/README.md) | Sub-skill เฉพาะทางตามหมวดภาพ | ทั้ง 10 เว็บ |
 
 ---
 
@@ -40,17 +40,17 @@
 ## 3. สารบัญ Skill ทั้งหมดในชุดนี้
 
 - **ตัวหลัก (Router):**
-  - [interactive-learning-router](interactive-learning-router/README.md) — ตัวกลางจำแนกงาน, [decision-guide](interactive-learning-router/references/decision-guide.md), [10 Site Cards](interactive-learning-router/references/site-cards/byte-sized-algorithms.md), และ [Playbook วิเคราะห์เว็บใหม่](interactive-learning-router/references/analyze-new-site-playbook.md)
+  - [interactive-learning-router](../../interactive-learning-router/README.md) — ตัวกลางจำแนกงาน, [decision-guide](../../interactive-learning-router/references/decision-guide.md), [10 Site Cards](../../interactive-learning-router/references/site-cards/byte-sized-algorithms.md), และ [Playbook วิเคราะห์เว็บใหม่](../../interactive-learning-router/references/analyze-new-site-playbook.md)
 - **Sub-skills หมวดสถาปัตยกรรม ระบบ และทรัพยากร:**
-  - [lesson-architecture](lesson-architecture/README.md) — โครงสร้างบทเรียน, Routing, Progress, Schema + `scripts/validate-lesson.mjs`
-  - [ui-elements-and-design-system](ui-elements-and-design-system/README.md) — Workbench layout, Step bar, Callout pins, Design tokens CSS
-  - [assets-and-resources](assets-and-resources/README.md) — Pre-flight checklist, Procedural fallbacks, WebGL/Audio gates + `scripts/check-assets.mjs`
+  - [lesson-architecture](../../lesson-architecture/README.md) — โครงสร้างบทเรียน, Routing, Progress, Schema + `scripts/validate-lesson.mjs`
+  - [ui-elements-and-design-system](../../ui-elements-and-design-system/README.md) — Workbench layout, Step bar, Callout pins, Design tokens CSS
+  - [assets-and-resources](../../assets-and-resources/README.md) — Pre-flight checklist, Procedural fallbacks, WebGL/Audio gates + `scripts/check-assets.mjs`
 - **Sub-skills หมวด Visualization เฉพาะทาง:**
-  - [viz-algorithm-and-data](viz-algorithm-and-data/README.md) — Step-through trace, 2.5D Isometric SVG, SQL/Pseudocode sync
-  - [viz-3d-and-mechanical](viz-3d-and-mechanical/README.md) — Procedural 3D, Exploded view, Dual-renderer, GLSL shaders
-  - [viz-circuits-and-hardware](viz-circuits-and-hardware/README.md) — Breadboard 3D + SVG schematic, `InstancedMesh` กระแสไฟ, Line tracer, Web Audio
-  - [viz-network-and-systems](viz-network-and-systems/README.md) — Isometric packet flow, Sequence diagram, Byte inspector
-  - [viz-outdoor-and-procedural](viz-outdoor-and-procedural/README.md) — Field-guide dual mode (Step-by-step + Explore), Canvas2D terrain, Time-sliced thumbnails
+  - [viz-algorithm-and-data](../../viz-algorithm-and-data/README.md) — Step-through trace, 2.5D Isometric SVG, SQL/Pseudocode sync
+  - [viz-3d-and-mechanical](../../viz-3d-and-mechanical/README.md) — Procedural 3D, Exploded view, Dual-renderer, GLSL shaders
+  - [viz-circuits-and-hardware](../../viz-circuits-and-hardware/README.md) — Breadboard 3D + SVG schematic, `InstancedMesh` กระแสไฟ, Line tracer, Web Audio
+  - [viz-network-and-systems](../../viz-network-and-systems/README.md) — Isometric packet flow, Sequence diagram, Byte inspector
+  - [viz-outdoor-and-procedural](../../viz-outdoor-and-procedural/README.md) — Field-guide dual mode (Step-by-step + Explore), Canvas2D terrain, Time-sliced thumbnails
 
 ---
 
@@ -70,6 +70,6 @@
    - คัดลอกเนื้อหาใต้ frontmatter ของ `SKILL.md` ไปวางใน `.cursor/rules/*.mdc`, `.windsurfrules`, หรือ `.github/copilot-instructions.md` พร้อมระบุ path ของ `references/` และ `templates/` ให้ถูกต้อง เช่น:
      ```markdown
      # Interactive Visualization Rule
-     Follow the workflow in `interactive-learning-skills/skills/viz-algorithm-and-data/SKILL.md`.
+     Follow the workflow in `.agents/skills/viz-algorithm-and-data/SKILL.md`.
      Read `references/step-trace-and-svg-patterns.md` and start from `templates/step-trace-engine.ts`.
      ```

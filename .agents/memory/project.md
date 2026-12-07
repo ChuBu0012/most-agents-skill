@@ -29,6 +29,8 @@
 - [Fact 2026-12-03] สกัดและเพิ่ม `designs/elysiajs/DESIGN.md` (จาก `https://elysiajs.com/`) เข้าคลัง `designs/` แล้ว
 - [Fact 2026-12-03] ติดตั้ง 7 skills (`gsap-core`, `gsap-scrolltrigger`, `animation-vocabulary`, `threejs-fundamentals`, `threejs-animation`, `threejs-shaders`, `build-threejs-scroll-worlds`) ระดับ Project และ sync catalog แล้ว
 - [Fact 2026-12-04] เพิ่ม `architecture-diagram` ระดับ Project และ sync catalog ใน `README.md` / `AGENTS.md` แล้ว
+- [Fact 2026-12-07] ย้ายชุด 9 interactive-learning skills จาก `interactive-learning-skills/skills/` เข้า `.agents/skills/` และย้าย `analysis/` ไป `docs/interactive-learning-analysis/` พร้อม sync `README.md` และ `AGENTS.md` แล้ว
+- [Fact 2026-12-07] อัปเกรด `THAI_SKIL.md` เป็น Skill `.agents/skills/thai-natural-writing/` (`disable-model-invocation: true`, English directives + 6 Thai context playbooks & anti-AI reference) และลบ `THAI_SKIL.md` เดิมแล้ว
 
 ## Decisions
 - [Decision 2026-11-25] รีแบรนด์โปรเจกต์เป็น `most-agents-skill` เพื่อเป็น Hub รวบรวม Skill ทั้งหมดของผู้ใช้

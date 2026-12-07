@@ -28,6 +28,16 @@
 | **`threejs-shaders`** | [`.agents/skills/threejs-shaders`](.agents/skills/threejs-shaders/SKILL.md) | Custom GLSL/TSL shaders, ShaderMaterial และ procedural effects (ติดตั้งจาก `cloudai-x/threejs-skills`) |
 | **`build-threejs-scroll-worlds`** | [`.agents/skills/build-threejs-scroll-worlds`](.agents/skills/build-threejs-scroll-worlds/SKILL.md) | สร้างประสบการณ์ 3D scrollytelling ด้วย Three.js ผูกกับ scroll chapters (ติดตั้งจาก `mengto/skills`) |
 | **`architecture-diagram`** | [`.agents/skills/architecture-diagram`](.agents/skills/architecture-diagram/SKILL.md) | สร้างแผนภาพสถาปัตยกรรมแบบ interactive คลิกดูแต่ละ flow พร้อม mode toggles (ติดตั้งจาก `konraddzbik/architecture-diagram-skill`) |
+| **`interactive-learning-router`** | [`.agents/skills/interactive-learning-router`](.agents/skills/interactive-learning-router/SKILL.md) | ตัวกลางจำแนกงานและเลือกชุด Skill สำหรับสร้างเว็บสอน interactive (Router + 10 Site Cards + Playbook) |
+| **`lesson-architecture`** | [`.agents/skills/lesson-architecture`](.agents/skills/lesson-architecture/SKILL.md) | โครงสร้างบทเรียน interactive, Unified Schema, Routing, `localStorage` และ Lazy i18n |
+| **`viz-algorithm-and-data`** | [`.agents/skills/viz-algorithm-and-data`](.agents/skills/viz-algorithm-and-data/SKILL.md) | Step-Through Trace, 2.5D Isometric SVG, Hybrid DOM+SVG และ SQL/Pseudocode sync |
+| **`viz-3d-and-mechanical`** | [`.agents/skills/viz-3d-and-mechanical`](.agents/skills/viz-3d-and-mechanical/SKILL.md) | ฉาก 3D กลไก/เครื่องยนต์แบบ Procedural Three.js, Exploded View, Dual Viewport และ Shaders |
+| **`viz-circuits-and-hardware`** | [`.agents/skills/viz-circuits-and-hardware`](.agents/skills/viz-circuits-and-hardware/SKILL.md) | วงจรไฟฟ้า 3D/SVG Schematic sync, `InstancedMesh` กระแสไฟ, Code Tracer และ Web Audio |
+| **`viz-network-and-systems`** | [`.agents/skills/viz-network-and-systems`](.agents/skills/viz-network-and-systems/SKILL.md) | Isometric packet flow, Collision-aware layout, Sequence Diagram และ Byte Inspector |
+| **`viz-outdoor-and-procedural`** | [`.agents/skills/viz-outdoor-and-procedural`](.agents/skills/viz-outdoor-and-procedural/SKILL.md) | คู่มือภาคปฏิบัติ Dual-mode (Step-by-step + Explore), Canvas2D terrain และ Time-sliced thumbnails |
+| **`ui-elements-and-design-system`** | [`.agents/skills/ui-elements-and-design-system`](.agents/skills/ui-elements-and-design-system/SKILL.md) | Dual/3-column Workbench, Playback Bar, Callout Pins, OKLCH/`light-dark()` tokens และ A11y |
+| **`assets-and-resources`** | [`.agents/skills/assets-and-resources`](.agents/skills/assets-and-resources/SKILL.md) | Pre-flight Resource Checklist, Procedural Fallbacks (ไร้ `.glb`/WASM) และ Bundle Budget |
+| **`thai-natural-writing`** | [`.agents/skills/thai-natural-writing`](.agents/skills/thai-natural-writing/SKILL.md) | เขียนและเกลาภาษาไทยให้เป็นธรรมชาติ ไร้สำนวนแปลอังกฤษ พร้อม Playbook ปรับโทน 6 บริบท (ลูกค้า, เพื่อนสนิท, ทางการ, สมัครงาน, อีเมล, รายงาน) |
 
 *(กำลังทยอยเพิ่ม Skills อื่น ๆ เพิ่มเติมอย่างต่อเนื่อง)*
 
@@ -46,6 +56,8 @@ most-agents-skill/
 │       │   └── SKILL.md
 │       ├── architecture-diagram/             # [Skill 18] Interactive Architecture Diagrams (from konraddzbik/architecture-diagram-skill)
 │       │   └── SKILL.md
+│       ├── assets-and-resources/             # [Skill 27] Resource Checklists & Procedural Fallbacks
+│       │   └── SKILL.md
 │       ├── build-threejs-scroll-worlds/      # [Skill 17] 3D Scrollytelling (from mengto/skills)
 │       │   └── SKILL.md
 │       ├── deslop/                           # [Skill 5] Remove AI Code Slop (from cursor/plugins)
@@ -53,6 +65,10 @@ most-agents-skill/
 │       ├── design-library/                   # [Skill 7] Manage & Apply DESIGN.md Library
 │       │   └── SKILL.md
 │       ├── diagram-design/                   # [Skill 10] Editorial HTML+SVG Diagrams (from cathrynlavery/diagram-design)
+│       │   └── SKILL.md
+│       ├── interactive-learning-router/      # [Skill 19] Interactive Learning Router & Site Cards
+│       │   └── SKILL.md
+│       ├── lesson-architecture/              # [Skill 20] Lesson Schema, Routing & Persistence
 │       │   └── SKILL.md
 │       ├── find-or-create-skill/            # [Skill 2] Find, Vet, Install or Create Skills
 │       │   ├── SKILL.md                      # Entrypoint: 9-step discovery, install & create workflow
@@ -67,17 +83,34 @@ most-agents-skill/
 │       │   └── SKILL.md                      # Skill authoring, evals & description tuning
 │       ├── stitch-extract-design-md/         # [Skill 8] Extract DESIGN.md from URL/Code (from google-labs-code/stitch-skills)
 │       │   └── SKILL.md
+│       ├── thai-natural-writing/             # [Skill 28] Natural Thai Writing & 6 Context Playbooks
+│       │   ├── SKILL.md
+│       │   └── references/
+│       │       ├── anti-ai-patterns.md
+│       │       └── context-playbooks.md
 │       ├── threejs-animation/                # [Skill 15] Three.js Animation (from cloudai-x/threejs-skills)
 │       │   └── SKILL.md
 │       ├── threejs-fundamentals/             # [Skill 14] Three.js Fundamentals (from cloudai-x/threejs-skills)
 │       │   └── SKILL.md
 │       ├── threejs-shaders/                  # [Skill 16] Three.js Shaders (from cloudai-x/threejs-skills)
 │       │   └── SKILL.md
+│       ├── ui-elements-and-design-system/    # [Skill 26] Workbench UI & OKLCH/light-dark() Tokens
+│       │   └── SKILL.md
 │       ├── ui-ux-pro-max/                    # [Skill 9] UI/UX Design Intelligence (from nextlevelbuilder/ui-ux-pro-max-skill)
 │       │   └── SKILL.md
 │       ├── unslop/                           # [Skill 6] Cut AI Writing Tells (from cursor/plugins)
 │       │   └── SKILL.md
 │       ├── unslop-ui/                        # [Skill 4] Strip AI UI/Chart Slop (from felipebasurto/unslop-ui)
+│       │   └── SKILL.md
+│       ├── viz-3d-and-mechanical/            # [Skill 22] Procedural 3D & Exploded Mechanical Stages
+│       │   └── SKILL.md
+│       ├── viz-algorithm-and-data/           # [Skill 21] Step-Through Trace & Isometric/SQL Visualizers
+│       │   └── SKILL.md
+│       ├── viz-circuits-and-hardware/        # [Skill 23] Circuits, Beads, Schematics & Arduino Tracers
+│       │   └── SKILL.md
+│       ├── viz-network-and-systems/          # [Skill 24] Isometric Packet Flows & Sequence Diagrams
+│       │   └── SKILL.md
+│       ├── viz-outdoor-and-procedural/       # [Skill 25] Dual-Mode Field Guides & Procedural Terrain
 │       │   └── SKILL.md
 │       └── vscode-extension-creator/          # [Skill 1] VS Code Extension Creator
 │           ├── SKILL.md                      # Entrypoint: rules, decision tree, workflow
@@ -95,6 +128,8 @@ most-agents-skill/
 │               └── 11-starter-recipes-and-boilerplates.md
 ├── designs/                                  # Curated DESIGN.md library
 │   └── README.md                             # Central design catalog
+├── docs/
+│   └── interactive-learning-analysis/        # Evidence, site reports & synthesis from 10 interactive sites
 ├── AGENTS.md                                 # Workspace guidance for AI Agents
 └── README.md                                 # This document
 ```

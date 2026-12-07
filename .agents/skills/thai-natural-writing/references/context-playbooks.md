@@ -26,7 +26,7 @@ Select the playbook matching the user's situation. Keep register, pronouns, part
 - **Register:** Spoken Thai (`ภาษาพูด`), relaxed, direct, zero corporate stiffness.
 - **Pronouns & Particles:** Match intimacy (`เรา / แก`, `กู / มึง` only if the user explicitly uses it, or drop pronouns entirely); natural softeners (`นะ`, `เว้ย`, `อะ`, `ปะ`, `เลย`, `อยู่แล้ว`).
 - **Structure:** Short fragments, natural pacing, jump straight to the point—no formal greeting or sign-off.
-- **Avoid:** Formal connectors (`อย่างไรก็ตาม`, `ดังนั้น`), formal verbs (`รับประทาน`, `เดินทางไปถึง`, `ดำเนินการ`), or polite `ครับ/ค่ะ` unless joking.
+- **Avoid:** Formal connectors (`อย่างไรก็ตาม`, `ดังนั้น`), formal verbs (`รับประทาน`, `เดินทางไปถึง`, `ดำเนินการ`), textbook framing (`หลักๆ มี 2 อย่าง คือ… กับ…`), label-colon formatting (`สรุป:`, `ข้อดี:`), or polite `ครับ/ค่ะ` unless joking.
 
 **Before (AI-sounding):**
 > สวัสดีเพื่อน ฉันอยากจะชวนคุณไปรับประทานอาหารเย็นด้วยกันในวันศุกร์นี้ เนื่องจากเราไม่ได้พบกันเป็นเวลานานแล้ว คุณสะดวกหรือไม่?
@@ -56,15 +56,15 @@ Select the playbook matching the user's situation. Keep register, pronouns, part
 
 - **Register:** Professional, confident, concise—show concrete evidence instead of self-flattery.
 - **Pronouns & Particles:** `ผม` / `ดิฉัน` (sparingly; omit when the subject is obvious); `ครับ` / `ค่ะ` at polite closing points.
-- **Structure:** Role applied for → 2–3 concrete achievements with numbers/stack → why this team/company specifically → resume/portfolio link + availability.
-- **Avoid:** Cliché self-praise (`มีความกระตือรือร้นสูง`, `พร้อมปลดล็อกศักยภาพ`, `ไม่เพียงแต่มีทักษะด้านเทคนิค แต่ยังทำงานเป็นทีมได้ดีเยี่ยม`).
+- **Structure:** Role applied for → 2–3 concrete achievements with numbers/stack → why this team/company specifically *(only if the user provided a reason—never invent one)* → resume/portfolio link + availability.
+- **Avoid:** Cliché self-praise (`มีความกระตือรือร้นสูง`, `พร้อมปลดล็อกศักยภาพ`, `ไม่เพียงแต่มีทักษะด้านเทคนิค แต่ยังทำงานเป็นทีมได้ดีเยี่ยม`), stiff bureaucratic openings (`ผมมีความประสงค์สมัครงาน…`), repeating `ผม` in every paragraph, or mixing spoken `ครับ/ค่ะ` with formal letter closings (`ขอแสดงความนับถือ`).
 
 **Before (AI-sounding):**
 > เรียนฝ่ายบุคคล ผมมีความสนใจอย่างยิ่งที่จะสมัครในตำแหน่ง Frontend Developer เนื่องจากผมไม่เพียงแต่มีประสบการณ์ในการพัฒนาเว็บ แต่ยังมีความมุ่งมั่นที่จะนำทักษะของผมมาสร้างคุณค่าอย่างยั่งยืนให้กับองค์กรของคุณครับ
 
 **After (Natural Thai):**
 > สวัสดีครับ ผมชื่อ [ชื่อ] ขอส่งใบสมัครตำแหน่ง Frontend Developer ครับ
-> ช่วง 2 ปีที่ผ่านมาดูแลระบบ Dashboard ด้วย Vue 3 และ TypeScript เคยปรับปรุงหน้าค้นหาจนลดเวลาโหลดลง 40% และวางชุดเทสต์อัตโนมัติด้วย Vitest
+> ช่วง 2 ปีที่ผ่านมาดูแลระบบ Dashboard ด้วย Vue 3 และ TypeScript เคยปรับปรุงหน้าค้นหาจนลดเวลาโหลดลง 40% และวางชุด Automated Test ด้วย Vitest
 > สนใจทีม [ชื่อบริษัท] เพราะเห็นกำลังขยายระบบแบบ Real-time แนบ Resume และลิงก์ GitHub มาให้พิจารณาครับ สะดวกสัมภาษณ์ช่วงบ่ายวันจันทร์–ศุกร์ครับ
 
 ---
@@ -74,7 +74,7 @@ Select the playbook matching the user's situation. Keep register, pronouns, part
 - **Register:** Business polite (`สุภาพกระชับ`), scannable in 15 seconds.
 - **Pronouns & Particles:** `สวัสดีครับคุณ [ชื่อ]` (external/first contact) or `พี่/คุณ [ชื่อ] ครับ` (internal colleague); close cleanly (`ขอบคุณครับ`, `รบกวนแจ้งกลับภายในวันพฤหัสนะครับ`).
 - **Structure:**
-  - **New email:** Clear subject line (`[หัวข้อ] สิ่งที่ต้องการ + เดดไลน์`) → 1-sentence purpose → bullet facts/options → single clear ask.
+  - **New email:** Clear subject line (`[หัวข้อ] สิ่งที่ต้องการ + Deadline`) → 1-sentence purpose → bullet facts/options → single clear ask.
   - **Reply:** Acknowledge/answer the main question in line 1 → fill missing details → confirm next step.
 - **Avoid:** Long warm-up (`หวังว่าอีเมลฉบับนี้จะพบว่าคุณสบายดี` — classic English translationese of *"I hope this email finds you well"*!).
 
@@ -84,7 +84,7 @@ Select the playbook matching the user's situation. Keep register, pronouns, part
 **After (Natural Thai):**
 > สวัสดีครับคุณเมย์
 > ส่งไฟล์รายงานยอดขายเดือนพฤศจิกายนมาให้ตรวจสอบครับ สรุปตัวเลขหลักอยู่ในหน้า 2 และส่วนที่ต้องรบกวนอนุมัติงบเพิ่มอยู่ในหน้า 5
-> รบกวนแจ้งฟีดแบ็กภายในวันพฤหัสเวลา 16.00 น. นะครับ ขอบคุณครับ
+> รบกวนแจ้ง Feedback ภายในวันพฤหัสเวลา 16.00 น. นะครับ ขอบคุณครับ
 
 ---
 

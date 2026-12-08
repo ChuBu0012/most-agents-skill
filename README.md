@@ -19,6 +19,7 @@
 | **`design-library`** | [`.agents/skills/design-library`](.agents/skills/design-library/SKILL.md) | ค้นหา เลือกใช้ และจัดเก็บไฟล์ `DESIGN.md` ในคลัง `designs/` พร้อม sync สารบัญอัตโนมัติ |
 | **`stitch-extract-design-md`** | [`.agents/skills/stitch-extract-design-md`](.agents/skills/stitch-extract-design-md/SKILL.md) | สกัด `DESIGN.md` จาก URL เว็บตัวอย่างหรือโค้ด frontend โดยตรง (ติดตั้งจาก `google-labs-code/stitch-skills`) |
 | **`ui-ux-pro-max`** | [`.agents/skills/ui-ux-pro-max`](.agents/skills/ui-ux-pro-max/SKILL.md) | คลังแนวทางออกแบบ UI/UX, styles, palettes, font pairings และ UX guidelines ครบวงจร (ติดตั้งจาก `nextlevelbuilder/ui-ux-pro-max-skill`) |
+| **`slides`** | [`.agents/skills/slides`](.agents/skills/slides/SKILL.md) | สร้าง HTML presentations พร้อม Chart.js, design tokens, responsive layouts และสูตร copywriting (ติดตั้งจาก `nextlevelbuilder/ui-ux-pro-max-skill`) |
 | **`diagram-design`** | [`.agents/skills/diagram-design`](.agents/skills/diagram-design/SKILL.md) | วาด editorial diagrams 54 ประเภทเป็น HTML+SVG ไฟล์เดียว พร้อม brand onboarding (ติดตั้งจาก `cathrynlavery/diagram-design`) |
 | **`gsap-core`** | [`.agents/skills/gsap-core`](.agents/skills/gsap-core/SKILL.md) | พื้นฐาน GSAP tweens, timelines, easing และ control methods (ติดตั้งจาก `greensock/gsap-skills`) |
 | **`gsap-scrolltrigger`** | [`.agents/skills/gsap-scrolltrigger`](.agents/skills/gsap-scrolltrigger/SKILL.md) | ScrollTrigger สำหรับ pin, scrub, parallax และ scroll storytelling (ติดตั้งจาก `greensock/gsap-skills`) |
@@ -81,6 +82,9 @@ most-agents-skill/
 │       │   └── SKILL.md
 │       ├── skill-creator/                    # [Skill 3] Skill Creator (from anthropics/skills)
 │       │   └── SKILL.md                      # Skill authoring, evals & description tuning
+│       ├── slides/                           # [Skill 29] Strategic HTML Presentations (from nextlevelbuilder/ui-ux-pro-max-skill)
+│       │   ├── SKILL.md
+│       │   └── references/
 │       ├── stitch-extract-design-md/         # [Skill 8] Extract DESIGN.md from URL/Code (from google-labs-code/stitch-skills)
 │       │   └── SKILL.md
 │       ├── thai-natural-writing/             # [Skill 28] Natural Thai Writing & 6 Context Playbooks

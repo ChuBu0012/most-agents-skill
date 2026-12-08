@@ -20,6 +20,7 @@ All skills within this repository follow the **Pure Markdown (Zero-Dependency)**
   - [`design-library/`](.agents/skills/design-library/SKILL.md): Browse, select, apply, and add curated `DESIGN.md` files in `designs/`.
   - [`stitch-extract-design-md/`](.agents/skills/stitch-extract-design-md/SKILL.md): Extract `DESIGN.md` from a live reference website URL or frontend codebase (sourced from `google-labs-code/stitch-skills`).
   - [`ui-ux-pro-max/`](.agents/skills/ui-ux-pro-max/SKILL.md): Searchable UI/UX design intelligence — styles, palettes, font pairings, and UX guidelines (sourced from `nextlevelbuilder/ui-ux-pro-max-skill`).
+  - [`slides/`](.agents/skills/slides/SKILL.md): Strategic HTML presentations with Chart.js, design tokens, responsive layouts, and copywriting formulas (sourced from `nextlevelbuilder/ui-ux-pro-max-skill`).
   - [`diagram-design/`](.agents/skills/diagram-design/SKILL.md): Editorial HTML + SVG diagrams across 54 types with brand onboarding (sourced from `cathrynlavery/diagram-design`).
   - [`gsap-core/`](.agents/skills/gsap-core/SKILL.md): GSAP core tweens, timelines, easing, and playback control (sourced from `greensock/gsap-skills`).
   - [`gsap-scrolltrigger/`](.agents/skills/gsap-scrolltrigger/SKILL.md): GSAP ScrollTrigger pinning, scrubbing, parallax, and scroll storytelling (sourced from `greensock/gsap-skills`).

@@ -56,6 +56,13 @@
       "source": "anthropics/skills",
       "sourceType": "github"
     },
+    "slides": {
+      "commit": "b423bd51c526f17ba85c9f1f68a9d67e3be98c70",
+      "computedHash": "059825b15a508a5f1533ab646f968ffcbcdbb8eadd76c2d122151bfbcf19d287",
+      "skillPath": ".claude/skills/slides/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
+    },
     "stitch::extract-design-md": {
       "commit": "347cd50212b2a293fadb84f106f5f5b79fabf4d8",
       "computedHash": "da57a504f839ef151ba779642a3cc5620ff03f087e077ee33f01f602d9ae1353",

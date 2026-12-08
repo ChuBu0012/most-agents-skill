@@ -142,6 +142,14 @@ most-agents-skill/
 
 ## 🚀 How to Use (วิธีการนำไปใช้งาน)
 
+### 0. เลือกใช้แบบ Skill Sets ประหยัดพื้นที่และ Context (แนะนำสำหรับโปรเจกต์ใหม่ ⚡)
+ดูตารางเทียบ 7 Presets + Add-ons ได้ที่ [`SKILL_SETS.md`](SKILL_SETS.md) แล้วรันคำสั่งเดียวเพื่อ Copy หรือ Symlink (`--link`) เฉพาะชุดที่ต้องการ:
+
+```bash
+./scripts/use-skill-set.sh --list
+./scripts/use-skill-set.sh 3d-lab +ui-kit +thai --link ~/Desktop/my-project
+```
+
 ### 1. ติดตั้งเป็น Global Skills ในเครื่องของคุณ (แนะนำที่สุด 🌟)
 หากต้องการให้ AI Agent ในเครื่องของคุณสามารถเรียกใช้ทุก Skill ในคลังนี้ได้จากทุกโปรเจกต์:
 

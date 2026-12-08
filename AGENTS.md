@@ -45,8 +45,9 @@ All skills within this repository follow the **Pure Markdown (Zero-Dependency)**
   - `designs/README.md`: Central index of curated `DESIGN.md` files (`designs/<design-name>/DESIGN.md`).
 - **Analysis & Docs Directory**: `docs/interactive-learning-analysis/`
   - Evidence, 10 site reports (`sites/`), and 7 cross-site synthesis docs (`synthesis/`) backing the interactive-learning skill suite.
-- **Global Documentation**:
+- **Global Documentation & Presets**:
   - `README.md`: Public catalog, installation instructions, and contributor guidelines.
+  - `SKILL_SETS.md` & `scripts/use-skill-set.sh`: Curated lean Skill Sets (7 presets + add-ons) with copy and `--link` symlink installer.
 
 ---
 

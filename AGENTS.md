@@ -39,7 +39,7 @@ All skills within this repository follow the **Pure Markdown (Zero-Dependency)**
   - [`viz-outdoor-and-procedural/`](.agents/skills/viz-outdoor-and-procedural/SKILL.md): Dual-mode field guides (step-by-step + explore), Canvas2D terrain, and time-sliced thumbnails.
   - [`ui-elements-and-design-system/`](.agents/skills/ui-elements-and-design-system/SKILL.md): Interactive workbench layouts, playback bars, OKLCH/`light-dark()` tokens, and accessibility.
   - [`assets-and-resources/`](.agents/skills/assets-and-resources/SKILL.md): Pre-flight resource checklists, procedural fallbacks, browser gates, and bundle budgets.
-  - [`thai-natural-writing/`](.agents/skills/thai-natural-writing/SKILL.md): Write and rewrite natural, idiomatic Thai across 6 social contexts (client, close friend, formal, job application, email, report) without AI translationese.
+  - [`thai-natural-writing/`](.agents/skills/thai-natural-writing/SKILL.md): Write and rewrite natural, idiomatic Thai across 7 contexts (client, close friend, formal, job application, email, report, and UI microcopy/localization) without AI translationese.
   - Future skills are added as peer directories under `.agents/skills/<skill-name>/`.
 - **Designs Directory**: `designs/`
   - `designs/README.md`: Central index of curated `DESIGN.md` files (`designs/<design-name>/DESIGN.md`).

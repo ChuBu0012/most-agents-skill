@@ -38,7 +38,7 @@
 | **`viz-outdoor-and-procedural`** | [`.agents/skills/viz-outdoor-and-procedural`](.agents/skills/viz-outdoor-and-procedural/SKILL.md) | คู่มือภาคปฏิบัติ Dual-mode (Step-by-step + Explore), Canvas2D terrain และ Time-sliced thumbnails |
 | **`ui-elements-and-design-system`** | [`.agents/skills/ui-elements-and-design-system`](.agents/skills/ui-elements-and-design-system/SKILL.md) | Dual/3-column Workbench, Playback Bar, Callout Pins, OKLCH/`light-dark()` tokens และ A11y |
 | **`assets-and-resources`** | [`.agents/skills/assets-and-resources`](.agents/skills/assets-and-resources/SKILL.md) | Pre-flight Resource Checklist, Procedural Fallbacks (ไร้ `.glb`/WASM) และ Bundle Budget |
-| **`thai-natural-writing`** | [`.agents/skills/thai-natural-writing`](.agents/skills/thai-natural-writing/SKILL.md) | เขียนและเกลาภาษาไทยให้เป็นธรรมชาติ ไร้สำนวนแปลอังกฤษ พร้อม Playbook ปรับโทน 6 บริบท (ลูกค้า, เพื่อนสนิท, ทางการ, สมัครงาน, อีเมล, รายงาน) |
+| **`thai-natural-writing`** | [`.agents/skills/thai-natural-writing`](.agents/skills/thai-natural-writing/SKILL.md) | เขียนและเกลาภาษาไทยให้เป็นธรรมชาติ ไร้สำนวนแปลอังกฤษ พร้อม Playbook ปรับโทน 7 บริบท (ลูกค้า, เพื่อนสนิท, ทางการ, สมัครงาน, อีเมล, รายงาน, ข้อความ UI/แปลเมนูแอป) |
 
 *(กำลังทยอยเพิ่ม Skills อื่น ๆ เพิ่มเติมอย่างต่อเนื่อง)*
 
@@ -87,7 +87,7 @@ most-agents-skill/
 │       │   └── references/
 │       ├── stitch-extract-design-md/         # [Skill 8] Extract DESIGN.md from URL/Code (from google-labs-code/stitch-skills)
 │       │   └── SKILL.md
-│       ├── thai-natural-writing/             # [Skill 28] Natural Thai Writing & 6 Context Playbooks
+│       ├── thai-natural-writing/             # [Skill 28] Natural Thai Writing & 7 Context Playbooks
 │       │   ├── SKILL.md
 │       │   └── references/
 │       │       ├── anti-ai-patterns.md
